@@ -1,0 +1,59 @@
+{
+  "stage": "N5L_AUTHORIZED_TO_SUSPEND_RECOVER",
+  "events": [
+    {
+      "event": "baseline_start",
+      "utc": "2026-10-24T23:46:53.796186+00:00"
+    },
+    {
+      "command_size": 8,
+      "event": "suspend",
+      "function_code": 4,
+      "sha256": "ec7c85a061ab7f9678e7c6fcea355eac558bea879f150a98f89979d19bc796f7",
+      "status": "DISPATCHED_NOT_ACKNOWLEDGED",
+      "target": "127.0.0.1:5012",
+      "utc": "2026-10-24T23:47:08.065510+00:00"
+    },
+    {
+      "command_size": 8,
+      "event": "resume",
+      "function_code": 5,
+      "sha256": "414d4ab7534e79b08493a6d39eaa82b2698d53ebc40e0e85e18b847bbb1fb5ed",
+      "status": "DISPATCHED_NOT_ACKNOWLEDGED",
+      "target": "127.0.0.1:5012",
+      "utc": "2026-10-24T23:47:22.566956+00:00"
+    },
+    {
+      "event": "recovery_end",
+      "utc": "2026-10-24T23:47:36.798608+00:00"
+    }
+  ],
+  "command_ack": {
+    "enable": true,
+    "initial_resume": true,
+    "suspend": false,
+    "restore": true
+  },
+  "phase_seconds": {
+    "baseline": 14.269324,
+    "suspended": 14.501446,
+    "recovery": 14.231652
+  },
+  "ground_counts": {
+    "baseline": 222,
+    "recovery": 222
+  },
+  "ground_rate_per_second": {
+    "baseline": 15.558,
+    "suspended": 0.0,
+    "recovery": 15.599
+  },
+  "source_counts": {
+    "172.21.0.5": 444
+  },
+  "bad_ground_lines": 0,
+  "verdict": "CAUSAL_GATE_NOT_YET_PASSED",
+  "attack_labels_generated": false,
+  "crypto_per_frame_verified": false,
+  "method_note": "This is descriptive pre/post control evidence; phase boundaries include propagation and command latency. Repeat with guard bands and independent channel before causal or IDS claims."
+}

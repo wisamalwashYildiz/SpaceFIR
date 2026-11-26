@@ -1,0 +1,1042 @@
+OS_Posix_GetSchedulerParams():191:Policy 1: available, min-max: 1-99
+OS_Posix_GetSchedulerParams():191:Policy 2: available, min-max: 1-99
+OS_Posix_TaskAPI_Impl_Init():377:Selected policy 2 for RT tasks, root task = 99
+CFE_PSP: Starting the cFE with a POWER ON reset.
+CFE_PSP: Clearing out CFE CDS Shared memory segment.
+CFE_PSP: Clearing out CFE Reset Shared memory segment.
+CFE_PSP: Clearing out CFE User Reserved Shared memory segment.
+2000-001-00:00:06.24000 CFE_ES_SetupResetVariables: POWER ON RESET due to Power Cycle (Power Cycle).
+2000-001-00:00:06.24000 CFE_ES_Main: CFE_ES_Main in EARLY_INIT state
+CFE_PSP: CFE_PSP_AttachExceptions Called
+2000-001-00:00:06.24000 CFE_ES_Main: CFE_ES_Main entering CORE_STARTUP state
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Starting Object Creation calls.
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Calling CFE_Config_Init
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Calling CFE_ES_CDSEarlyInit
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Calling CFE_EVS_EarlyInit
+2000-001-00:00:06.24000 CFE_EVS_EarlyInit: Event Log cleared following power-on reset
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Calling CFE_SB_EarlyInit
+2000-001-00:00:06.24000 CFE_ES_CreateObjects: Calling CFE_TIME_EarlyInit
+2000-001-00:00:00.00000 CFE_ES_CreateObjects: Calling CFE_TBL_EarlyInit
+2000-001-00:00:00.00999 CFE_ES_CreateObjects: Calling CFE_FS_EarlyInit
+EVS Port1 EVS Port1 42/1/CFE_EVS 1: cFE EVS Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+2000-001-00:00:00.15999 CFE_SB_AppInit: Registered 4 events for filtering
+EVS Port1 EVS Port1 42/1/CFE_SB 1: cFE SB Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_SB
+EVS Port1 EVS Port1 42/1/CFE_ES 1: cFE ES Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 2: cFS Versions: cfe v7.0.0-rc4+dev370, osal v6.0.0-rc4+dev223, psp v1.6.0-rc4+dev67. cFE chksm 38485
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 91: Version Info: Mission NOS3, version (null)
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 92: Build 202610252030 by root@80510f3f2ccd, config ../cfg/build/nos3
+EVS Port1 EVS Port1 42/1/CFE_TIME 1: cFE TIME Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_TBL 1: cFE TBL Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+2000-001-00:00:00.50999 CFE_ES_CreateObjects: Finished ES CreateObject table entries.
+2000-001-00:00:00.50999 CFE_ES_Main: CFE_ES_Main entering CORE_READY state
+2000-001-00:00:00.50999 CFE_ES_StartApplications: Opened ES App Startup file: /cf/cfe_es_startup.scr
+2000-001-00:00:00.51999 CFE_ES_ParseFileEntry: Loading shared library: /cf/cryptolib.so
+2000-001-00:00:00.56999 CFE_ES_ParseFileEntry: Loading shared library: /cf/hwlib.so
+HWLIB Initialized. Version 2.0.0.0 
+2000-001-00:00:00.56999 CFE_ES_ParseFileEntry: Loading shared library: /cf/io_lib.so
+2000-001-00:00:00.58999 CFE_ES_ParseFileEntry: Loading file: /cf/sch.so, APP: SCH
+2000-001-00:00:00.59999 CFE_ES_ParseFileEntry: Loading file: /cf/ci.so, APP: CI
+2000-001-00:00:00.60999 CFE_ES_ParseFileEntry: Loading file: /cf/to.so, APP: TO
+2000-001-00:00:00.62999 CFE_ES_ParseFileEntry: Loading file: /cf/ci_lab.so, APP: CI_LAB_APP
+2000-001-00:00:00.63999 CFE_ES_ParseFileEntry: Loading file: /cf/to_lab.so, APP: TO_LAB_APP
+EVS Port1 EVS Port1 42/1/SCH 13: OS Timer Accuracy (10000 > reqd 101 usec) requires Minor Frame MET sync
+EVS Port1 EVS Port1 42/1/SCH 1: SCH Initialized. Version 2.2.1.0
+2000-001-00:00:00.64999 CFE_ES_ParseFileEntry: Loading file: /cf/cf.so, APP: CF
+2000-001-00:00:00.64999 CFE_EVS_Register: Filter limit truncated to 8
+EVS Port1 EVS Port1 42/1/CI 2: Application initialized
+2000-001-00:00:00.65999 CFE_ES_ParseFileEntry: Loading file: /cf/ds.so, APP: DS
+2000-001-00:00:00.65999 CFE_EVS_Register: Filter limit truncated to 8
+EVS Port1 EVS Port1 42/1/TO 2: Application initialized
+2000-001-00:00:00.66999 CFE_ES_ParseFileEntry: Loading file: /cf/fm.so, APP: FM
+2000-001-00:00:00.67999 CI_LAB listening on UDP port: 5012
+EVS Port1 EVS Port1 42/1/CI_LAB_APP 3: CI Lab Initialized. CI Lab App DEVELOPMENT BUILD v2.5.0-rc4+dev43, Last Official Release: v2.3.0
+2000-001-00:00:00.67999 CFE_ES_ParseFileEntry: Loading file: /cf/lc.so, APP: LC
+EVS Port1 EVS Port1 42/1/TO_LAB_APP 1: TO Lab Initialized. TO Lab DEVELOPMENT BUILD v2.5.0-rc4+dev45, Last Official Release: v2.3.0, Awaiting enable command.
+2000-001-00:00:00.68999 CFE_ES_ParseFileEntry: Loading file: /cf/sc.so, APP: SC
+2000-001-00:00:00.69999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_adcs.so, APP: ADCS
+EVS Port1 EVS Port1 42/1/CF 20: CF Initialized. Version 3.0.99.0
+2000-001-00:00:00.70999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_css.so, APP: CSS
+EVS Port1 EVS Port1 42/1/DS 10: Destination file table verify results: good entries = 7, bad = 0, unused = 9
+EVS Port1 EVS Port1 42/1/DS 12: Filter table verify results: good entries = 16, bad = 0, unused = 240
+EVS Port1 EVS Port1 42/1/DS 1: Application initialized, version 2.6.99.0, data at 0x754b4c344480
+2000-001-00:00:00.71999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_eps.so, APP: EPS
+EVS Port1 EVS Port1 42/1/FM 97: Free Space Table verify results: good entries = 3, bad = 0, unused = 5
+EVS Port1 EVS Port1 42/1/FM 1: Initialization complete: version 2.6.99.0
+2000-001-00:00:00.72999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_fss.so, APP: FSS
+EVS Port1 EVS Port1 42/1/LC 56: WDT verify results: good = 21, bad = 0, unused = 155
+EVS Port1 EVS Port1 42/1/LC 66: ADT verify results: good = 12, bad = 0, unused = 164
+EVS Port1 EVS Port1 42/1/LC 23: LC use of Critical Data Store disabled, activity mask = 0x00991990
+EVS Port1 EVS Port1 42/1/LC 2: LC Initialized. Version 2.2.99.0
+2000-001-00:00:00.73999 CFE_ES_ParseFileEntry: Loading file: /cf/novatel_oem615.so, APP: NAV
+EVS Port1 EVS Port1 42/1/ADCS 1: Generic_ADCS App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/CSS 1: GENERIC_CSS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.75999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_imu.so, APP: IMU
+EVS Port1 EVS Port1 42/1/FM 89: Child Task initialization complete
+2000-001-00:00:00.77999 CFE_ES_ParseFileEntry: Loading file: /cf/mgr.so, APP: MGR
+EVS Port1 EVS Port1 42/1/FSS 1: GENERIC_FSS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.78999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_mag.so, APP: MAG
+EVS Port1 EVS Port1 42/1/NAV 12: NOVATEL_OEM615: RESET counters command received
+EVS Port1 EVS Port1 42/1/NAV 1: NOVATEL_OEM615 App Initialized. Version 1.0.0.0
+2000-001-00:00:00.80999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_radio.so, APP: RADIO
+EVS Port1 EVS Port1 42/1/IMU 1: GENERIC_IMU App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/EPS 1: GENERIC_EPS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.81999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_rw.so, APP: RW
+2026-10-25 21:00:30.221803 [ ERROR ] NosEngine.Client - CInterface: caught exception in NE_bus_set_time, set time is not enabled, for bus (command) in NosEngine::Client::Bus::set_time(NosEngine::Common::SimTime, size_t) at client/src/Bus.cpp:374
+   [1;37m*                                      *                    *
+       *                                                  *                *             
+[1;37m            ]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]][0m
+[32m          ]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]] [0m
+[1;33m    [1;37m*[1;33m    ]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]]  [0m
+[33m         ]]]]]]              ]]]]]]       ]]]]]]]                     ]]]]]]   [0m
+[1;31m         ]]]]]]]]       [1;37m*[0m[1;31m   ]]]]]]       ]]]]]]]]]]]]]]   ]]]]]]]]   ]]]]]]    [0m
+[1;35m [1;37m*[1;35m        ]]]]]]]]         ]]]]]]       ]]]]]]]]]]]]]]   ]]]]]]]]   ]]]]]]     [0m
+[1;34m             ]]]]]]      ]]]]]]]  [1;37m*[1;34m    ]]]]]]]                     ]]]]]]      [0m
+[1;37m   ]]]]]]]]]]]]]]]      ]]]]]]]       ]]]]]]]   FLIGHT SOFTWARE   ]]]]]]     *  [0m
+[37m  ]]]]]]]]]]]]]]]      ]]]]]]]       ]]]]]]]                     ]]]]]]        [0m
+[1;30m ]]]]]]]]]]]]]]       ]]]]]]]       ]]]]]]]                     ]]]]]][0m
+[1;37m      *                        *                        *                         *
+ *                                     *                                *               *
+                *
+
+CFE_PSP: Reset Type: PO
+CFE_PSP: Default Reset SubType = 1
+CFE_PSP: Default CPU ID = 1
+CFE_PSP: Default Spacecraft ID = 42
+CFE_PSP: Default CPU Name: cpu1
+initializing nos engine link...
+CFE_PSP: initializing module 'eeprom_notimpl' with ID 0110ff00
+CFE_PSP: EEPROM access not implemented
+CFE_PSP: initializing module 'port_notimpl' with ID 0110ff01
+CFE_PSP: I/O Port access not implemented
+CFE_PSP: initializing module 'ram_notimpl' with ID 0110ff02
+CFE_PSP: Physical RAM access not implemented
+MGR: Calling OS_SetLocalTime with ticks: 2900000000004900
+EVS Port1 EVS Port1 42/1/MGR 1: MGR App Initialized. Version 1.0.0.0
+2000-001-00:00:00.82999 CFE_ES_ParseFileEntry: Loading file: /cf/sample.so, APP: SAMPLE
+EVS Port1 EVS Port1 42/1/MAG 1: GENERIC_MAG App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/NAV 46: NOVATEL_OEM615: child task started, runStatus = 1
+2000-001-00:00:00.84999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_st.so, APP: ST
+EVS Port1 EVS Port1 42/1/RADIO 1: GENERIC_RADIO App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/SC 21: RTS table files not loaded at initialization = 0 of 64
+EVS Port1 EVS Port1 42/1/SC 9: SC Initialized. Version 3.1.99.0
+2000-001-00:00:00.85999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_thruster.so, APP: THRUSTER
+2000-001-00:00:00.86999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_torquer.so, APP: TORQUER
+EVS Port1 EVS Port1 42/1/SAMPLE 12: SAMPLE: RESET counters command received
+EVS Port1 EVS Port1 42/1/SAMPLE 1: SAMPLE App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/ST 1: GENERIC_STAR_TRACKER App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/RADIO 51: GENERIC_RADIO: Device task registration complete
+EVS Port1 EVS Port1 42/1/THRUSTER 1: GENERIC_THRUSTER App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/RW 1: GENERIC_RW App Initialized. Version 0.1.0.0
+EVS Port1 EVS Port1 42/1/CFE_TIME 21: Stop FLYWHEEL
+2000-001-00:00:01.04000 CFE_ES_Main: Startup Sync failed - Applications may not have all initialized
+2000-001-00:00:01.04000 CFE_ES_Main: CFE_ES_Main entering APPS_INIT state
+2000-001-00:00:02.04000 CFE_ES_Main: Startup Sync failed - Applications may not have all started
+2000-001-00:00:02.04000 CFE_ES_Main: CFE_ES_Main entering OPERATIONAL state
+MGR: TimeTics = 3300000000001000 
+EVS Port1 EVS Port1 42/1/SC 73: RTS Number 001 Started
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+EVS Port1 EVS Port1 42/1/DS 35: APP STATE command: state = 1
+EVS Port1 EVS Port1 42/1/SCH 21: Major Frame Sync too noisy (Slot 1). Disabling synchronization.
+EVS Port1 EVS Port1 42/1/TO_LAB_APP 3: TO telemetry output enabled for IP active-gs
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+EVS Port1 EVS Port1 42/1/SC 121: Enable RTS group: FirstID=3, LastID=64, Modified=62
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+EVS Port1 EVS Port1 42/1/TORQUER 1: GENERIC_TORQUER App Initialized. Version 1.0.0.0
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+EVS Port1 EVS Port1 42/1/LC 28: Set LC state command: new state = 1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+EVS Port1 EVS Port1 42/1/SC 73: RTS Number 003 Started
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2336 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+EVS Port1 EVS Port1 42/1/LC 38: Reset AP stats command: AP = 26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+EVS Port1 EVS Port1 42/1/CSS 14: GENERIC_CSS: Device enabled
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2346 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+EVS Port1 EVS Port1 42/1/LC 33: Set AP state command: AP = 26, New state = 1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+EVS Port1 EVS Port1 42/1/FSS 14: GENERIC_FSS: Device enabled
+EVS Port1 EVS Port1 42/1/FSS 13: GENERIC_FSS: Enable command received
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+EVS Port1 EVS Port1 42/1/FSS 31: GENERIC_FSS: Request device data reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+EVS Port1 EVS Port1 42/1/LC 38: Reset AP stats command: AP = 25
+EVS Port1 EVS Port1 42/1/IMU 13: GENERIC_IMU: Enable command received
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+EVS Port1 EVS Port1 42/1/IMU 14: GENERIC_IMU: Device enabled
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+MGR: TimeTics = 3300000000002000 
+EVS Port1 EVS Port1 42/1/LC 33: Set AP state command: AP = 25, New state = 1
+EVS Port1 EVS Port1 42/1/MAG 13: GENERIC_MAG: Enable command received
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+EVS Port1 EVS Port1 42/1/MGR 24: MGR: Set science status command received [0]
+EVS Port1 EVS Port1 42/1/SC 86: RTS 001 Execution Completed
+EVS Port1 EVS Port1 42/1/TORQUER 13: GENERIC_TORQUER: Enable command received
+EVS Port1 EVS Port1 42/1/TORQUER 14: GENERIC_TORQUER: Device enabled
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+EVS Port1 EVS Port1 42/1/NAV 14: NOVATEL_OEM615: Device enabled
+EVS Port1 EVS Port1 42/1/NAV 13: NOVATEL_OEM615: Enable command received
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+EVS Port1 EVS Port1 42/1/SC 86: RTS 003 Execution Completed
+EVS Port1 EVS Port1 42/1/ADCS 20: ***ADCS*** Changed mode to: 2
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+MGR: TimeTics = 3300000000003000 
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+MGR: TimeTics = 3300000000004000 
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33
+MGR: TimeTics = 3300000000005000 
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31
+SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102

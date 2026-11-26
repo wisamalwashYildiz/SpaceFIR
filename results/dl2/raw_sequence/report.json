@@ -1,0 +1,427 @@
+{
+  "stage": "SPACEIDS_DL2_RAW_SEQUENCE_GROUP_HELDOUT",
+  "data": "actual timestamped NOS3 packet records, not N18 phase aggregates",
+  "manifest_sha256": "89b4540a1ea3d87ae67af88d99ae5ce93240fe64755f52325044e2e7e2a623eb",
+  "expected_runs": 8,
+  "usable_runs": 8,
+  "missing_or_invalid": [],
+  "phase_boundaries_supplied_to_model": false,
+  "mission_cyberattack_ground_truth": false,
+  "models": {
+    "logistic": {
+      "heldout": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.021063,
+          0.980481,
+          0.019722,
+          0.980418
+        ]
+      }
+    },
+    "rf": {
+      "heldout": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.28,
+          0.773333,
+          0.353333,
+          0.726667
+        ]
+      }
+    },
+    "gru": {
+      "heldout": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.006718,
+          0.992697,
+          0.006698,
+          0.992696
+        ]
+      },
+      "params": 2329
+    },
+    "tcn": {
+      "heldout": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.000456,
+          0.99963,
+          0.000449,
+          0.999623
+        ]
+      },
+      "params": 2233
+    },
+    "transformer": {
+      "heldout": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.004457,
+          0.995936,
+          0.004453,
+          0.995937
+        ]
+      },
+      "params": 6217
+    }
+  },
+  "limitations": [
+    "Only four heldout runs in original campaign",
+    "Network fault surrogate is not a verified cyberattack",
+    "No authenticated independent trust domains",
+    "No population significance claim"
+  ],
+  "stress": {
+    "drop_radio_5011": {
+      "logistic": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.021063,
+          0.980481,
+          0.019722,
+          0.980418
+        ]
+      },
+      "rf": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.28,
+          0.773333,
+          0.353333,
+          0.726667
+        ]
+      },
+      "gru": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.006718,
+          0.992697,
+          0.006698,
+          0.992696
+        ]
+      },
+      "tcn": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.000456,
+          0.99963,
+          0.000449,
+          0.999623
+        ]
+      },
+      "transformer": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.004457,
+          0.995936,
+          0.004453,
+          0.995937
+        ]
+      }
+    },
+    "drop_all_features": {
+      "logistic": {
+        "n": 4,
+        "correct": 2,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.232057,
+          0.232057,
+          0.232057,
+          0.232057
+        ]
+      },
+      "rf": {
+        "n": 4,
+        "correct": 2,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.406667,
+          0.406667,
+          0.406667,
+          0.406667
+        ]
+      },
+      "gru": {
+        "n": 4,
+        "correct": 2,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.017865,
+          0.017865,
+          0.017865,
+          0.017865
+        ]
+      },
+      "tcn": {
+        "n": 4,
+        "correct": 2,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.295938,
+          0.295938,
+          0.295938,
+          0.295938
+        ]
+      },
+      "transformer": {
+        "n": 4,
+        "correct": 2,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.012826,
+          0.012826,
+          0.012826,
+          0.012826
+        ]
+      }
+    },
+    "shift_3s": {
+      "logistic": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.049609,
+          0.95887,
+          0.047989,
+          0.95811
+        ]
+      },
+      "rf": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.346667,
+          0.64,
+          0.413333,
+          0.633333
+        ]
+      },
+      "gru": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.006884,
+          0.992698,
+          0.006821,
+          0.992697
+        ]
+      },
+      "tcn": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.000391,
+          0.999563,
+          0.000384,
+          0.999555
+        ]
+      },
+      "transformer": {
+        "n": 4,
+        "correct": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.004467,
+          0.995913,
+          0.004462,
+          0.995913
+        ]
+      }
+    }
+  },
+  "status": "RAW_SEQUENCE_PILOT_COMPLETED_NOT_Q1_PROOF",
+  "run_sources": [
+    {
+      "trial": "authorized_03",
+      "runid": "n4z_20261024T232701Z_24385",
+      "split": "heldout",
+      "sha256": "367d60d079d87db46f857b39eaebbbe152a74418407627a1c7db4f32df8e841a",
+      "detail": {
+        "start_utc": 1792884482.039417,
+        "end_utc": 1792884581.436789,
+        "observed_seconds": 99.39737200737,
+        "observed_packets": 90377,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "external_fault_surrogate_03",
+      "runid": "n4z_20261024T232950Z_29319",
+      "split": "heldout",
+      "sha256": "f9ab32f0c215ed27d65b0f6a3bfbabd60f5b8edf88ec2b5902a13f15a1922cd2",
+      "detail": {
+        "start_utc": 1792884650.430043,
+        "end_utc": 1792884768.287193,
+        "observed_seconds": 117.85715007781982,
+        "observed_packets": 104091,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "authorized_02",
+      "runid": "n4z_20261024T233316Z_12260",
+      "split": "development",
+      "sha256": "412d1baf5129e18fb530a62d4a71d3027e8100ac186fd9dc8313a2e5cf5e061e",
+      "detail": {
+        "start_utc": 1792884856.030769,
+        "end_utc": 1792884955.063723,
+        "observed_seconds": 99.03295397758484,
+        "observed_packets": 90232,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "external_fault_surrogate_02",
+      "runid": "n4z_20261024T233604Z_3204",
+      "split": "development",
+      "sha256": "1a8e1d7420f22575b7e546e61da19990a6066142208117e229b36f0ff3654a7f",
+      "detail": {
+        "start_utc": 1792885024.506762,
+        "end_utc": 1792885142.354564,
+        "observed_seconds": 117.84780192375183,
+        "observed_packets": 104140,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "external_fault_surrogate_01",
+      "runid": "n4z_20261024T233930Z_11514",
+      "split": "development",
+      "sha256": "a2e1e6b516cadf1ac5061afab58b61688244ab41d2ecafd74aa2ae73de465c7e",
+      "detail": {
+        "start_utc": 1792885229.952439,
+        "end_utc": 1792885347.813573,
+        "observed_seconds": 117.86113381385803,
+        "observed_packets": 103967,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "authorized_01",
+      "runid": "n4z_20261024T234257Z_7483",
+      "split": "development",
+      "sha256": "5146c589892aea2f9a912bc8d5a1d6f7984ee77e8522715b7230a35f13eea91d",
+      "detail": {
+        "start_utc": 1792885437.844153,
+        "end_utc": 1792885537.158445,
+        "observed_seconds": 99.31429195404053,
+        "observed_packets": 90493,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "authorized_04",
+      "runid": "n4z_20261024T234546Z_30662",
+      "split": "heldout",
+      "sha256": "ad34640bc567c7be9945a83d6ad0987d49c39cc1ad3b479f6a3394dc2ec428f0",
+      "detail": {
+        "start_utc": 1792885606.416393,
+        "end_utc": 1792885705.709683,
+        "observed_seconds": 99.29328989982605,
+        "observed_packets": 90449,
+        "nonzero_bins": 48
+      }
+    },
+    {
+      "trial": "external_fault_surrogate_04",
+      "runid": "n4z_20261024T234834Z_25427",
+      "split": "heldout",
+      "sha256": "35dc7bdc2c190f71813c2b2bbb32d4138d6b3ed872bc5850dbdec48a18ddf785",
+      "detail": {
+        "start_utc": 1792885774.691083,
+        "end_utc": 1792885892.541567,
+        "observed_seconds": 117.85048413276672,
+        "observed_packets": 104090,
+        "nonzero_bins": 48
+      }
+    }
+  ],
+  "calibration": "Not fitted: four development runs insufficient for independent calibration"
+}

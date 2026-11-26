@@ -1,0 +1,398 @@
+{
+  "stage": "N16_HONEST_EQUAL_INFORMATION_HELDOUT_PILOT",
+  "campaign": "n14_live_01",
+  "design": "Only ground packet rates + authenticated host-controller pause/resume intent; no ACK/contact/radio observability for IDS",
+  "training_run_ids": [
+    "authorized_02",
+    "external_fault_surrogate_02",
+    "external_fault_surrogate_01",
+    "authorized_01"
+  ],
+  "heldout_run_ids": [
+    "authorized_03",
+    "external_fault_surrogate_03",
+    "authorized_04",
+    "external_fault_surrogate_04"
+  ],
+  "source": "N14 independent NOS3 runs, 2-second guarded phases, one-second UTC bins, fixed split",
+  "intent_verification": [
+    {
+      "trial_id": "authorized_03",
+      "trusted_intent": true,
+      "intent_reason": "two_valid_host_intents"
+    },
+    {
+      "trial_id": "external_fault_surrogate_03",
+      "trusted_intent": false,
+      "intent_reason": "no_journal"
+    },
+    {
+      "trial_id": "authorized_02",
+      "trusted_intent": true,
+      "intent_reason": "two_valid_host_intents"
+    },
+    {
+      "trial_id": "external_fault_surrogate_02",
+      "trusted_intent": false,
+      "intent_reason": "no_journal"
+    },
+    {
+      "trial_id": "external_fault_surrogate_01",
+      "trusted_intent": false,
+      "intent_reason": "no_journal"
+    },
+    {
+      "trial_id": "authorized_01",
+      "trusted_intent": true,
+      "intent_reason": "two_valid_host_intents"
+    },
+    {
+      "trial_id": "authorized_04",
+      "trusted_intent": true,
+      "intent_reason": "two_valid_host_intents"
+    },
+    {
+      "trial_id": "external_fault_surrogate_04",
+      "trusted_intent": false,
+      "intent_reason": "no_journal"
+    }
+  ],
+  "models": {
+    "B0": {
+      "chosen_params": {
+        "low_packet_threshold": 0,
+        "persistence_seconds": 1
+      },
+      "training": {
+        "tp": 21,
+        "fp": 20,
+        "tn": 76,
+        "fn": 0,
+        "abstain": 0,
+        "seconds": 117,
+        "coverage": 1.0,
+        "recall": 1.0,
+        "fpr": 0.20833333333333334,
+        "false_alert_seconds_per_100_benign": 20.833333333333332,
+        "per_run": [
+          {
+            "trial_id": "authorized_02",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          },
+          {
+            "trial_id": "authorized_01",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          }
+        ]
+      },
+      "training_fpr_budget_met": false,
+      "heldout": {
+        "tp": 21,
+        "fp": 19,
+        "tn": 77,
+        "fn": 0,
+        "abstain": 0,
+        "seconds": 117,
+        "coverage": 1.0,
+        "recall": 1.0,
+        "fpr": 0.19791666666666666,
+        "false_alert_seconds_per_100_benign": 19.791666666666668,
+        "per_run": [
+          {
+            "trial_id": "authorized_03",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "authorized_04",
+            "tp": 0,
+            "fp": 9,
+            "tn": 19,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          }
+        ]
+      }
+    },
+    "B3": {
+      "chosen_params": {
+        "low_packet_threshold": 0,
+        "persistence_seconds": 1
+      },
+      "training": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "abstain": 0,
+        "seconds": 117,
+        "coverage": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "false_alert_seconds_per_100_benign": 0.0,
+        "per_run": [
+          {
+            "trial_id": "authorized_02",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          },
+          {
+            "trial_id": "authorized_01",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          }
+        ]
+      },
+      "training_fpr_budget_met": true,
+      "heldout": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "abstain": 0,
+        "seconds": 117,
+        "coverage": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "false_alert_seconds_per_100_benign": 0.0,
+        "per_run": [
+          {
+            "trial_id": "authorized_03",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "authorized_04",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "chosen_params": {
+        "low_packet_threshold": 0,
+        "persistence_seconds": 1
+      },
+      "training": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 76,
+        "fn": 0,
+        "abstain": 20,
+        "seconds": 117,
+        "coverage": 0.8290598290598291,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "false_alert_seconds_per_100_benign": 0.0,
+        "per_run": [
+          {
+            "trial_id": "authorized_02",
+            "tp": 0,
+            "fp": 0,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 10,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          },
+          {
+            "trial_id": "authorized_01",
+            "tp": 0,
+            "fp": 0,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 10,
+            "seconds": 28
+          }
+        ]
+      },
+      "training_fpr_budget_met": true,
+      "heldout": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 77,
+        "fn": 0,
+        "abstain": 19,
+        "seconds": 117,
+        "coverage": 0.8376068376068376,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "false_alert_seconds_per_100_benign": 0.0,
+        "per_run": [
+          {
+            "trial_id": "authorized_03",
+            "tp": 0,
+            "fp": 0,
+            "tn": 18,
+            "fn": 0,
+            "abstain": 10,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 31
+          },
+          {
+            "trial_id": "authorized_04",
+            "tp": 0,
+            "fp": 0,
+            "tn": 19,
+            "fn": 0,
+            "abstain": 9,
+            "seconds": 28
+          },
+          {
+            "trial_id": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "abstain": 0,
+            "seconds": 30
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Authorized vs fault labels appear only after prediction in evaluation",
+    "Auth intent is not spacecraft ACK",
+    "Radio process pause is not malicious RF jamming",
+    "Abstentions lower coverage and are excluded from recall denominator but never credited as TN",
+    "Only two heldout runs per class: descriptive pilot, no significance claim",
+    "Not a reproduction of three literature algorithms"
+  ],
+  "proof_gates": {
+    "candidate_strictly_beats_B3": false,
+    "published_literature_beaten": false,
+    "unique_cfs_ack": false,
+    "independent_orbital_contact": false
+  },
+  "verdict": "EQUAL_INFORMATION_PILOT_NO_LITERATURE_SUPERIORITY"
+}

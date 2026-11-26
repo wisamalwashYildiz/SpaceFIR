@@ -1,0 +1,57 @@
+{
+  "stage": "N5N_RADIO_PROCESS_HALT_SURROGATE",
+  "phase_seconds": {
+    "baseline": 15.097519,
+    "intervention": 15.068806,
+    "recovery": 15.043628
+  },
+  "payload_counts": {
+    "ground": {
+      "baseline": 236,
+      "intervention": 2,
+      "recovery": 234
+    },
+    "flight_to_radio": {
+      "baseline": 1491,
+      "intervention": 1486,
+      "recovery": 1490
+    },
+    "radio_to_crypto": {
+      "baseline": 1488,
+      "intervention": 29,
+      "recovery": 1489
+    }
+  },
+  "payload_rates_per_second": {
+    "ground": {
+      "baseline": 15.6317,
+      "intervention": 0.1327,
+      "recovery": 15.5548
+    },
+    "flight_to_radio": {
+      "baseline": 98.7579,
+      "intervention": 98.6143,
+      "recovery": 99.0453
+    },
+    "radio_to_crypto": {
+      "baseline": 98.5592,
+      "intervention": 1.9245,
+      "recovery": 98.9788
+    }
+  },
+  "command_enable_ack": true,
+  "command_initial_resume_ack": true,
+  "no_authorized_TO_pause": true,
+  "flight_running_during_radio_pause": true,
+  "radio_capture_complete": true,
+  "ground_suppression_recovery": true,
+  "flight_to_radio_continues_during_pause": true,
+  "malformed_records": {},
+  "verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+  "labels": {
+    "baseline": "benign_normal",
+    "intervention": "externally_injected_process_halt_SURROGATE_NOT_REAL_ATTACK",
+    "recovery": "benign_normal"
+  },
+  "scope": "Docker pause radio-simulator process. Not RF jamming; not proof of unauthorized malicious adversary or real space RF conditions. No IDS evaluated."
+}

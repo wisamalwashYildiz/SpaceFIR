@@ -1,0 +1,546 @@
+{
+  "stage": "SPACEIDS_N12_CROSS_EVENT_DOMAIN_SHARED_EXACT_GATE",
+  "status": "SYNTHETIC_CORRECTNESS_NOT_Q1_NOVELTY",
+  "source_n10_sha256": "3a6c3c7580556ab047b9a3c24a78e5f0df22506fae9a4a4ec1c49dbad1f4cf25",
+  "real_signature_frequency_source": 837,
+  "claim_boundary": "All three-stage event truths and evidence observations are synthetic; N10 only supplies frequency weights. No receiver evidence, identity proof, actual attacks or live provenance.",
+  "model": {
+    "causal_histories": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "budget": 1,
+    "domains": 5,
+    "shared_bad_domains_across_events": true,
+    "missing_is_not_negative": true
+  },
+  "cases": 1200,
+  "seed": 42019,
+  "aggregate": {
+    "joint": {
+      "decided": 772,
+      "correct": 772,
+      "wrong": 0,
+      "abstentions": 428
+    },
+    "eventwise": {
+      "decided": 731,
+      "correct": 731,
+      "wrong": 0,
+      "abstentions": 469
+    },
+    "majority": {
+      "decided": 822,
+      "correct": 709,
+      "wrong": 113,
+      "abstentions": 378
+    },
+    "joint_true_feasible": 1000,
+    "joint_ambiguity": 228,
+    "joint_infeasible": 200,
+    "joint_unique_vs_eventwise": 41
+  },
+  "by_scenario": {
+    "clean": {
+      "joint": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "eventwise": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "majority": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "joint_true_feasible": 200,
+      "joint_ambiguity": 0,
+      "joint_infeasible": 0,
+      "joint_unique_vs_eventwise": 0
+    },
+    "single_flip": {
+      "joint": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "eventwise": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "majority": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "joint_true_feasible": 200,
+      "joint_ambiguity": 0,
+      "joint_infeasible": 0,
+      "joint_unique_vs_eventwise": 0
+    },
+    "single_suppress": {
+      "joint": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "eventwise": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "majority": {
+        "decided": 200,
+        "correct": 200,
+        "wrong": 0,
+        "abstentions": 0
+      },
+      "joint_true_feasible": 200,
+      "joint_ambiguity": 0,
+      "joint_infeasible": 0,
+      "joint_unique_vs_eventwise": 0
+    },
+    "complementary": {
+      "joint": {
+        "decided": 108,
+        "correct": 108,
+        "wrong": 0,
+        "abstentions": 92
+      },
+      "eventwise": {
+        "decided": 67,
+        "correct": 67,
+        "wrong": 0,
+        "abstentions": 133
+      },
+      "majority": {
+        "decided": 15,
+        "correct": 0,
+        "wrong": 15,
+        "abstentions": 185
+      },
+      "joint_true_feasible": 200,
+      "joint_ambiguity": 92,
+      "joint_infeasible": 0,
+      "joint_unique_vs_eventwise": 41
+    },
+    "sparse": {
+      "joint": {
+        "decided": 64,
+        "correct": 64,
+        "wrong": 0,
+        "abstentions": 136
+      },
+      "eventwise": {
+        "decided": 64,
+        "correct": 64,
+        "wrong": 0,
+        "abstentions": 136
+      },
+      "majority": {
+        "decided": 109,
+        "correct": 109,
+        "wrong": 0,
+        "abstentions": 91
+      },
+      "joint_true_feasible": 200,
+      "joint_ambiguity": 136,
+      "joint_infeasible": 0,
+      "joint_unique_vs_eventwise": 0
+    },
+    "over_budget": {
+      "joint": {
+        "decided": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstentions": 200
+      },
+      "eventwise": {
+        "decided": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstentions": 200
+      },
+      "majority": {
+        "decided": 98,
+        "correct": 0,
+        "wrong": 98,
+        "abstentions": 102
+      },
+      "joint_true_feasible": 0,
+      "joint_ambiguity": 0,
+      "joint_infeasible": 200,
+      "joint_unique_vs_eventwise": 0
+    }
+  },
+  "examples": [
+    {
+      "scenario": "clean",
+      "truth": "000",
+      "feasible": [
+        "000"
+      ],
+      "joint": "000",
+      "eventwise": "000",
+      "majority": "000",
+      "observation": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "certificate": {
+        "000": []
+      },
+      "signature": [
+        2362,
+        31,
+        31
+      ]
+    },
+    {
+      "scenario": "single_flip",
+      "truth": "100",
+      "feasible": [
+        "100"
+      ],
+      "joint": "100",
+      "eventwise": "100",
+      "majority": "100",
+      "observation": [
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "certificate": {
+        "100": [
+          3
+        ]
+      },
+      "signature": [
+        2362,
+        31,
+        31
+      ]
+    },
+    {
+      "scenario": "single_suppress",
+      "truth": "100",
+      "feasible": [
+        "100"
+      ],
+      "joint": "100",
+      "eventwise": "100",
+      "majority": "100",
+      "observation": [
+        [
+          1,
+          null,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          null,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          null,
+          0,
+          0,
+          0
+        ]
+      ],
+      "certificate": {
+        "100": []
+      },
+      "signature": [
+        2370,
+        1740,
+        1740
+      ]
+    },
+    {
+      "scenario": "complementary",
+      "truth": "000",
+      "feasible": [
+        "000",
+        "100"
+      ],
+      "joint": null,
+      "eventwise": null,
+      "majority": null,
+      "observation": [
+        [
+          0,
+          null,
+          null,
+          1,
+          null
+        ],
+        [
+          null,
+          null,
+          0,
+          null,
+          null
+        ],
+        [
+          null,
+          0,
+          null,
+          null,
+          0
+        ]
+      ],
+      "certificate": {
+        "000": [
+          3
+        ],
+        "100": [
+          0
+        ]
+      },
+      "signature": [
+        2052,
+        300,
+        300
+      ]
+    },
+    {
+      "scenario": "sparse",
+      "truth": "100",
+      "feasible": [
+        "000",
+        "100"
+      ],
+      "joint": null,
+      "eventwise": null,
+      "majority": null,
+      "observation": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          0,
+          null,
+          0
+        ],
+        [
+          null,
+          0,
+          null,
+          null,
+          0
+        ]
+      ],
+      "certificate": {
+        "000": [],
+        "100": []
+      },
+      "signature": [
+        2160,
+        21,
+        21
+      ]
+    },
+    {
+      "scenario": "over_budget",
+      "truth": "000",
+      "feasible": [],
+      "joint": null,
+      "eventwise": null,
+      "majority": "111",
+      "observation": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certificate": {},
+      "signature": [
+        2321,
+        28,
+        28
+      ]
+    },
+    {
+      "scenario": "clean",
+      "truth": "110",
+      "feasible": [
+        "110"
+      ],
+      "joint": "110",
+      "eventwise": "110",
+      "majority": "110",
+      "observation": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "certificate": {
+        "110": []
+      },
+      "signature": [
+        2051,
+        44,
+        44
+      ]
+    },
+    {
+      "scenario": "single_flip",
+      "truth": "110",
+      "feasible": [
+        "110"
+      ],
+      "joint": "110",
+      "eventwise": "110",
+      "majority": "110",
+      "observation": [
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "certificate": {
+        "110": [
+          1
+        ]
+      },
+      "signature": [
+        2161,
+        102,
+        102
+      ]
+    }
+  ],
+  "novelty_gate": "HOLD: feasibility search is exact but elementary; advantage over eventwise feasibility stems from shared-domain constraints and may be replicated by any equally informed joint baseline."
+}

@@ -1,0 +1,440 @@
+{
+  "stage": "SPACEIDS_N10_REAL_TRACE_IDENTIFIABILITY_GATE",
+  "status": "NON_IDENTIFIABLE_WITH_CURRENT_WITNESS",
+  "run": "/mnt/d/Articles/SpaceIDS/SpaceIDS-Project/results/n4z/n4z_20261025T210019Z_22983",
+  "input_sha256": {
+    "cfs.log": "3b1169115f55860f64da80f05c5ddbe90231cfbb8efa90ca9aa01053d29ade41",
+    "n4z_cfs_debug_audit.json": "944ec333529c9cf432c50b4498d5870eb3de748d06f51b6f233f4e016dd7d0c7"
+  },
+  "local_send_attempts": 837,
+  "local_success_count": 837,
+  "ci_receipt_events": 11,
+  "unique_signatures": 34,
+  "uniquely_signed_events": 2,
+  "events_with_repeated_signature": 835,
+  "distinct_mids": 34,
+  "signature_counts": [
+    {
+      "mid": 2048,
+      "requested_bytes": 164,
+      "return_code": 164,
+      "count": 11
+    },
+    {
+      "mid": 2049,
+      "requested_bytes": 160,
+      "return_code": 160,
+      "count": 10
+    },
+    {
+      "mid": 2051,
+      "requested_bytes": 44,
+      "return_code": 44,
+      "count": 10
+    },
+    {
+      "mid": 2052,
+      "requested_bytes": 300,
+      "return_code": 300,
+      "count": 10
+    },
+    {
+      "mid": 2053,
+      "requested_bytes": 48,
+      "return_code": 48,
+      "count": 10
+    },
+    {
+      "mid": 2056,
+      "requested_bytes": 172,
+      "return_code": 172,
+      "count": 46
+    },
+    {
+      "mid": 2160,
+      "requested_bytes": 21,
+      "return_code": 21,
+      "count": 41
+    },
+    {
+      "mid": 2161,
+      "requested_bytes": 102,
+      "return_code": 102,
+      "count": 107
+    },
+    {
+      "mid": 2186,
+      "requested_bytes": 26,
+      "return_code": 26,
+      "count": 10
+    },
+    {
+      "mid": 2199,
+      "requested_bytes": 68,
+      "return_code": 68,
+      "count": 10
+    },
+    {
+      "mid": 2215,
+      "requested_bytes": 172,
+      "return_code": 172,
+      "count": 10
+    },
+    {
+      "mid": 2218,
+      "requested_bytes": 92,
+      "return_code": 92,
+      "count": 10
+    },
+    {
+      "mid": 2224,
+      "requested_bytes": 200,
+      "return_code": 200,
+      "count": 41
+    },
+    {
+      "mid": 2232,
+      "requested_bytes": 112,
+      "return_code": 112,
+      "count": 10
+    },
+    {
+      "mid": 2282,
+      "requested_bytes": 21,
+      "return_code": 21,
+      "count": 42
+    },
+    {
+      "mid": 2296,
+      "requested_bytes": 37,
+      "return_code": 37,
+      "count": 4
+    },
+    {
+      "mid": 2298,
+      "requested_bytes": 33,
+      "return_code": 33,
+      "count": 8
+    },
+    {
+      "mid": 2320,
+      "requested_bytes": 21,
+      "return_code": 21,
+      "count": 10
+    },
+    {
+      "mid": 2321,
+      "requested_bytes": 28,
+      "return_code": 28,
+      "count": 37
+    },
+    {
+      "mid": 2330,
+      "requested_bytes": 84,
+      "return_code": 84,
+      "count": 9
+    },
+    {
+      "mid": 2336,
+      "requested_bytes": 21,
+      "return_code": 21,
+      "count": 1
+    },
+    {
+      "mid": 2341,
+      "requested_bytes": 29,
+      "return_code": 29,
+      "count": 8
+    },
+    {
+      "mid": 2342,
+      "requested_bytes": 40,
+      "return_code": 40,
+      "count": 33
+    },
+    {
+      "mid": 2346,
+      "requested_bytes": 21,
+      "return_code": 21,
+      "count": 1
+    },
+    {
+      "mid": 2352,
+      "requested_bytes": 33,
+      "return_code": 33,
+      "count": 8
+    },
+    {
+      "mid": 2357,
+      "requested_bytes": 25,
+      "return_code": 25,
+      "count": 8
+    },
+    {
+      "mid": 2362,
+      "requested_bytes": 31,
+      "return_code": 31,
+      "count": 45
+    },
+    {
+      "mid": 2368,
+      "requested_bytes": 18,
+      "return_code": 18,
+      "count": 41
+    },
+    {
+      "mid": 2369,
+      "requested_bytes": 770,
+      "return_code": 770,
+      "count": 41
+    },
+    {
+      "mid": 2370,
+      "requested_bytes": 1740,
+      "return_code": 1740,
+      "count": 41
+    },
+    {
+      "mid": 2371,
+      "requested_bytes": 431,
+      "return_code": 431,
+      "count": 41
+    },
+    {
+      "mid": 2372,
+      "requested_bytes": 513,
+      "return_code": 513,
+      "count": 41
+    },
+    {
+      "mid": 2373,
+      "requested_bytes": 168,
+      "return_code": 168,
+      "count": 41
+    },
+    {
+      "mid": 2451,
+      "requested_bytes": 51,
+      "return_code": 51,
+      "count": 41
+    }
+  ],
+  "debug_capture_datagrams": 914,
+  "aggregate_apid_overlap_upper_bound": 837,
+  "matching_apid_marginal_count": 5,
+  "aggregate_apid_histograms": [
+    {
+      "apid": 0,
+      "local_send_count": 11,
+      "debug_capture_count": 12,
+      "histogram_upper_bound": 11
+    },
+    {
+      "apid": 1,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 3,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 4,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 5,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 8,
+      "local_send_count": 46,
+      "debug_capture_count": 46,
+      "histogram_upper_bound": 46
+    },
+    {
+      "apid": 112,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 113,
+      "local_send_count": 107,
+      "debug_capture_count": 119,
+      "histogram_upper_bound": 107
+    },
+    {
+      "apid": 138,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 151,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 167,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 170,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 176,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 184,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 234,
+      "local_send_count": 42,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 42
+    },
+    {
+      "apid": 248,
+      "local_send_count": 4,
+      "debug_capture_count": 4,
+      "histogram_upper_bound": 4
+    },
+    {
+      "apid": 250,
+      "local_send_count": 8,
+      "debug_capture_count": 9,
+      "histogram_upper_bound": 8
+    },
+    {
+      "apid": 272,
+      "local_send_count": 10,
+      "debug_capture_count": 11,
+      "histogram_upper_bound": 10
+    },
+    {
+      "apid": 273,
+      "local_send_count": 37,
+      "debug_capture_count": 41,
+      "histogram_upper_bound": 37
+    },
+    {
+      "apid": 282,
+      "local_send_count": 9,
+      "debug_capture_count": 9,
+      "histogram_upper_bound": 9
+    },
+    {
+      "apid": 288,
+      "local_send_count": 1,
+      "debug_capture_count": 1,
+      "histogram_upper_bound": 1
+    },
+    {
+      "apid": 293,
+      "local_send_count": 8,
+      "debug_capture_count": 9,
+      "histogram_upper_bound": 8
+    },
+    {
+      "apid": 294,
+      "local_send_count": 33,
+      "debug_capture_count": 37,
+      "histogram_upper_bound": 33
+    },
+    {
+      "apid": 298,
+      "local_send_count": 1,
+      "debug_capture_count": 1,
+      "histogram_upper_bound": 1
+    },
+    {
+      "apid": 304,
+      "local_send_count": 8,
+      "debug_capture_count": 9,
+      "histogram_upper_bound": 8
+    },
+    {
+      "apid": 309,
+      "local_send_count": 8,
+      "debug_capture_count": 9,
+      "histogram_upper_bound": 8
+    },
+    {
+      "apid": 314,
+      "local_send_count": 45,
+      "debug_capture_count": 48,
+      "histogram_upper_bound": 45
+    },
+    {
+      "apid": 320,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 321,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 322,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 323,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 324,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 325,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    },
+    {
+      "apid": 403,
+      "local_send_count": 41,
+      "debug_capture_count": 45,
+      "histogram_upper_bound": 41
+    }
+  ],
+  "interpretation": {
+    "repeated_signature_is_unique_packet_id": false,
+    "aggregate_overlap_is_delivered_count": false,
+    "capture_channel": "udp/5013:active-gs; separate from truth42sim udp/5111",
+    "independent_receipt_per_packet_verified": false,
+    "explanation": "Current witness has MID, requested byte count, socket return code. Repeated signatures are observationally indistinguishable, and UDP/5013 may represent a different output/debug channel. Marginal APID equality/overlap never establishes pairing or delivery.",
+    "necessary_next_evidence": "Capture the exact packet bytes and time at the actual TO_LAB UDP destination and independently retain a sender-side packet digest/sequence at the send boundary; pair by (digest, sequence, endpoint, time window) under explicit collision and buffering assumptions."
+  },
+  "research_gate": "HOLD_PACKET_LEVEL_PROVENANCE__READY_FOR_EVENT_SIGNATURE_AMBIGUITY_STUDY"
+}

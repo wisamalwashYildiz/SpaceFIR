@@ -1,0 +1,285 @@
+{
+  "stage": "N18_N14_REAL_FLIGHT_TO_RADIO_OBSERVABILITY",
+  "guard_s": 2.0,
+  "source": "N14 existing packet capture; no new simulator",
+  "trials": [
+    {
+      "trial": "authorized_03",
+      "class": "authorized",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232701Z_24385",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1025,
+          "flight_radio_all_udp": 2053,
+          "total_capture_frames": 10291,
+          "duration_s": 10.39054,
+          "udp_5011_per_s": 98.64743
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 0,
+          "flight_radio_all_udp": 2,
+          "total_capture_frames": 6340,
+          "duration_s": 10.56591,
+          "udp_5011_per_s": 0.0
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1020,
+          "flight_radio_all_udp": 2043,
+          "total_capture_frames": 10290,
+          "duration_s": 10.32836,
+          "udp_5011_per_s": 98.75723
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "367d60d079d87db46f857b39eaebbbe152a74418407627a1c7db4f32df8e841a",
+      "retention_fraction": 0.0
+    },
+    {
+      "trial": "external_fault_surrogate_03",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232950Z_29319",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1094,
+          "flight_radio_all_udp": 2190,
+          "total_capture_frames": 11023,
+          "duration_s": 11.07129,
+          "udp_5011_per_s": 98.81418
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 1099,
+          "flight_radio_all_udp": 2198,
+          "total_capture_frames": 2198,
+          "duration_s": 11.11324,
+          "udp_5011_per_s": 98.89104
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1087,
+          "flight_radio_all_udp": 2177,
+          "total_capture_frames": 10963,
+          "duration_s": 11.00381,
+          "udp_5011_per_s": 98.78399
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "f9ab32f0c215ed27d65b0f6a3bfbabd60f5b8edf88ec2b5902a13f15a1922cd2",
+      "retention_fraction": 1.00078
+    },
+    {
+      "trial": "authorized_02",
+      "class": "authorized",
+      "partition": "development",
+      "runid": "n4z_20261024T233316Z_12260",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1015,
+          "flight_radio_all_udp": 2032,
+          "total_capture_frames": 10219,
+          "duration_s": 10.26365,
+          "udp_5011_per_s": 98.89266
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 0,
+          "flight_radio_all_udp": 3,
+          "total_capture_frames": 6312,
+          "duration_s": 10.49032,
+          "udp_5011_per_s": 0.0
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1013,
+          "flight_radio_all_udp": 2029,
+          "total_capture_frames": 10215,
+          "duration_s": 10.25978,
+          "udp_5011_per_s": 98.73504
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "412d1baf5129e18fb530a62d4a71d3027e8100ac186fd9dc8313a2e5cf5e061e",
+      "retention_fraction": 0.0
+    },
+    {
+      "trial": "external_fault_surrogate_02",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "runid": "n4z_20261024T233604Z_3204",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1096,
+          "flight_radio_all_udp": 2195,
+          "total_capture_frames": 11055,
+          "duration_s": 11.09503,
+          "udp_5011_per_s": 98.78296
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 1094,
+          "flight_radio_all_udp": 2188,
+          "total_capture_frames": 2188,
+          "duration_s": 11.06901,
+          "udp_5011_per_s": 98.83449
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1092,
+          "flight_radio_all_udp": 2187,
+          "total_capture_frames": 11008,
+          "duration_s": 11.04258,
+          "udp_5011_per_s": 98.88991
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "1a8e1d7420f22575b7e546e61da19990a6066142208117e229b36f0ff3654a7f",
+      "retention_fraction": 1.00052
+    },
+    {
+      "trial": "external_fault_surrogate_01",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "runid": "n4z_20261024T233930Z_11514",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1097,
+          "flight_radio_all_udp": 2197,
+          "total_capture_frames": 11063,
+          "duration_s": 11.09752,
+          "udp_5011_per_s": 98.85092
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 1095,
+          "flight_radio_all_udp": 2190,
+          "total_capture_frames": 2190,
+          "duration_s": 11.06881,
+          "udp_5011_per_s": 98.92666
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1090,
+          "flight_radio_all_udp": 2183,
+          "total_capture_frames": 11002,
+          "duration_s": 11.04363,
+          "udp_5011_per_s": 98.69945
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "a2e1e6b516cadf1ac5061afab58b61688244ab41d2ecafd74aa2ae73de465c7e",
+      "retention_fraction": 1.00077
+    },
+    {
+      "trial": "authorized_01",
+      "class": "authorized",
+      "partition": "development",
+      "runid": "n4z_20261024T234257Z_7483",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1016,
+          "flight_radio_all_udp": 2034,
+          "total_capture_frames": 10255,
+          "duration_s": 10.29939,
+          "udp_5011_per_s": 98.64665
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 0,
+          "flight_radio_all_udp": 2,
+          "total_capture_frames": 6348,
+          "duration_s": 10.56836,
+          "udp_5011_per_s": 0.0
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1016,
+          "flight_radio_all_udp": 2034,
+          "total_capture_frames": 10248,
+          "duration_s": 10.29289,
+          "udp_5011_per_s": 98.70888
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "5146c589892aea2f9a912bc8d5a1d6f7984ee77e8522715b7230a35f13eea91d",
+      "retention_fraction": 0.0
+    },
+    {
+      "trial": "authorized_04",
+      "class": "authorized",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234546Z_30662",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1014,
+          "flight_radio_all_udp": 2030,
+          "total_capture_frames": 10228,
+          "duration_s": 10.26932,
+          "udp_5011_per_s": 98.74068
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 0,
+          "flight_radio_all_udp": 2,
+          "total_capture_frames": 6312,
+          "duration_s": 10.50145,
+          "udp_5011_per_s": 0.0
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1010,
+          "flight_radio_all_udp": 2022,
+          "total_capture_frames": 10190,
+          "duration_s": 10.23165,
+          "udp_5011_per_s": 98.71329
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "ad34640bc567c7be9945a83d6ad0987d49c39cc1ad3b479f6a3394dc2ec428f0",
+      "retention_fraction": 0.0
+    },
+    {
+      "trial": "external_fault_surrogate_04",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234834Z_25427",
+      "flight_ip": "172.21.0.4",
+      "radio_ip": "172.21.0.18",
+      "phase": {
+        "baseline": {
+          "flight_radio_udp_5011": 1096,
+          "flight_radio_all_udp": 2195,
+          "total_capture_frames": 11062,
+          "duration_s": 11.10881,
+          "udp_5011_per_s": 98.66044
+        },
+        "intervention": {
+          "flight_radio_udp_5011": 1094,
+          "flight_radio_all_udp": 2188,
+          "total_capture_frames": 2188,
+          "duration_s": 11.07711,
+          "udp_5011_per_s": 98.76224
+        },
+        "recovery": {
+          "flight_radio_udp_5011": 1090,
+          "flight_radio_all_udp": 2183,
+          "total_capture_frames": 11005,
+          "duration_s": 11.04656,
+          "udp_5011_per_s": 98.67328
+        }
+      },
+      "malformed_capture_lines": 0,
+      "source_sha256": "35dc7bdc2c190f71813c2b2bbb32d4138d6b3ed872bc5850dbdec48a18ddf785",
+      "retention_fraction": 1.00103
+    }
+  ],
+  "errors": 0,
+  "limitations": [
+    "Radio-container passive capture is privileged testbed instrumentation, not ground-accessible or independently trusted on-orbit telemetry.",
+    "Ingress to radio namespace does not itself prove RF emission, radio application acceptance, or attack attribution.",
+    "No published IDS algorithm is evaluated; descriptive observability only."
+  ]
+}

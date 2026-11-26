@@ -1,0 +1,1166 @@
+OS_Posix_GetSchedulerParams():191:Policy 1: available, min-max: 1-99
+OS_Posix_GetSchedulerParams():191:Policy 2: available, min-max: 1-99
+OS_Posix_TaskAPI_Impl_Init():377:Selected policy 2 for RT tasks, root task = 99
+CFE_PSP: Starting the cFE with a POWER ON reset.
+CFE_PSP: Clearing out CFE CDS Shared memory segment.
+CFE_PSP: Clearing out CFE Reset Shared memory segment.
+CFE_PSP: Clearing out CFE User Reserved Shared memory segment.
+2000-001-00:00:06.23000 CFE_ES_SetupResetVariables: POWER ON RESET due to Power Cycle (Power Cycle).
+2000-001-00:00:06.23000 CFE_ES_Main: CFE_ES_Main in EARLY_INIT state
+CFE_PSP: CFE_PSP_AttachExceptions Called
+2000-001-00:00:06.23000 CFE_ES_Main: CFE_ES_Main entering CORE_STARTUP state
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Starting Object Creation calls.
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Calling CFE_Config_Init
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Calling CFE_ES_CDSEarlyInit
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Calling CFE_EVS_EarlyInit
+2000-001-00:00:06.23000 CFE_EVS_EarlyInit: Event Log cleared following power-on reset
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Calling CFE_SB_EarlyInit
+2000-001-00:00:06.23000 CFE_ES_CreateObjects: Calling CFE_TIME_EarlyInit
+2000-001-00:00:00.00000 CFE_ES_CreateObjects: Calling CFE_TBL_EarlyInit
+2000-001-00:00:00.00000 CFE_ES_CreateObjects: Calling CFE_FS_EarlyInit
+EVS Port1 EVS Port1 42/1/CFE_EVS 1: cFE EVS Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+2000-001-00:00:00.14999 CFE_SB_AppInit: Registered 4 events for filtering
+EVS Port1 EVS Port1 42/1/CFE_SB 1: cFE SB Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_SB
+EVS Port1 EVS Port1 42/1/CFE_ES 1: cFE ES Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 2: cFS Versions: cfe v7.0.0-rc4+dev370, osal v6.0.0-rc4+dev223, psp v1.6.0-rc4+dev67. cFE chksm 38485
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 91: Version Info: Mission NOS3, version (null)
+EVS Port1 EVS Port1 42/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_ES
+EVS Port1 EVS Port1 42/1/CFE_ES 92: Build 202610252030 by root@80510f3f2ccd, config ../cfg/build/nos3
+EVS Port1 EVS Port1 42/1/CFE_TIME 1: cFE TIME Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+EVS Port1 EVS Port1 42/1/CFE_TBL 1: cFE TBL Initialized:  cFE DEVELOPMENT BUILD v7.0.0-rc4+dev370 (Codename: Draco), Last Official Release: cfe v6.7.0
+2000-001-00:00:00.50000 CFE_ES_CreateObjects: Finished ES CreateObject table entries.
+2000-001-00:00:00.50000 CFE_ES_Main: CFE_ES_Main entering CORE_READY state
+2000-001-00:00:00.51000 CFE_ES_StartApplications: Opened ES App Startup file: /cf/cfe_es_startup.scr
+2000-001-00:00:00.51000 CFE_ES_ParseFileEntry: Loading shared library: /cf/cryptolib.so
+2000-001-00:00:00.55999 CFE_ES_ParseFileEntry: Loading shared library: /cf/hwlib.so
+HWLIB Initialized. Version 2.0.0.0 
+2000-001-00:00:00.56999 CFE_ES_ParseFileEntry: Loading shared library: /cf/io_lib.so
+2000-001-00:00:00.57999 CFE_ES_ParseFileEntry: Loading file: /cf/sch.so, APP: SCH
+2000-001-00:00:00.58999 CFE_ES_ParseFileEntry: Loading file: /cf/ci.so, APP: CI
+2000-001-00:00:00.59999 CFE_ES_ParseFileEntry: Loading file: /cf/to.so, APP: TO
+2000-001-00:00:00.60999 CFE_ES_ParseFileEntry: Loading file: /cf/ci_lab.so, APP: CI_LAB_APP
+2000-001-00:00:00.61999 CFE_ES_ParseFileEntry: Loading file: /cf/to_lab.so, APP: TO_LAB_APP
+2000-001-00:00:00.62999 CFE_ES_ParseFileEntry: Loading file: /cf/cf.so, APP: CF
+EVS Port1 EVS Port1 42/1/SCH 13: OS Timer Accuracy (10000 > reqd 101 usec) requires Minor Frame MET sync
+EVS Port1 EVS Port1 42/1/SCH 1: SCH Initialized. Version 2.2.1.0
+2000-001-00:00:00.63999 CFE_ES_ParseFileEntry: Loading file: /cf/ds.so, APP: DS
+2000-001-00:00:00.63999 CFE_EVS_Register: Filter limit truncated to 8
+EVS Port1 EVS Port1 42/1/CI 2: Application initialized
+2000-001-00:00:00.64999 CFE_ES_ParseFileEntry: Loading file: /cf/fm.so, APP: FM
+2000-001-00:00:00.64999 CFE_EVS_Register: Filter limit truncated to 8
+EVS Port1 EVS Port1 42/1/TO 2: Application initialized
+2000-001-00:00:00.65999 CFE_ES_ParseFileEntry: Loading file: /cf/lc.so, APP: LC
+2000-001-00:00:00.65999 CI_LAB listening on UDP port: 5012
+EVS Port1 EVS Port1 42/1/CI_LAB_APP 3: CI Lab Initialized. CI Lab App DEVELOPMENT BUILD v2.5.0-rc4+dev43, Last Official Release: v2.3.0
+2000-001-00:00:00.65999 CFE_ES_ParseFileEntry: Loading file: /cf/sc.so, APP: SC
+EVS Port1 EVS Port1 42/1/TO_LAB_APP 1: TO Lab Initialized. TO Lab DEVELOPMENT BUILD v2.5.0-rc4+dev45, Last Official Release: v2.3.0, Awaiting enable command.
+2000-001-00:00:00.67999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_adcs.so, APP: ADCS
+EVS Port1 EVS Port1 42/1/CF 20: CF Initialized. Version 3.0.99.0
+2000-001-00:00:00.68999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_css.so, APP: CSS
+EVS Port1 EVS Port1 42/1/DS 10: Destination file table verify results: good entries = 7, bad = 0, unused = 9
+EVS Port1 EVS Port1 42/1/DS 12: Filter table verify results: good entries = 16, bad = 0, unused = 240
+EVS Port1 EVS Port1 42/1/DS 1: Application initialized, version 2.6.99.0, data at 0x7f7bba3c5480
+EVS Port1 EVS Port1 42/1/FM 97: Free Space Table verify results: good entries = 3, bad = 0, unused = 5
+EVS Port1 EVS Port1 42/1/FM 1: Initialization complete: version 2.6.99.0
+EVS Port1 EVS Port1 42/1/LC 56: WDT verify results: good = 21, bad = 0, unused = 155
+EVS Port1 EVS Port1 42/1/LC 66: ADT verify results: good = 12, bad = 0, unused = 164
+EVS Port1 EVS Port1 42/1/LC 23: LC use of Critical Data Store disabled, activity mask = 0x00991990
+EVS Port1 EVS Port1 42/1/LC 2: LC Initialized. Version 2.2.99.0
+2000-001-00:00:00.71999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_eps.so, APP: EPS
+EVS Port1 EVS Port1 42/1/CSS 1: GENERIC_CSS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.75000 CFE_ES_ParseFileEntry: Loading file: /cf/generic_fss.so, APP: FSS
+EVS Port1 EVS Port1 42/1/ADCS 1: Generic_ADCS App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/FM 89: Child Task initialization complete
+2000-001-00:00:00.77999 CFE_ES_ParseFileEntry: Loading file: /cf/novatel_oem615.so, APP: NAV
+2000-001-00:00:00.79999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_imu.so, APP: IMU
+EVS Port1 EVS Port1 42/1/FSS 1: GENERIC_FSS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.80999 CFE_ES_ParseFileEntry: Loading file: /cf/mgr.so, APP: MGR
+EVS Port1 EVS Port1 42/1/EPS 1: GENERIC_EPS App Initialized. Version 1.0.0.0
+2000-001-00:00:00.81999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_mag.so, APP: MAG
+2000-001-00:00:00.82999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_radio.so, APP: RADIO
+EVS Port1 EVS Port1 42/1/NAV 12: NOVATEL_OEM615: RESET counters command received
+EVS Port1 EVS Port1 42/1/NAV 1: NOVATEL_OEM615 App Initialized. Version 1.0.0.0
+2000-001-00:00:00.83999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_rw.so, APP: RW
+EVS Port1 EVS Port1 42/1/IMU 1: GENERIC_IMU App Initialized. Version 1.0.0.0
+2000-001-00:00:00.85999 CFE_ES_ParseFileEntry: Loading file: /cf/sample.so, APP: SAMPLE
+   [1;37m*                                      *                    *
+       *                                                  *                *             
+[1;37m            ]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]][0m
+[32m          ]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]] [0m
+[1;33m    [1;37m*[1;33m    ]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]]  ]]]]]]]]]]]]]]]]            ]]]]]]  [0m
+[33m         ]]]]]]              ]]]]]]       ]]]]]]]                     ]]]]]]   [0m
+[1;31m         ]]]]]]]]       [1;37m*[0m[1;31m   ]]]]]]       ]]]]]]]]]]]]]]   ]]]]]]]]   ]]]]]]    [0m
+[1;35m [1;37m*[1;35m        ]]]]]]]]         ]]]]]]       ]]]]]]]]]]]]]]   ]]]]]]]]   ]]]]]]     [0m
+[1;34m             ]]]]]]      ]]]]]]]  [1;37m*[1;34m    ]]]]]]]                     ]]]]]]      [0m
+[1;37m   ]]]]]]]]]]]]]]]      ]]]]]]]       ]]]]]]]   FLIGHT SOFTWARE   ]]]]]]     *  [0m
+[37m  ]]]]]]]]]]]]]]]      ]]]]]]]       ]]]]]]]                     ]]]]]]        [0m
+[1;30m ]]]]]]]]]]]]]]       ]]]]]]]       ]]]]]]]                     ]]]]]][0m
+[1;37m      *                        *                        *                         *
+ *                                     *                                *               *
+                *
+
+CFE_PSP: Reset Type: PO
+2026-11-26 11:38:33.577991 [ ERROR ] NosEngine.Client - CInterface: caught exception in NE_bus_set_time, set time is not enabled, for bus (command) in NosEngine::Client::Bus::set_time(NosEngine::Common::SimTime, size_t) at client/src/Bus.cpp:374
+CFE_PSP: Default Reset SubType = 1
+CFE_PSP: Default CPU ID = 1
+CFE_PSP: Default Spacecraft ID = 42
+CFE_PSP: Default CPU Name: cpu1
+initializing nos engine link...
+CFE_PSP: initializing module 'eeprom_notimpl' with ID 0110ff00
+CFE_PSP: EEPROM access not implemented
+CFE_PSP: initializing module 'port_notimpl' with ID 0110ff01
+CFE_PSP: I/O Port access not implemented
+CFE_PSP: initializing module 'ram_notimpl' with ID 0110ff02
+CFE_PSP: Physical RAM access not implemented
+MGR: Calling OS_SetLocalTime with ticks: 3300000000005000
+EVS Port1 EVS Port1 42/1/MGR 1: MGR App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/SC 21: RTS table files not loaded at initialization = 0 of 64
+EVS Port1 EVS Port1 42/1/SC 9: SC Initialized. Version 3.1.99.0
+2000-001-00:00:00.86999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_st.so, APP: ST
+EVS Port1 EVS Port1 42/1/MAG 1: GENERIC_MAG App Initialized. Version 1.0.0.0
+2000-001-00:00:00.86999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_thruster.so, APP: THRUSTER
+EVS Port1 EVS Port1 42/1/RADIO 1: GENERIC_RADIO App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/NAV 46: NOVATEL_OEM615: child task started, runStatus = 1
+2000-001-00:00:00.87999 CFE_ES_ParseFileEntry: Loading file: /cf/generic_torquer.so, APP: TORQUER
+EVS Port1 EVS Port1 42/1/SAMPLE 12: SAMPLE: RESET counters command received
+EVS Port1 EVS Port1 42/1/SAMPLE 1: SAMPLE App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/ST 1: GENERIC_STAR_TRACKER App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/THRUSTER 1: GENERIC_THRUSTER App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/RADIO 51: GENERIC_RADIO: Device task registration complete
+EVS Port1 EVS Port1 42/1/RW 1: GENERIC_RW App Initialized. Version 0.1.0.0
+EVS Port1 EVS Port1 42/1/CFE_TIME 21: Stop FLYWHEEL
+2000-001-00:00:01.05000 CFE_ES_Main: Startup Sync failed - Applications may not have all initialized
+2000-001-00:00:01.05000 CFE_ES_Main: CFE_ES_Main entering APPS_INIT state
+2000-001-00:00:02.05000 CFE_ES_Main: Startup Sync failed - Applications may not have all started
+2000-001-00:00:02.05000 CFE_ES_Main: CFE_ES_Main entering OPERATIONAL state
+MGR: TimeTics = 3200000000001000 
+EVS Port1 EVS Port1 42/1/TORQUER 1: GENERIC_TORQUER App Initialized. Version 1.0.0.0
+EVS Port1 EVS Port1 42/1/SC 73: RTS Number 001 Started
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+EVS Port1 EVS Port1 42/1/SCH 21: Major Frame Sync too noisy (Slot 1). Disabling synchronization.
+EVS Port1 EVS Port1 42/1/DS 35: APP STATE command: state = 1
+EVS Port1 EVS Port1 42/1/TO_LAB_APP 3: TO telemetry output enabled for IP active-gs
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=1 sec=6 sub=1889785610 hdr=0808c02500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=2 sec=6 sub=1889785610 hdr=0800c001009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=3 sec=6 sub=2319282340 hdr=08eac004000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=4 sec=6 sub=3178275799 hdr=093ac0040018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=5 sec=7 sub=171798692 hdr=08b0c00500c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=6 sec=7 sub=171798692 hdr=0870c005000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=7 sec=7 sub=171798692 hdr=0993c005002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=8 sec=7 sub=601295422 hdr=0940c005000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=9 sec=7 sub=601295422 hdr=0941c00502fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=10 sec=7 sub=601295422 hdr=0942c00506c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=11 sec=7 sub=601295422 hdr=0943c00501a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=12 sec=7 sub=601295422 hdr=0944c00501fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=13 sec=7 sub=601295422 hdr=0945c00500a1
+EVS Port1 EVS Port1 42/1/SC 121: Enable RTS group: FirstID=3, LastID=64, Modified=62
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=14 sec=7 sub=1460288881 hdr=0808c02600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=15 sec=7 sub=2319282340 hdr=08eac005000e
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=16 sec=7 sub=2748779070 hdr=0808c02700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=17 sec=7 sub=2748779070 hdr=091ac001004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=18 sec=7 sub=3178275799 hdr=093ac0050018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=19 sec=8 sub=171798692 hdr=08b0c00600c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=20 sec=8 sub=171798692 hdr=0870c006000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=21 sec=8 sub=171798692 hdr=0993c006002c
+
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=22 sec=8 sub=601295422 hdr=0940c006000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=23 sec=8 sub=601295422 hdr=0941c00602fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=24 sec=8 sub=601295422 hdr=0942c00606c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=25 sec=8 sub=601295422 hdr=0943c00601a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=26 sec=8 sub=601295422 hdr=0944c00601fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=27 sec=8 sub=601295422 hdr=0945c00600a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=28 sec=8 sub=601295422 hdr=0808c02800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=29 sec=8 sub=601295422 hdr=0930c001001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=30 sec=8 sub=601295422 hdr=088ac0020013
+EVS Port1 EVS Port1 42/1/LC 28: Set LC state command: new state = 1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=31 sec=8 sub=1460288881 hdr=0808c02900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=32 sec=8 sub=1889785610 hdr=08fac002001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=33 sec=8 sub=1889785610 hdr=0935c0020012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=34 sec=8 sub=1889785610 hdr=08aac0020055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=35 sec=8 sub=2319282340 hdr=08eac006000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=36 sec=8 sub=3178275799 hdr=0910c002000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=37 sec=8 sub=3178275799 hdr=093ac0060018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=38 sec=9 sub=171798692 hdr=08b0c00700c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=39 sec=9 sub=171798692 hdr=0870c007000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=40 sec=9 sub=171798692 hdr=0993c007002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=41 sec=9 sub=601295422 hdr=0940c007000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=42 sec=9 sub=601295422 hdr=0941c00702fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=43 sec=9 sub=601295422 hdr=0942c00706c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=44 sec=9 sub=601295422 hdr=0943c00701a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=45 sec=9 sub=601295422 hdr=0944c00701fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=46 sec=9 sub=601295422 hdr=0945c00700a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=47 sec=9 sub=601295422 hdr=08b8c0020069
+EVS Port1 EVS Port1 42/1/SC 73: RTS Number 003 Started
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=48 sec=9 sub=1460288881 hdr=0808c02a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=49 sec=9 sub=1460288881 hdr=08a7c00200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=50 sec=9 sub=2319282340 hdr=08eac007000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2336 req=21 rc=21 id=51 sec=9 sub=2319282340 hdr=0920c002000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=52 sec=9 sub=3178275799 hdr=093ac0070018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=53 sec=9 sub=3607772529 hdr=0925c0020016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=54 sec=10 sub=171798692 hdr=0897c002003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=55 sec=10 sub=171798692 hdr=08b0c00800c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=56 sec=10 sub=171798692 hdr=0870c008000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=57 sec=10 sub=171798692 hdr=0801c0020099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=58 sec=10 sub=171798692 hdr=0993c008002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=59 sec=10 sub=601295422 hdr=0940c008000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=60 sec=10 sub=601295422 hdr=0941c00802fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=61 sec=10 sub=601295422 hdr=0942c00806c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=62 sec=10 sub=601295422 hdr=0943c00801a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=63 sec=10 sub=601295422 hdr=0944c00801fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=64 sec=10 sub=601295422 hdr=0945c00800a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=65 sec=10 sub=601295422 hdr=0803c0020025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=66 sec=10 sub=1030792151 hdr=0805c0020029
+EVS Port1 EVS Port1 42/1/LC 38: Reset AP stats command: AP = 26
+EVS Port1 EVS Port1 42/1/CSS 14: GENERIC_CSS: Device enabled
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=67 sec=10 sub=1460288881 hdr=0808c02b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=68 sec=10 sub=1460288881 hdr=0808c02c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=69 sec=10 sub=1460288881 hdr=0804c0020125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=70 sec=10 sub=1889785610 hdr=0800c002009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=71 sec=10 sub=2319282340 hdr=08eac008000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=72 sec=10 sub=3178275799 hdr=093ac0080018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2346 req=21 rc=21 id=73 sec=10 sub=3607772529 hdr=092ac002000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=74 sec=11 sub=171798692 hdr=08b0c00900c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=75 sec=11 sub=171798692 hdr=0870c009000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=76 sec=11 sub=171798692 hdr=0911c0010015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=77 sec=11 sub=171798692 hdr=0993c009002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=78 sec=11 sub=601295422 hdr=0940c009000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=79 sec=11 sub=601295422 hdr=0941c00902fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=80 sec=11 sub=601295422 hdr=0942c00906c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=81 sec=11 sub=601295422 hdr=0943c00901a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=82 sec=11 sub=601295422 hdr=0944c00901fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=83 sec=11 sub=601295422 hdr=0945c00900a1
+EVS Port1 EVS Port1 42/1/LC 33: Set AP state command: AP = 26, New state = 1
+EVS Port1 EVS Port1 42/1/FSS 14: GENERIC_FSS: Device enabled
+EVS Port1 EVS Port1 42/1/FSS 13: GENERIC_FSS: Enable command received
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=84 sec=11 sub=1460288881 hdr=0808c02d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=85 sec=11 sub=1460288881 hdr=0808c02e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=86 sec=11 sub=1460288881 hdr=0808c02f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=87 sec=11 sub=2319282340 hdr=08eac009000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=88 sec=11 sub=3178275799 hdr=093ac0090018
+EVS Port1 EVS Port1 42/1/FSS 31: GENERIC_FSS: Request device data reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=89 sec=12 sub=171798692 hdr=08b0c00a00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=90 sec=12 sub=171798692 hdr=0870c00a000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=91 sec=12 sub=171798692 hdr=0808c03000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=92 sec=12 sub=171798692 hdr=0911c0020015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=93 sec=12 sub=171798692 hdr=0993c00a002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=94 sec=12 sub=601295422 hdr=0940c00a000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=95 sec=12 sub=601295422 hdr=0941c00a02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=96 sec=12 sub=601295422 hdr=0942c00a06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=97 sec=12 sub=601295422 hdr=0943c00a01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=98 sec=12 sub=601295422 hdr=0944c00a01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=99 sec=12 sub=601295422 hdr=0945c00a00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=100 sec=12 sub=601295422 hdr=088ac0030013
+EVS Port1 EVS Port1 42/1/IMU 13: GENERIC_IMU: Enable command received
+EVS Port1 EVS Port1 42/1/LC 38: Reset AP stats command: AP = 25
+EVS Port1 EVS Port1 42/1/IMU 14: GENERIC_IMU: Device enabled
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=101 sec=12 sub=1460288881 hdr=0808c03100a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=102 sec=12 sub=1460288881 hdr=0808c03200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=103 sec=12 sub=1460288881 hdr=0808c03300a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=104 sec=12 sub=1889785610 hdr=08aac0030055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=105 sec=12 sub=2319282340 hdr=08eac00a000e
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=106 sec=12 sub=2748779070 hdr=0808c03400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=107 sec=12 sub=2748779070 hdr=091ac002004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=108 sec=12 sub=3178275799 hdr=0910c003000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=109 sec=12 sub=3178275799 hdr=093ac00a0018
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=110 sec=13 sub=171798692 hdr=08b0c00b00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=111 sec=13 sub=171798692 hdr=0870c00b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=112 sec=13 sub=171798692 hdr=0808c03500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=113 sec=13 sub=171798692 hdr=0911c0030015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=114 sec=13 sub=171798692 hdr=0993c00b002c
+
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=115 sec=13 sub=601295422 hdr=0940c00b000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=116 sec=13 sub=601295422 hdr=0941c00b02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=117 sec=13 sub=601295422 hdr=0942c00b06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=118 sec=13 sub=601295422 hdr=0943c00b01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=119 sec=13 sub=601295422 hdr=0944c00b01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=120 sec=13 sub=601295422 hdr=0945c00b00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=121 sec=13 sub=601295422 hdr=08b8c0030069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=122 sec=13 sub=601295422 hdr=0808c03600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=123 sec=13 sub=601295422 hdr=0930c002001a
+MGR: TimeTics = 3200000000002000 
+EVS Port1 EVS Port1 42/1/LC 33: Set AP state command: AP = 25, New state = 1
+EVS Port1 EVS Port1 42/1/MAG 13: GENERIC_MAG: Enable command received
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37 id=124 sec=13 sub=1460288881 hdr=08f8c002001e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=125 sec=13 sub=1460288881 hdr=0808c03700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=126 sec=13 sub=1460288881 hdr=0808c03800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=127 sec=13 sub=1460288881 hdr=08a7c00300a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=128 sec=13 sub=1889785610 hdr=08fac003001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=129 sec=13 sub=1889785610 hdr=0935c0030012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=130 sec=13 sub=2319282340 hdr=08eac00b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=131 sec=13 sub=3178275799 hdr=093ac00b0018
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=132 sec=14 sub=171798692 hdr=0897c003003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=133 sec=14 sub=171798692 hdr=08b0c00c00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=134 sec=14 sub=171798692 hdr=0870c00c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=135 sec=14 sub=171798692 hdr=0808c03900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=136 sec=14 sub=171798692 hdr=0911c0040015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=137 sec=14 sub=171798692 hdr=0801c0030099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=138 sec=14 sub=171798692 hdr=0993c00c002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=139 sec=14 sub=601295422 hdr=0940c00c000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=140 sec=14 sub=601295422 hdr=0941c00c02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=141 sec=14 sub=601295422 hdr=0942c00c06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=142 sec=14 sub=601295422 hdr=0943c00c01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=143 sec=14 sub=601295422 hdr=0944c00c01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=144 sec=14 sub=601295422 hdr=0945c00c00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=145 sec=14 sub=601295422 hdr=0803c0030025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=146 sec=14 sub=1030792151 hdr=0805c0030029
+EVS Port1 EVS Port1 42/1/MGR 24: MGR: Set science status command received [0]
+EVS Port1 EVS Port1 42/1/SC 86: RTS 001 Execution Completed
+EVS Port1 EVS Port1 42/1/TORQUER 13: GENERIC_TORQUER: Enable command received
+EVS Port1 EVS Port1 42/1/TORQUER 14: GENERIC_TORQUER: Device enabled
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=147 sec=14 sub=1460288881 hdr=0808c03a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=148 sec=14 sub=1460288881 hdr=0808c03b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=149 sec=14 sub=1460288881 hdr=0808c03c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=150 sec=14 sub=1460288881 hdr=0808c03d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=151 sec=14 sub=1460288881 hdr=0804c0030125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=152 sec=14 sub=1889785610 hdr=0800c003009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=153 sec=14 sub=2319282340 hdr=08eac00c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=154 sec=14 sub=3178275799 hdr=093ac00c0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=155 sec=14 sub=3607772529 hdr=0925c0030016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=156 sec=15 sub=171798692 hdr=08b0c00d00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=157 sec=15 sub=171798692 hdr=0870c00d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=158 sec=15 sub=171798692 hdr=0911c0050015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=159 sec=15 sub=171798692 hdr=0926c0010021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=160 sec=15 sub=171798692 hdr=0993c00d002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=161 sec=15 sub=601295422 hdr=0940c00d000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=162 sec=15 sub=601295422 hdr=0941c00d02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=163 sec=15 sub=601295422 hdr=0942c00d06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=164 sec=15 sub=601295422 hdr=0943c00d01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=165 sec=15 sub=601295422 hdr=0944c00d01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=166 sec=15 sub=601295422 hdr=0945c00d00a1
+EVS Port1 EVS Port1 42/1/NAV 14: NOVATEL_OEM615: Device enabled
+EVS Port1 EVS Port1 42/1/NAV 13: NOVATEL_OEM615: Enable command received
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=167 sec=15 sub=1460288881 hdr=0808c03e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=168 sec=15 sub=1460288881 hdr=0808c03f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=169 sec=15 sub=2319282340 hdr=08eac00d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=170 sec=15 sub=2748779070 hdr=0871c001005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=171 sec=15 sub=3178275799 hdr=093ac00d0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=172 sec=15 sub=3607772529 hdr=0871c002005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=173 sec=16 sub=171798692 hdr=08b0c00e00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=174 sec=16 sub=171798692 hdr=0870c00e000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=175 sec=16 sub=171798692 hdr=0911c0060015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=176 sec=16 sub=171798692 hdr=0926c0020021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=177 sec=16 sub=171798692 hdr=0993c00e002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=178 sec=16 sub=601295422 hdr=0940c00e000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=179 sec=16 sub=601295422 hdr=0941c00e02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=180 sec=16 sub=601295422 hdr=0942c00e06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=181 sec=16 sub=601295422 hdr=0943c00e01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=182 sec=16 sub=601295422 hdr=0944c00e01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=183 sec=16 sub=601295422 hdr=0945c00e00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=184 sec=16 sub=601295422 hdr=088ac0040013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=185 sec=16 sub=1460288881 hdr=0871c003005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=186 sec=16 sub=1889785610 hdr=08aac0040055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=187 sec=16 sub=2319282340 hdr=08eac00e000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=188 sec=16 sub=2319282340 hdr=0871c004005f
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=189 sec=16 sub=3178275799 hdr=0910c004000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=190 sec=16 sub=3178275799 hdr=093ac00e0018
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=191 sec=17 sub=171798692 hdr=08b0c00f00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=192 sec=17 sub=171798692 hdr=0808c04000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=193 sec=17 sub=171798692 hdr=0808c04100a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=194 sec=17 sub=171798692 hdr=0870c00f000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=195 sec=17 sub=171798692 hdr=0911c0070015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=196 sec=17 sub=171798692 hdr=0926c0030021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=197 sec=17 sub=171798692 hdr=0993c00f002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=198 sec=17 sub=171798692 hdr=0871c005005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=199 sec=17 sub=601295422 hdr=0940c00f000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=200 sec=17 sub=601295422 hdr=0941c00f02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=201 sec=17 sub=601295422 hdr=0942c00f06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=202 sec=17 sub=601295422 hdr=0943c00f01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=203 sec=17 sub=601295422 hdr=0944c00f01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=204 sec=17 sub=601295422 hdr=0945c00f00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=205 sec=17 sub=601295422 hdr=08b8c0040069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=206 sec=17 sub=1460288881 hdr=08a7c00400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=207 sec=17 sub=1460288881 hdr=0871c006005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=208 sec=17 sub=2319282340 hdr=08eac00f000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=209 sec=17 sub=2748779070 hdr=0871c007005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=210 sec=17 sub=2748779070 hdr=091ac003004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=211 sec=17 sub=3178275799 hdr=093ac00f0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=212 sec=17 sub=3607772529 hdr=0871c008005f
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=213 sec=18 sub=171798692 hdr=0897c004003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=214 sec=18 sub=171798692 hdr=08b0c01000c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=215 sec=18 sub=171798692 hdr=0808c04200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=216 sec=18 sub=171798692 hdr=0808c04300a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=217 sec=18 sub=171798692 hdr=0870c010000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=218 sec=18 sub=171798692 hdr=0911c0080015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=219 sec=18 sub=171798692 hdr=0801c0040099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=220 sec=18 sub=171798692 hdr=0926c0040021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=221 sec=18 sub=171798692 hdr=0993c010002c
+
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=222 sec=18 sub=601295422 hdr=0871c009005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=223 sec=18 sub=601295422 hdr=0940c010000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=224 sec=18 sub=601295422 hdr=0941c01002fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=225 sec=18 sub=601295422 hdr=0942c01006c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=226 sec=18 sub=601295422 hdr=0943c01001a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=227 sec=18 sub=601295422 hdr=0944c01001fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=228 sec=18 sub=601295422 hdr=0945c01000a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=229 sec=18 sub=601295422 hdr=0808c04400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=230 sec=18 sub=601295422 hdr=0930c003001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=231 sec=18 sub=601295422 hdr=0803c0040025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=232 sec=18 sub=1030792151 hdr=0805c0040029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=233 sec=18 sub=1460288881 hdr=0871c00a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=234 sec=18 sub=1460288881 hdr=0804c0040125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=235 sec=18 sub=1889785610 hdr=08fac004001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=236 sec=18 sub=1889785610 hdr=0935c0040012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=237 sec=18 sub=1889785610 hdr=0800c004009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=238 sec=18 sub=2319282340 hdr=08eac010000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=239 sec=18 sub=2748779070 hdr=0871c00b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=240 sec=18 sub=3178275799 hdr=093ac0100018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=241 sec=18 sub=3607772529 hdr=0871c00c005f
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=242 sec=19 sub=171798692 hdr=08b0c01100c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=243 sec=19 sub=171798692 hdr=0870c011000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=244 sec=19 sub=171798692 hdr=0808c04500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=245 sec=19 sub=171798692 hdr=0808c04600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=246 sec=19 sub=171798692 hdr=0911c0090015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=247 sec=19 sub=171798692 hdr=0926c0050021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=248 sec=19 sub=171798692 hdr=0993c011002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=249 sec=19 sub=171798692 hdr=0871c00d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=250 sec=19 sub=601295422 hdr=0940c011000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=251 sec=19 sub=601295422 hdr=0941c01102fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=252 sec=19 sub=601295422 hdr=0942c01106c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=253 sec=19 sub=601295422 hdr=0943c01101a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=254 sec=19 sub=601295422 hdr=0944c01101fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=255 sec=19 sub=601295422 hdr=0945c01100a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=256 sec=19 sub=1460288881 hdr=0871c00e005f
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=257 sec=19 sub=2319282340 hdr=0808c04700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=258 sec=19 sub=2319282340 hdr=08eac011000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=259 sec=19 sub=2319282340 hdr=0871c00f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=260 sec=19 sub=2319282340 hdr=0808c04800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=261 sec=19 sub=2319282340 hdr=0808c04900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=262 sec=19 sub=2319282340 hdr=0808c04a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=263 sec=19 sub=2319282340 hdr=0808c04b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=264 sec=19 sub=2319282340 hdr=0808c04c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=265 sec=19 sub=2319282340 hdr=0808c04d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=266 sec=19 sub=3178275799 hdr=093ac0110018
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=267 sec=19 sub=3607772529 hdr=0925c0040016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=268 sec=19 sub=3607772529 hdr=0871c010005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=269 sec=19 sub=3607772529 hdr=0808c04e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=270 sec=19 sub=3607772529 hdr=0808c04f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=271 sec=19 sub=3607772529 hdr=0808c05000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=272 sec=19 sub=3607772529 hdr=0808c05100a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=273 sec=19 sub=3607772529 hdr=0808c05200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=274 sec=19 sub=3607772529 hdr=0808c05300a5
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=275 sec=20 sub=171798692 hdr=08b0c01200c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=276 sec=20 sub=171798692 hdr=0808c05400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=277 sec=20 sub=171798692 hdr=0870c012000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=278 sec=20 sub=171798692 hdr=0808c05500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=279 sec=20 sub=171798692 hdr=0911c00a0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=280 sec=20 sub=171798692 hdr=0926c0060021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=281 sec=20 sub=171798692 hdr=0993c012002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=282 sec=20 sub=601295422 hdr=0940c012000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=283 sec=20 sub=601295422 hdr=0941c01202fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=284 sec=20 sub=601295422 hdr=0942c01206c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=285 sec=20 sub=601295422 hdr=0943c01201a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=286 sec=20 sub=601295422 hdr=0944c01201fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=287 sec=20 sub=601295422 hdr=0945c01200a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=288 sec=20 sub=601295422 hdr=088ac0050013
+EVS Port1 EVS Port1 42/1/SC 86: RTS 003 Execution Completed
+EVS Port1 EVS Port1 42/1/ADCS 20: ***ADCS*** Changed mode to: 2
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=289 sec=20 sub=1460288881 hdr=0808c05600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=290 sec=20 sub=1460288881 hdr=0808c05700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=291 sec=20 sub=1460288881 hdr=0871c011005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=292 sec=20 sub=1460288881 hdr=0808c05800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=293 sec=20 sub=1460288881 hdr=0808c05900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=294 sec=20 sub=1460288881 hdr=0808c05a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=295 sec=20 sub=1460288881 hdr=0808c05b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=296 sec=20 sub=1460288881 hdr=0808c05c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=297 sec=20 sub=1460288881 hdr=0808c05d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=298 sec=20 sub=1889785610 hdr=08aac0050055
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=299 sec=20 sub=2319282340 hdr=08eac012000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=300 sec=20 sub=2319282340 hdr=0871c012005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=301 sec=20 sub=2319282340 hdr=0808c05e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=302 sec=20 sub=2319282340 hdr=0808c05f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=303 sec=20 sub=2319282340 hdr=0808c06000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=304 sec=20 sub=2319282340 hdr=0808c06100a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=305 sec=20 sub=2319282340 hdr=0808c06200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=306 sec=20 sub=2319282340 hdr=0808c06300a5
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=307 sec=20 sub=3178275799 hdr=0910c005000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=308 sec=20 sub=3178275799 hdr=093ac0120018
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=309 sec=20 sub=3607772529 hdr=0808c06400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=310 sec=20 sub=3607772529 hdr=0871c013005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=311 sec=20 sub=3607772529 hdr=0808c06500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=312 sec=20 sub=3607772529 hdr=0808c06600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=313 sec=20 sub=3607772529 hdr=0808c06700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=314 sec=20 sub=3607772529 hdr=0808c06800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=315 sec=20 sub=3607772529 hdr=0808c06900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=316 sec=20 sub=3607772529 hdr=0808c06a00a5
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=317 sec=21 sub=171798692 hdr=08b0c01300c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=318 sec=21 sub=171798692 hdr=0808c06b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=319 sec=21 sub=171798692 hdr=0808c06c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=320 sec=21 sub=171798692 hdr=0870c013000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=321 sec=21 sub=171798692 hdr=0911c00b0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=322 sec=21 sub=171798692 hdr=0926c0070021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=323 sec=21 sub=171798692 hdr=0993c013002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=324 sec=21 sub=171798692 hdr=0871c014005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=325 sec=21 sub=171798692 hdr=0808c06d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=326 sec=21 sub=171798692 hdr=0808c06e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=327 sec=21 sub=171798692 hdr=0808c06f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=328 sec=21 sub=171798692 hdr=0808c07000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=329 sec=21 sub=171798692 hdr=0808c07100a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=330 sec=21 sub=171798692 hdr=0808c07200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=331 sec=21 sub=601295422 hdr=0940c013000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=332 sec=21 sub=601295422 hdr=0941c01302fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=333 sec=21 sub=601295422 hdr=0942c01306c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=334 sec=21 sub=601295422 hdr=0943c01301a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=335 sec=21 sub=601295422 hdr=0944c01301fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=336 sec=21 sub=601295422 hdr=0945c01300a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=337 sec=21 sub=601295422 hdr=08b8c0050069
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=338 sec=21 sub=1460288881 hdr=08a7c00500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=339 sec=21 sub=1460288881 hdr=0871c015005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=340 sec=21 sub=1460288881 hdr=0808c07300a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=341 sec=21 sub=1460288881 hdr=0808c07400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=342 sec=21 sub=1460288881 hdr=0808c07500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=343 sec=21 sub=1460288881 hdr=0808c07600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=344 sec=21 sub=1460288881 hdr=0808c07700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=345 sec=21 sub=1460288881 hdr=0808c07800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=346 sec=21 sub=2319282340 hdr=08eac013000e
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 37, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 38, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 42, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 43, Value = 0xFFF80000
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=347 sec=21 sub=2748779070 hdr=0871c016005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=348 sec=21 sub=2748779070 hdr=0808c07900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=349 sec=21 sub=2748779070 hdr=0808c07a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=350 sec=21 sub=2748779070 hdr=0808c07b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=351 sec=21 sub=2748779070 hdr=0808c07c00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=352 sec=21 sub=2748779070 hdr=0808c07d00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=353 sec=21 sub=2748779070 hdr=0808c07e00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=354 sec=21 sub=3178275799 hdr=093ac0130018
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 32, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/LC 52: WP data value is a float NAN: WP = 33, Value = 0xFFF80000
+EVS Port1 EVS Port1 42/1/CFE_EVS 44: Events squelched, AppName = LC
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=355 sec=21 sub=3607772529 hdr=0871c017005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=356 sec=21 sub=3607772529 hdr=0808c07f00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=357 sec=21 sub=3607772529 hdr=0808c08000a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=358 sec=21 sub=3607772529 hdr=0808c08100a5
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=359 sec=22 sub=171798692 hdr=0897c005003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=360 sec=22 sub=171798692 hdr=08b0c01400c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=361 sec=22 sub=171798692 hdr=0870c014000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=362 sec=22 sub=171798692 hdr=0808c08200a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=363 sec=22 sub=171798692 hdr=0808c08300a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=364 sec=22 sub=171798692 hdr=0911c00c0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=365 sec=22 sub=171798692 hdr=0926c0080021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=366 sec=22 sub=171798692 hdr=0801c0050099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=367 sec=22 sub=171798692 hdr=0993c014002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=368 sec=22 sub=171798692 hdr=0871c018005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=369 sec=22 sub=601295422 hdr=0940c014000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=370 sec=22 sub=601295422 hdr=0941c01402fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=371 sec=22 sub=601295422 hdr=0942c01406c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=372 sec=22 sub=601295422 hdr=0943c01401a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=373 sec=22 sub=601295422 hdr=0944c01401fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=374 sec=22 sub=601295422 hdr=0945c01400a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=375 sec=22 sub=601295422 hdr=0803c0050025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=376 sec=22 sub=1030792151 hdr=0805c0050029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=377 sec=22 sub=1460288881 hdr=0871c019005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=378 sec=22 sub=1460288881 hdr=0804c0050125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=379 sec=22 sub=1889785610 hdr=0800c005009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=380 sec=22 sub=2319282340 hdr=08eac014000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=381 sec=22 sub=2748779070 hdr=091ac004004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=382 sec=22 sub=3178275799 hdr=093ac0140018
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x1921,pipe FSS_CMD_PIPE,sender SCH
+EVS Port1 EVS Port1 42/1/CFE_SB 17: Msg Limit Err,MsgId 0x192b,pipe MAG_CMD_PIPE,sender SCH
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=383 sec=23 sub=171798692 hdr=08b0c01500c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=384 sec=23 sub=171798692 hdr=0870c015000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=385 sec=23 sub=171798692 hdr=0808c08400a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2056 req=172 rc=172 id=386 sec=23 sub=171798692 hdr=0808c08500a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=387 sec=23 sub=171798692 hdr=0911c00d0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=388 sec=23 sub=171798692 hdr=0926c0090021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=389 sec=23 sub=171798692 hdr=0993c015002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=390 sec=23 sub=601295422 hdr=0871c01a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=391 sec=23 sub=601295422 hdr=0940c015000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=392 sec=23 sub=601295422 hdr=0941c01502fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=393 sec=23 sub=601295422 hdr=0942c01506c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=394 sec=23 sub=601295422 hdr=0943c01501a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=395 sec=23 sub=601295422 hdr=0944c01501fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=396 sec=23 sub=601295422 hdr=0945c01500a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=397 sec=23 sub=601295422 hdr=0930c004001a
+MGR: TimeTics = 3200000000003000 
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37 id=398 sec=23 sub=1460288881 hdr=08f8c003001e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=399 sec=23 sub=1460288881 hdr=0871c01b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=400 sec=23 sub=1889785610 hdr=08fac005001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=401 sec=23 sub=1889785610 hdr=0935c0050012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=402 sec=23 sub=2319282340 hdr=08eac015000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=403 sec=23 sub=2748779070 hdr=0871c01c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=404 sec=23 sub=3178275799 hdr=093ac0150018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=405 sec=23 sub=3607772529 hdr=0871c01d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=406 sec=24 sub=171798692 hdr=08b0c01600c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=407 sec=24 sub=171798692 hdr=0870c016000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=408 sec=24 sub=171798692 hdr=0911c00e0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=409 sec=24 sub=171798692 hdr=0926c00a0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=410 sec=24 sub=171798692 hdr=0993c016002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=411 sec=24 sub=601295422 hdr=0871c01e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=412 sec=24 sub=601295422 hdr=0940c016000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=413 sec=24 sub=601295422 hdr=0941c01602fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=414 sec=24 sub=601295422 hdr=0942c01606c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=415 sec=24 sub=601295422 hdr=0943c01601a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=416 sec=24 sub=601295422 hdr=0944c01601fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=417 sec=24 sub=601295422 hdr=0945c01600a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=418 sec=24 sub=601295422 hdr=088ac0060013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=419 sec=24 sub=1889785610 hdr=08aac0060055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=420 sec=24 sub=2319282340 hdr=08eac016000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=421 sec=24 sub=2748779070 hdr=0871c01f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=422 sec=24 sub=3178275799 hdr=0910c006000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=423 sec=24 sub=3178275799 hdr=093ac0160018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=424 sec=24 sub=3607772529 hdr=0925c0050016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=425 sec=24 sub=3607772529 hdr=0871c020005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=426 sec=25 sub=171798692 hdr=08b0c01700c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=427 sec=25 sub=171798692 hdr=0870c017000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=428 sec=25 sub=171798692 hdr=0911c00f0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=429 sec=25 sub=171798692 hdr=0926c00b0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=430 sec=25 sub=171798692 hdr=0871c021005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=431 sec=25 sub=171798692 hdr=0993c017002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=432 sec=25 sub=601295422 hdr=0940c017000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=433 sec=25 sub=601295422 hdr=0941c01702fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=434 sec=25 sub=601295422 hdr=0942c01706c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=435 sec=25 sub=601295422 hdr=0943c01701a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=436 sec=25 sub=601295422 hdr=0944c01701fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=437 sec=25 sub=601295422 hdr=0945c01700a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=438 sec=25 sub=601295422 hdr=08b8c0060069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=439 sec=25 sub=1460288881 hdr=08a7c00600a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=440 sec=25 sub=1460288881 hdr=0871c022005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=441 sec=25 sub=2319282340 hdr=08eac017000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=442 sec=25 sub=2319282340 hdr=0871c023005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=443 sec=25 sub=3178275799 hdr=093ac0170018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=444 sec=25 sub=3607772529 hdr=0871c024005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=445 sec=26 sub=171798692 hdr=0897c006003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=446 sec=26 sub=171798692 hdr=08b0c01800c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=447 sec=26 sub=171798692 hdr=0870c018000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=448 sec=26 sub=171798692 hdr=0911c0100015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=449 sec=26 sub=171798692 hdr=0801c0060099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=450 sec=26 sub=171798692 hdr=0926c00c0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=451 sec=26 sub=171798692 hdr=0993c018002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=452 sec=26 sub=171798692 hdr=0871c025005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=453 sec=26 sub=601295422 hdr=0940c018000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=454 sec=26 sub=601295422 hdr=0941c01802fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=455 sec=26 sub=601295422 hdr=0942c01806c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=456 sec=26 sub=601295422 hdr=0943c01801a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=457 sec=26 sub=601295422 hdr=0944c01801fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=458 sec=26 sub=601295422 hdr=0945c01800a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=459 sec=26 sub=601295422 hdr=0803c0060025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=460 sec=26 sub=1030792151 hdr=0805c0060029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=461 sec=26 sub=1460288881 hdr=0871c026005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=462 sec=26 sub=1460288881 hdr=0804c0060125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=463 sec=26 sub=1889785610 hdr=0800c006009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=464 sec=26 sub=2319282340 hdr=08eac018000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=465 sec=26 sub=2319282340 hdr=0871c027005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=466 sec=26 sub=3178275799 hdr=093ac0180018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=467 sec=26 sub=3607772529 hdr=0871c028005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=468 sec=27 sub=171798692 hdr=08b0c01900c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=469 sec=27 sub=171798692 hdr=0870c019000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=470 sec=27 sub=171798692 hdr=0911c0110015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=471 sec=27 sub=171798692 hdr=0926c00d0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=472 sec=27 sub=601295422 hdr=0993c019002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=473 sec=27 sub=601295422 hdr=0871c029005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=474 sec=27 sub=601295422 hdr=0940c019000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=475 sec=27 sub=601295422 hdr=0941c01902fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=476 sec=27 sub=601295422 hdr=0942c01906c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=477 sec=27 sub=601295422 hdr=0943c01901a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=478 sec=27 sub=601295422 hdr=0944c01901fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=479 sec=27 sub=601295422 hdr=0945c01900a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=480 sec=27 sub=2319282340 hdr=08eac019000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=481 sec=27 sub=2748779070 hdr=0871c02a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=482 sec=27 sub=2748779070 hdr=091ac005004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=483 sec=27 sub=3178275799 hdr=093ac0190018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=484 sec=27 sub=3607772529 hdr=0871c02b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=485 sec=28 sub=171798692 hdr=08b0c01a00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=486 sec=28 sub=171798692 hdr=0870c01a000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=487 sec=28 sub=171798692 hdr=0911c0120015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=488 sec=28 sub=171798692 hdr=0926c00e0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=489 sec=28 sub=171798692 hdr=0993c01a002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=490 sec=28 sub=601295422 hdr=0871c02c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=491 sec=28 sub=601295422 hdr=0940c01a000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=492 sec=28 sub=601295422 hdr=0941c01a02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=493 sec=28 sub=601295422 hdr=0942c01a06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=494 sec=28 sub=601295422 hdr=0943c01a01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=495 sec=28 sub=601295422 hdr=0944c01a01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=496 sec=28 sub=601295422 hdr=0945c01a00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=497 sec=28 sub=601295422 hdr=0930c005001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=498 sec=28 sub=601295422 hdr=088ac0070013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=499 sec=28 sub=1460288881 hdr=0871c02d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=500 sec=28 sub=1889785610 hdr=08fac006001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=501 sec=28 sub=1889785610 hdr=0935c0060012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=502 sec=28 sub=1889785610 hdr=08aac0070055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=503 sec=28 sub=2319282340 hdr=08eac01a000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=504 sec=28 sub=2748779070 hdr=0871c02e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=505 sec=28 sub=3178275799 hdr=0910c007000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=506 sec=28 sub=3178275799 hdr=093ac01a0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=507 sec=28 sub=3607772529 hdr=0871c02f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=508 sec=29 sub=171798692 hdr=08b0c01b00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=509 sec=29 sub=171798692 hdr=0870c01b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=510 sec=29 sub=171798692 hdr=0911c0130015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=511 sec=29 sub=171798692 hdr=0926c00f0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=512 sec=29 sub=171798692 hdr=0993c01b002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=513 sec=29 sub=601295422 hdr=0940c01b000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=514 sec=29 sub=601295422 hdr=0871c030005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=515 sec=29 sub=601295422 hdr=0941c01b02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=516 sec=29 sub=601295422 hdr=0942c01b06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=517 sec=29 sub=601295422 hdr=0943c01b01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=518 sec=29 sub=601295422 hdr=0944c01b01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=519 sec=29 sub=601295422 hdr=0945c01b00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=520 sec=29 sub=601295422 hdr=08b8c0070069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=521 sec=29 sub=1460288881 hdr=08a7c00700a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=522 sec=29 sub=1460288881 hdr=0871c031005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=523 sec=29 sub=2319282340 hdr=08eac01b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=524 sec=29 sub=2748779070 hdr=0871c032005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=525 sec=29 sub=3178275799 hdr=093ac01b0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=526 sec=29 sub=3607772529 hdr=0925c0060016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=527 sec=29 sub=3607772529 hdr=0871c033005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=528 sec=30 sub=171798692 hdr=0897c007003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=529 sec=30 sub=171798692 hdr=08b0c01c00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=530 sec=30 sub=171798692 hdr=0870c01c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=531 sec=30 sub=214748365 hdr=0911c0140015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=532 sec=30 sub=214748365 hdr=0801c0070099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=533 sec=30 sub=214748365 hdr=0926c0100021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=534 sec=30 sub=214748365 hdr=0993c01c002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=535 sec=30 sub=644245095 hdr=0940c01c000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=536 sec=30 sub=644245095 hdr=0941c01c02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=537 sec=30 sub=644245095 hdr=0942c01c06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=538 sec=30 sub=644245095 hdr=0943c01c01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=539 sec=30 sub=644245095 hdr=0944c01c01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=540 sec=30 sub=644245095 hdr=0945c01c00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=541 sec=30 sub=644245095 hdr=0803c0070025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=542 sec=30 sub=1073741824 hdr=0805c0070029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=543 sec=30 sub=1503238554 hdr=0804c0070125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=544 sec=30 sub=1932735283 hdr=0800c007009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=545 sec=30 sub=1932735283 hdr=08eac01c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=546 sec=30 sub=2791728743 hdr=0871c034005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=547 sec=30 sub=3221225472 hdr=093ac01c0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=548 sec=30 sub=3650722202 hdr=0871c035005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=549 sec=31 sub=214748365 hdr=08b0c01d00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=550 sec=31 sub=214748365 hdr=0870c01d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=551 sec=31 sub=214748365 hdr=0911c0150015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=552 sec=31 sub=214748365 hdr=0926c0110021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=553 sec=31 sub=214748365 hdr=0993c01d002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=554 sec=31 sub=214748365 hdr=0940c01d000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=555 sec=31 sub=644245095 hdr=0871c036005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=556 sec=31 sub=644245095 hdr=0941c01d02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=557 sec=31 sub=644245095 hdr=0942c01d06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=558 sec=31 sub=644245095 hdr=0943c01d01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=559 sec=31 sub=644245095 hdr=0944c01d01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=560 sec=31 sub=644245095 hdr=0945c01d00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=561 sec=31 sub=1503238554 hdr=0871c037005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=562 sec=31 sub=1932735283 hdr=08eac01d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=563 sec=31 sub=2362232013 hdr=0871c038005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=564 sec=31 sub=3221225472 hdr=093ac01d0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=565 sec=31 sub=3650722202 hdr=0871c039005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=566 sec=32 sub=214748365 hdr=08b0c01e00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=567 sec=32 sub=214748365 hdr=0870c01e000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=568 sec=32 sub=214748365 hdr=0911c0160015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=569 sec=32 sub=214748365 hdr=0926c0120021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=570 sec=32 sub=214748365 hdr=0993c01e002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=571 sec=32 sub=214748365 hdr=0940c01e000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=572 sec=32 sub=644245095 hdr=0871c03a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=573 sec=32 sub=644245095 hdr=0941c01e02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=574 sec=32 sub=644245095 hdr=0942c01e06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=575 sec=32 sub=644245095 hdr=0943c01e01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=576 sec=32 sub=644245095 hdr=0944c01e01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=577 sec=32 sub=644245095 hdr=0945c01e00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=578 sec=32 sub=644245095 hdr=088ac0080013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=579 sec=32 sub=1503238554 hdr=0871c03b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=580 sec=32 sub=1932735283 hdr=08aac0080055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=581 sec=32 sub=1932735283 hdr=08eac01e000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=582 sec=32 sub=2791728743 hdr=091ac006004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=583 sec=32 sub=2791728743 hdr=0871c03c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=584 sec=32 sub=2791728743 hdr=0910c008000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=585 sec=32 sub=3221225472 hdr=093ac01e0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=586 sec=32 sub=3650722202 hdr=0871c03d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=587 sec=33 sub=214748365 hdr=08b0c01f00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=588 sec=33 sub=214748365 hdr=0870c01f000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=589 sec=33 sub=214748365 hdr=0911c0170015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=590 sec=33 sub=214748365 hdr=0926c0130021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=591 sec=33 sub=214748365 hdr=0993c01f002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=592 sec=33 sub=214748365 hdr=0940c01f000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=593 sec=33 sub=214748365 hdr=0871c03e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=594 sec=33 sub=644245095 hdr=0941c01f02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=595 sec=33 sub=644245095 hdr=0942c01f06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=596 sec=33 sub=644245095 hdr=0943c01f01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=597 sec=33 sub=644245095 hdr=0944c01f01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=598 sec=33 sub=644245095 hdr=0945c01f00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=599 sec=33 sub=644245095 hdr=08b8c0080069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=600 sec=33 sub=644245095 hdr=0930c006001a
+MGR: TimeTics = 3200000000004000 
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37 id=601 sec=33 sub=1073741824 hdr=08f8c004001e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=602 sec=33 sub=1503238554 hdr=08a7c00800a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=603 sec=33 sub=1503238554 hdr=0871c03f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=604 sec=33 sub=1503238554 hdr=08fac007001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=605 sec=33 sub=1932735283 hdr=0935c0070012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=606 sec=33 sub=1932735283 hdr=08eac01f000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=607 sec=33 sub=2362232013 hdr=0871c040005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=608 sec=33 sub=3221225472 hdr=093ac01f0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=609 sec=33 sub=3650722202 hdr=0871c041005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=610 sec=34 sub=214748365 hdr=0897c008003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=611 sec=34 sub=214748365 hdr=08b0c02000c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=612 sec=34 sub=214748365 hdr=0870c020000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=613 sec=34 sub=214748365 hdr=0911c0180015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=614 sec=34 sub=214748365 hdr=0801c0080099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=615 sec=34 sub=214748365 hdr=0926c0140021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=616 sec=34 sub=214748365 hdr=0993c020002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=617 sec=34 sub=214748365 hdr=0940c020000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=618 sec=34 sub=214748365 hdr=0871c042005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=619 sec=34 sub=644245095 hdr=0941c02002fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=620 sec=34 sub=644245095 hdr=0942c02006c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=621 sec=34 sub=644245095 hdr=0943c02001a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=622 sec=34 sub=644245095 hdr=0944c02001fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=623 sec=34 sub=644245095 hdr=0945c02000a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=624 sec=34 sub=644245095 hdr=0803c0080025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=625 sec=34 sub=1073741824 hdr=0805c0080029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=626 sec=34 sub=1503238554 hdr=0871c043005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=627 sec=34 sub=1503238554 hdr=0804c0080125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=628 sec=34 sub=1932735283 hdr=0800c008009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=629 sec=34 sub=1932735283 hdr=08eac020000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=630 sec=34 sub=2791728743 hdr=0871c044005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=631 sec=34 sub=3221225472 hdr=093ac0200018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=632 sec=34 sub=3650722202 hdr=0925c0070016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=633 sec=34 sub=3650722202 hdr=0871c045005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=634 sec=35 sub=214748365 hdr=08b0c02100c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=635 sec=35 sub=214748365 hdr=0870c021000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=636 sec=35 sub=214748365 hdr=0911c0190015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=637 sec=35 sub=214748365 hdr=0926c0150021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=638 sec=35 sub=214748365 hdr=0993c021002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=639 sec=35 sub=214748365 hdr=0940c021000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=640 sec=35 sub=644245095 hdr=0871c046005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=641 sec=35 sub=644245095 hdr=0941c02102fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=642 sec=35 sub=644245095 hdr=0942c02106c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=643 sec=35 sub=644245095 hdr=0943c02101a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=644 sec=35 sub=644245095 hdr=0944c02101fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=645 sec=35 sub=644245095 hdr=0945c02100a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=646 sec=35 sub=1503238554 hdr=0871c047005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=647 sec=35 sub=1932735283 hdr=08eac021000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=648 sec=35 sub=2791728743 hdr=0871c048005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=649 sec=35 sub=3221225472 hdr=093ac0210018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=650 sec=35 sub=3650722202 hdr=0871c049005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=651 sec=36 sub=214748365 hdr=08b0c02200c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=652 sec=36 sub=214748365 hdr=0870c022000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=653 sec=36 sub=214748365 hdr=0911c01a0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=654 sec=36 sub=214748365 hdr=0926c0160021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=655 sec=36 sub=214748365 hdr=0993c022002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=656 sec=36 sub=214748365 hdr=0940c022000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=657 sec=36 sub=644245095 hdr=0871c04a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=658 sec=36 sub=644245095 hdr=0941c02202fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=659 sec=36 sub=644245095 hdr=0942c02206c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=660 sec=36 sub=644245095 hdr=0943c02201a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=661 sec=36 sub=644245095 hdr=0944c02201fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=662 sec=36 sub=644245095 hdr=0945c02200a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=663 sec=36 sub=644245095 hdr=088ac0090013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=664 sec=36 sub=1503238554 hdr=0871c04b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=665 sec=36 sub=1932735283 hdr=08aac0090055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=666 sec=36 sub=1975684956 hdr=08eac022000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=667 sec=36 sub=2834678416 hdr=0871c04c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=668 sec=36 sub=2834678416 hdr=0910c009000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=669 sec=36 sub=3264175145 hdr=093ac0220018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=670 sec=36 sub=3693671875 hdr=0871c04d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=671 sec=37 sub=257698038 hdr=08b0c02300c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=672 sec=37 sub=257698038 hdr=0870c023000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=673 sec=37 sub=257698038 hdr=0911c01b0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=674 sec=37 sub=257698038 hdr=0926c0170021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=675 sec=37 sub=257698038 hdr=0993c023002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=676 sec=37 sub=257698038 hdr=0940c023000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=677 sec=37 sub=687194768 hdr=0941c02302fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=678 sec=37 sub=687194768 hdr=0942c02306c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=679 sec=37 sub=687194768 hdr=0943c02301a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=680 sec=37 sub=687194768 hdr=0944c02301fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=681 sec=37 sub=687194768 hdr=0871c04e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=682 sec=37 sub=687194768 hdr=0945c02300a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=683 sec=37 sub=687194768 hdr=08b8c0090069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=684 sec=37 sub=1546188227 hdr=08a7c00900a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=685 sec=37 sub=1546188227 hdr=0871c04f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=686 sec=37 sub=1975684956 hdr=08eac023000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=687 sec=37 sub=2405181686 hdr=091ac007004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=688 sec=37 sub=2834678416 hdr=0871c050005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=689 sec=37 sub=3264175145 hdr=093ac0230018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=690 sec=37 sub=3693671875 hdr=0871c051005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=691 sec=38 sub=257698038 hdr=0897c009003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=692 sec=38 sub=257698038 hdr=08b0c02400c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=693 sec=38 sub=257698038 hdr=0870c024000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=694 sec=38 sub=257698038 hdr=0911c01c0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=695 sec=38 sub=257698038 hdr=0801c0090099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=696 sec=38 sub=257698038 hdr=0926c0180021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=697 sec=38 sub=257698038 hdr=0993c024002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=698 sec=38 sub=257698038 hdr=0940c024000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=699 sec=38 sub=687194768 hdr=0941c02402fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=700 sec=38 sub=687194768 hdr=0942c02406c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=701 sec=38 sub=687194768 hdr=0943c02401a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=702 sec=38 sub=687194768 hdr=0944c02401fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=703 sec=38 sub=687194768 hdr=0871c052005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=704 sec=38 sub=687194768 hdr=0945c02400a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=705 sec=38 sub=687194768 hdr=0930c007001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=706 sec=38 sub=687194768 hdr=0803c0090025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=707 sec=38 sub=1116691497 hdr=0805c0090029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=708 sec=38 sub=1546188227 hdr=0871c053005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=709 sec=38 sub=1546188227 hdr=0804c0090125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=710 sec=38 sub=1546188227 hdr=08fac008001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=711 sec=38 sub=1975684956 hdr=0935c0080012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=712 sec=38 sub=1975684956 hdr=0800c009009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=713 sec=38 sub=1975684956 hdr=08eac024000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=714 sec=38 sub=3264175145 hdr=093ac0240018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=715 sec=39 sub=257698038 hdr=08b0c02500c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=716 sec=39 sub=257698038 hdr=0870c025000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=717 sec=39 sub=257698038 hdr=0911c01d0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=718 sec=39 sub=257698038 hdr=0926c0190021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=719 sec=39 sub=257698038 hdr=0993c025002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=720 sec=39 sub=257698038 hdr=0940c025000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=721 sec=39 sub=687194768 hdr=0941c02502fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=722 sec=39 sub=687194768 hdr=0942c02506c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=723 sec=39 sub=687194768 hdr=0943c02501a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=724 sec=39 sub=687194768 hdr=0944c02501fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=725 sec=39 sub=687194768 hdr=0871c054005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=726 sec=39 sub=687194768 hdr=0945c02500a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=727 sec=39 sub=1546188227 hdr=0871c055005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=728 sec=39 sub=1975684956 hdr=08eac025000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=729 sec=39 sub=2834678416 hdr=0871c056005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=730 sec=39 sub=3264175145 hdr=093ac0250018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=731 sec=39 sub=3264175145 hdr=0925c0080016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=732 sec=39 sub=3693671875 hdr=0871c057005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=733 sec=40 sub=257698038 hdr=08b0c02600c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=734 sec=40 sub=257698038 hdr=0870c026000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=735 sec=40 sub=257698038 hdr=0911c01e0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=736 sec=40 sub=257698038 hdr=0926c01a0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=737 sec=40 sub=257698038 hdr=0993c026002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=738 sec=40 sub=257698038 hdr=0940c026000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=739 sec=40 sub=687194768 hdr=0941c02602fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=740 sec=40 sub=687194768 hdr=0942c02606c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=741 sec=40 sub=687194768 hdr=0943c02601a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=742 sec=40 sub=687194768 hdr=0944c02601fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=743 sec=40 sub=687194768 hdr=0871c058005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=744 sec=40 sub=687194768 hdr=0945c02600a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=745 sec=40 sub=687194768 hdr=088ac00a0013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=746 sec=40 sub=1546188227 hdr=0871c059005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=747 sec=40 sub=1975684956 hdr=08aac00a0055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=748 sec=40 sub=1975684956 hdr=08eac026000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=749 sec=40 sub=2877628089 hdr=0871c05a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=750 sec=40 sub=2877628089 hdr=0910c00a000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=751 sec=40 sub=3307124818 hdr=093ac0260018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=752 sec=40 sub=3736621548 hdr=0871c05b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=753 sec=41 sub=300647711 hdr=08b0c02700c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=754 sec=41 sub=300647711 hdr=0870c027000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=755 sec=41 sub=300647711 hdr=0911c01f0015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=756 sec=41 sub=300647711 hdr=0926c01b0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=757 sec=41 sub=300647711 hdr=0993c027002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=758 sec=41 sub=300647711 hdr=0940c027000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=759 sec=41 sub=300647711 hdr=0941c02702fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=760 sec=41 sub=300647711 hdr=0942c02706c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=761 sec=41 sub=300647711 hdr=0943c02701a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=762 sec=41 sub=300647711 hdr=0944c02701fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=763 sec=41 sub=730144441 hdr=0871c05c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=764 sec=41 sub=730144441 hdr=0945c02700a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=765 sec=41 sub=730144441 hdr=08b8c00a0069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=766 sec=41 sub=1589137900 hdr=08a7c00a00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=767 sec=41 sub=1589137900 hdr=0871c05d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=768 sec=41 sub=2018634629 hdr=08eac027000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=769 sec=41 sub=2877628089 hdr=0871c05e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=770 sec=41 sub=3307124818 hdr=093ac0270018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=771 sec=41 sub=3736621548 hdr=0871c05f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=772 sec=42 sub=300647711 hdr=0897c00a003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=773 sec=42 sub=300647711 hdr=08b0c02800c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=774 sec=42 sub=300647711 hdr=0870c028000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=775 sec=42 sub=300647711 hdr=0911c0200015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=776 sec=42 sub=300647711 hdr=0801c00a0099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=777 sec=42 sub=300647711 hdr=0926c01c0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=778 sec=42 sub=300647711 hdr=0993c028002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=779 sec=42 sub=300647711 hdr=0940c028000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=780 sec=42 sub=300647711 hdr=0941c02802fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=781 sec=42 sub=300647711 hdr=0942c02806c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=782 sec=42 sub=300647711 hdr=0943c02801a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=783 sec=42 sub=300647711 hdr=0944c02801fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=784 sec=42 sub=730144441 hdr=0871c060005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=785 sec=42 sub=730144441 hdr=0945c02800a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=786 sec=42 sub=730144441 hdr=0803c00a0025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=787 sec=42 sub=1159641170 hdr=0805c00a0029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=788 sec=42 sub=1589137900 hdr=0871c061005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=789 sec=42 sub=1589137900 hdr=0804c00a0125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=790 sec=42 sub=2018634629 hdr=0800c00a009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=791 sec=42 sub=2018634629 hdr=08eac028000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=792 sec=42 sub=2448131359 hdr=091ac008004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=793 sec=42 sub=3307124818 hdr=093ac0280018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=794 sec=42 sub=3736621548 hdr=0871c062005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=795 sec=43 sub=300647711 hdr=08b0c02900c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=796 sec=43 sub=300647711 hdr=0870c029000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=797 sec=43 sub=300647711 hdr=0911c0210015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=798 sec=43 sub=300647711 hdr=0926c01d0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=799 sec=43 sub=300647711 hdr=0993c029002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=800 sec=43 sub=300647711 hdr=0940c029000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=801 sec=43 sub=300647711 hdr=0941c02902fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=802 sec=43 sub=300647711 hdr=0942c02906c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=803 sec=43 sub=300647711 hdr=0943c02901a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=804 sec=43 sub=300647711 hdr=0944c02901fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=805 sec=43 sub=730144441 hdr=0871c063005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=806 sec=43 sub=730144441 hdr=0945c02900a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=807 sec=43 sub=730144441 hdr=0930c008001a
+MGR: TimeTics = 3200000000005000 
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2296 req=37 rc=37 id=808 sec=43 sub=1159641170 hdr=08f8c005001e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=809 sec=43 sub=1589137900 hdr=0871c064005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2298 req=33 rc=33 id=810 sec=43 sub=1589137900 hdr=08fac009001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2357 req=25 rc=25 id=811 sec=43 sub=1589137900 hdr=0935c0090012
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=812 sec=43 sub=2018634629 hdr=08eac029000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=813 sec=43 sub=2877628089 hdr=0871c065005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=814 sec=43 sub=3307124818 hdr=093ac0290018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=815 sec=43 sub=3736621548 hdr=0871c066005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=816 sec=44 sub=300647711 hdr=08b0c02a00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=817 sec=44 sub=300647711 hdr=0870c02a000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=818 sec=44 sub=300647711 hdr=0911c0220015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=819 sec=44 sub=300647711 hdr=0926c01e0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=820 sec=44 sub=300647711 hdr=0993c02a002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=821 sec=44 sub=300647711 hdr=0940c02a000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=822 sec=44 sub=300647711 hdr=0941c02a02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=823 sec=44 sub=300647711 hdr=0942c02a06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=824 sec=44 sub=300647711 hdr=0943c02a01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=825 sec=44 sub=300647711 hdr=0944c02a01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=826 sec=44 sub=730144441 hdr=0945c02a00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=827 sec=44 sub=730144441 hdr=088ac00b0013
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=828 sec=44 sub=1589137900 hdr=0871c067005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2218 req=92 rc=92 id=829 sec=44 sub=2018634629 hdr=08aac00b0055
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=830 sec=44 sub=2018634629 hdr=08eac02a000e
+SPACEIDS_WITNESS v=1 stage=CI_SB_RECEIVED mid=6277
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=831 sec=44 sub=2877628089 hdr=0871c068005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2320 req=21 rc=21 id=832 sec=44 sub=2877628089 hdr=0910c00b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=833 sec=44 sub=3307124818 hdr=093ac02a0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2341 req=29 rc=29 id=834 sec=44 sub=3307124818 hdr=0925c0090016
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=835 sec=44 sub=3736621548 hdr=0871c069005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=836 sec=45 sub=300647711 hdr=08b0c02b00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=837 sec=45 sub=300647711 hdr=0870c02b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=838 sec=45 sub=300647711 hdr=0911c0230015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=839 sec=45 sub=300647711 hdr=0926c01f0021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=840 sec=45 sub=300647711 hdr=0993c02b002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=841 sec=45 sub=300647711 hdr=0940c02b000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=842 sec=45 sub=300647711 hdr=0941c02b02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=843 sec=45 sub=300647711 hdr=0942c02b06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=844 sec=45 sub=300647711 hdr=0943c02b01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=845 sec=45 sub=300647711 hdr=0944c02b01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=846 sec=45 sub=300647711 hdr=0871c06a005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=847 sec=45 sub=730144441 hdr=0945c02b00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2232 req=112 rc=112 id=848 sec=45 sub=730144441 hdr=08b8c00b0069
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2215 req=172 rc=172 id=849 sec=45 sub=1632087573 hdr=08a7c00b00a5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=850 sec=45 sub=1632087573 hdr=0871c06b005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=851 sec=45 sub=2061584302 hdr=08eac02b000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=852 sec=45 sub=2491081032 hdr=0871c06c005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=853 sec=45 sub=3350074491 hdr=093ac02b0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=854 sec=45 sub=3779571221 hdr=0871c06d005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2199 req=68 rc=68 id=855 sec=46 sub=343597384 hdr=0897c00b003d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=856 sec=46 sub=343597384 hdr=08b0c02c00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=857 sec=46 sub=343597384 hdr=0870c02c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=858 sec=46 sub=343597384 hdr=0911c0240015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2049 req=160 rc=160 id=859 sec=46 sub=343597384 hdr=0801c00b0099
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=860 sec=46 sub=343597384 hdr=0926c0200021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=861 sec=46 sub=343597384 hdr=0993c02c002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=862 sec=46 sub=343597384 hdr=0940c02c000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=863 sec=46 sub=343597384 hdr=0941c02c02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=864 sec=46 sub=343597384 hdr=0942c02c06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=865 sec=46 sub=343597384 hdr=0943c02c01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=866 sec=46 sub=343597384 hdr=0944c02c01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=867 sec=46 sub=343597384 hdr=0871c06e005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=868 sec=46 sub=343597384 hdr=0945c02c00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2051 req=44 rc=44 id=869 sec=46 sub=773094113 hdr=0803c00b0025
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2053 req=48 rc=48 id=870 sec=46 sub=1202590843 hdr=0805c00b0029
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=871 sec=46 sub=1632087573 hdr=0871c06f005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2052 req=300 rc=300 id=872 sec=46 sub=1632087573 hdr=0804c00b0125
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2048 req=164 rc=164 id=873 sec=46 sub=2061584302 hdr=0800c00b009d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=874 sec=46 sub=2061584302 hdr=08eac02c000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=875 sec=46 sub=2491081032 hdr=0871c070005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=876 sec=46 sub=3350074491 hdr=093ac02c0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=877 sec=46 sub=3779571221 hdr=0871c071005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=878 sec=47 sub=343597384 hdr=08b0c02d00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=879 sec=47 sub=343597384 hdr=0870c02d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=880 sec=47 sub=343597384 hdr=0911c0250015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=881 sec=47 sub=343597384 hdr=0926c0210021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=882 sec=47 sub=343597384 hdr=0993c02d002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=883 sec=47 sub=343597384 hdr=0940c02d000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=884 sec=47 sub=343597384 hdr=0941c02d02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=885 sec=47 sub=343597384 hdr=0942c02d06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=886 sec=47 sub=343597384 hdr=0943c02d01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=887 sec=47 sub=343597384 hdr=0944c02d01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=888 sec=47 sub=343597384 hdr=0871c072005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=889 sec=47 sub=343597384 hdr=0945c02d00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2282 req=21 rc=21 id=890 sec=47 sub=2061584302 hdr=08eac02d000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2330 req=84 rc=84 id=891 sec=47 sub=2491081032 hdr=091ac009004d
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=892 sec=47 sub=2491081032 hdr=0871c073005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2362 req=31 rc=31 id=893 sec=47 sub=3350074491 hdr=093ac02d0018
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=894 sec=47 sub=3779571221 hdr=0871c074005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2224 req=200 rc=200 id=895 sec=48 sub=343597384 hdr=08b0c02e00c1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2160 req=21 rc=21 id=896 sec=48 sub=343597384 hdr=0870c02e000e
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2321 req=28 rc=28 id=897 sec=48 sub=343597384 hdr=0911c0260015
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2342 req=40 rc=40 id=898 sec=48 sub=343597384 hdr=0926c0220021
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2451 req=51 rc=51 id=899 sec=48 sub=343597384 hdr=0993c02e002c
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2368 req=18 rc=18 id=900 sec=48 sub=343597384 hdr=0940c02e000b
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2369 req=770 rc=770 id=901 sec=48 sub=343597384 hdr=0941c02e02fb
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2370 req=1740 rc=1740 id=902 sec=48 sub=343597384 hdr=0942c02e06c5
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2371 req=431 rc=431 id=903 sec=48 sub=343597384 hdr=0943c02e01a8
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2372 req=513 rc=513 id=904 sec=48 sub=343597384 hdr=0944c02e01fa
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2161 req=102 rc=102 id=905 sec=48 sub=343597384 hdr=0871c075005f
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2373 req=168 rc=168 id=906 sec=48 sub=343597384 hdr=0945c02e00a1
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2352 req=33 rc=33 id=907 sec=48 sub=773094113 hdr=0930c009001a
+SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=2186 req=26 rc=26 id=908 sec=48 sub=773094113 hdr=088ac00c0013

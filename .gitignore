@@ -1,0 +1,37 @@
+# Python environment and generated caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private and credential material
+private/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.ppk
+*.kdbx
+
+# Third-party installations and container snapshots
+simulator/
+container_*/
+
+# Generated build artifacts
+*.o
+*.so
+*.dll
+*.exe
+
+# Temporary reproduction outputs
+reproduction_output/
+scratch/

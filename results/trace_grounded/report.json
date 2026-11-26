@@ -1,0 +1,204 @@
+{
+  "framework": "SpaceFIR",
+  "experiment": "Trace-grounded reconstruction",
+  "history_model": "Conservative eight-history model",
+  "admissible_histories": [
+    "000",
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110",
+    "111"
+  ],
+  "evidence_reference": {
+    "execution": 1,
+    "event_counter": 1,
+    "message_id": 2056,
+    "requested_bytes": 172,
+    "socket_return": 172,
+    "primary_header": "0808c02500a5",
+    "sequence_count": 37
+  },
+  "limitations": [
+    "Header correspondence does not establish causal dependence.",
+    "Domain independence is assumed, not independently verified.",
+    "Budgets are sensitivity-analysis parameters.",
+    "Destination receipt is unobserved."
+  ],
+  "results": [
+    {
+      "assignment": "separate",
+      "budget": 0,
+      "observation_matrix": [
+        [
+          1,
+          null
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "feasible_count": 2,
+      "feasible_histories": [
+        "110",
+        "111"
+      ],
+      "certificates_zero_based": {
+        "110": [],
+        "111": []
+      },
+      "decisions": {
+        "h1": "S",
+        "h2": "S",
+        "h3": "A",
+        "h1_or_h2": "S"
+      },
+      "oracle_agreement": true
+    },
+    {
+      "assignment": "separate",
+      "budget": 1,
+      "observation_matrix": [
+        [
+          1,
+          null
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "feasible_count": 6,
+      "feasible_histories": [
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "certificates_zero_based": {
+        "010": [
+          0
+        ],
+        "011": [
+          0
+        ],
+        "100": [
+          1
+        ],
+        "101": [
+          1
+        ],
+        "110": [],
+        "111": []
+      },
+      "decisions": {
+        "h1": "A",
+        "h2": "A",
+        "h3": "A",
+        "h1_or_h2": "S"
+      },
+      "oracle_agreement": true
+    },
+    {
+      "assignment": "shared",
+      "budget": 0,
+      "observation_matrix": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          null
+        ]
+      ],
+      "feasible_count": 2,
+      "feasible_histories": [
+        "110",
+        "111"
+      ],
+      "certificates_zero_based": {
+        "110": [],
+        "111": []
+      },
+      "decisions": {
+        "h1": "S",
+        "h2": "S",
+        "h3": "A",
+        "h1_or_h2": "S"
+      },
+      "oracle_agreement": true
+    },
+    {
+      "assignment": "shared",
+      "budget": 1,
+      "observation_matrix": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          null
+        ]
+      ],
+      "feasible_count": 8,
+      "feasible_histories": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "certificates_zero_based": {
+        "000": [
+          0
+        ],
+        "001": [
+          0
+        ],
+        "010": [
+          0
+        ],
+        "011": [
+          0
+        ],
+        "100": [
+          0
+        ],
+        "101": [
+          0
+        ],
+        "110": [],
+        "111": []
+      },
+      "decisions": {
+        "h1": "A",
+        "h2": "A",
+        "h3": "A",
+        "h1_or_h2": "A"
+      },
+      "oracle_agreement": true
+    }
+  ],
+  "oracle_checks": 4,
+  "oracle_agreements": 4
+}

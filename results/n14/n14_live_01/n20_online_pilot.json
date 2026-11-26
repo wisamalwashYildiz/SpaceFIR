@@ -1,0 +1,399 @@
+{
+  "stage": "SPACEIDS_N20_CAUSAL_PER_SECOND_PRIVILEGED_INGRESS_PILOT",
+  "source": "Existing N14 real NOS3 captures only. Retrospective host-intent verification.",
+  "not_online_operational": "Packet capture replay is chronological, but ingest not delivered to ground and authorization validated retrospectively.",
+  "development_runs": [
+    "authorized_02",
+    "external_fault_surrogate_02",
+    "external_fault_surrogate_01",
+    "authorized_01"
+  ],
+  "heldout_runs": [
+    "authorized_03",
+    "external_fault_surrogate_03",
+    "authorized_04",
+    "external_fault_surrogate_04"
+  ],
+  "models": {
+    "B0": {
+      "settings": {
+        "ground_threshold": 0,
+        "ingress_threshold": 0
+      },
+      "development": {
+        "tp": 21,
+        "fp": 20,
+        "tn": 76,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.20833333333333334,
+        "per_run": [
+          {
+            "trial": "authorized_02",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_01",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "heldout": {
+        "tp": 21,
+        "fp": 19,
+        "tn": 77,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.19791666666666666,
+        "per_run": [
+          {
+            "trial": "authorized_03",
+            "tp": 0,
+            "fp": 10,
+            "tn": 18,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_04",
+            "tp": 0,
+            "fp": 9,
+            "tn": 19,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "development_fpr_budget_met": false
+    },
+    "B3": {
+      "settings": {
+        "ground_threshold": 0,
+        "ingress_threshold": 0
+      },
+      "development": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_02",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_01",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "heldout": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_03",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_04",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "development_fpr_budget_met": true
+    },
+    "B4_equal_info": {
+      "settings": {
+        "ground_threshold": 0,
+        "ingress_threshold": 0
+      },
+      "development": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_02",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_01",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "heldout": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_03",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_04",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "development_fpr_budget_met": true
+    },
+    "candidate": {
+      "settings": {
+        "ground_threshold": 0,
+        "ingress_threshold": 0
+      },
+      "development": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_02",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_02",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_01",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_01",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "heldout": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 96,
+        "fn": 0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "per_run": [
+          {
+            "trial": "authorized_03",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_03",
+            "tp": 11,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "authorized_04",
+            "tp": 0,
+            "fp": 0,
+            "tn": 28,
+            "fn": 0,
+            "missing": 0
+          },
+          {
+            "trial": "external_fault_surrogate_04",
+            "tp": 10,
+            "fp": 0,
+            "tn": 20,
+            "fn": 0,
+            "missing": 0
+          }
+        ]
+      },
+      "development_fpr_budget_met": true
+    }
+  },
+  "proof_gates": {
+    "chronological_ingress_replay": true,
+    "perfect_n19_posthoc_phase_classifier_not_reused": true,
+    "candidate_strictly_beats_equal_information_B4": false,
+    "independently_trusted_radio_ingress": false,
+    "unique_onboard_ack": false,
+    "published_literature_beaten": false
+  },
+  "limitations": [
+    "Only two held-out trials per class",
+    "No causal explanation or security proof from high ingress alone",
+    "Transition guards/phase markers used for offline evaluation only",
+    "Both B4 and candidate use exactly the same features and rule: no novelty claim",
+    "Ground and radio capture clocks assumed synchronized by NOS3 host",
+    "Unsigned/missing host controller intent treated conservatively; no spacecraft receipt proof"
+  ]
+}

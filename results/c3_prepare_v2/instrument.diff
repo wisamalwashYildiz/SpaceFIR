@@ -1,0 +1,41 @@
+--- simulator/nos3/fsw/apps/to_lab/fsw/src/to_lab_app.c
++++ simulator/nos3/fsw/apps/to_lab/fsw/src/to_lab_app.c
+@@ -22,6 +22,7 @@
+  */
+ 
+ #include "to_lab_app.h"
++#include "cfe_time.h"
+ #include "to_lab_msg.h"
+ #include "to_lab_events.h"
+ #include "to_lab_msgids.h"
+@@ -601,11 +602,27 @@
+                 status = OS_SocketSendTo(TO_LAB_Global.TLMsockid, SBBufPtr, size, &d_addr);
+ #ifdef SPACEIDS_TRACE_HOOKS
+                 {
++                    static unsigned long long spaceids_c3_id = 0;
+                     CFE_SB_MsgId_t spaceids_mid = CFE_SB_INVALID_MSG_ID;
++                    CFE_TIME_SysTime_t spaceids_time = CFE_TIME_GetTime();
++                    const unsigned char *p = (const unsigned char *)SBBufPtr;
+                     (void)CFE_MSG_GetMsgId(&SBBufPtr->Msg, &spaceids_mid);
+-                    OS_printf("SPACEIDS_WITNESS v=2 stage=TO_LAB_UDP_SEND mid=%u req=%lu rc=%ld\n",
+-                              (unsigned int)CFE_SB_MsgIdToValue(spaceids_mid),
+-                              (unsigned long)size, (long)status);
++                    ++spaceids_c3_id;
++                    if (size >= 6)
++                    {
++                        OS_printf("SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=%u req=%lu rc=%ld id=%llu sec=%lu sub=%lu hdr=%02x%02x%02x%02x%02x%02x\n",
++                            (unsigned int)CFE_SB_MsgIdToValue(spaceids_mid),
++                            (unsigned long)size, (long)status, spaceids_c3_id,
++                            (unsigned long)spaceids_time.Seconds, (unsigned long)spaceids_time.Subseconds,
++                            (unsigned)p[0], (unsigned)p[1], (unsigned)p[2], (unsigned)p[3], (unsigned)p[4], (unsigned)p[5]);
++                    }
++                    else
++                    {
++                        OS_printf("SPACEIDS_WITNESS v=3 stage=TO_LAB_UDP_SEND mid=%u req=%lu rc=%ld id=%llu sec=%lu sub=%lu hdr=NA\n",
++                            (unsigned int)CFE_SB_MsgIdToValue(spaceids_mid),
++                            (unsigned long)size, (long)status, spaceids_c3_id,
++                            (unsigned long)spaceids_time.Seconds, (unsigned long)spaceids_time.Subseconds);
++                    }
+                 }
+ #endif
+ 

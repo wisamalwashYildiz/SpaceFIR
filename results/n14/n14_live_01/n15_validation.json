@@ -1,0 +1,353 @@
+{
+  "stage": "N15_N14_READONLY_CAUSAL_VALIDATION",
+  "campaign": "n14_live_01",
+  "manifest_sha256": "89b4540a1ea3d87ae67af88d99ae5ce93240fe64755f52325044e2e7e2a623eb",
+  "guard_seconds": 2.0,
+  "notes": [
+    "Post-hoc validation; does not alter frozen run assignment",
+    "PAUSE_OUTPUT is the actual cFS acknowledgment token for TO function code 4, not SUSPEND_OUTPUT",
+    "Ground suppression is descriptive; does not prove unique command-to-ACK identity",
+    "Contact evidence and real RF attack attribution not inferred"
+  ],
+  "trials": [
+    {
+      "id": "authorized_03",
+      "class": "authorized",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232701Z_24385",
+      "original_verdict": "CAUSAL_GATE_NOT_YET_PASSED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 163,
+          "intervention": 0,
+          "recovery": 159
+        },
+        "duration_seconds": {
+          "baseline": 10.390539,
+          "intervention": 10.565914,
+          "recovery": 10.328358
+        },
+        "rate_per_second": {
+          "baseline": 15.68735,
+          "intervention": 0.0,
+          "recovery": 15.39451
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1248
+      },
+      "ack_pause_occurrences": 1,
+      "ack_resume_occurrences": 2,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "cfc585ab593aee81aba789939c3c6084d91e8858f3367c8ea72e21b30e78351c",
+        "ground": "31b38cfe9c1135311fed8a1b560f04b85cece1ac040a9ea74e793248359b466f",
+        "flight": "d1310fe009cdf434119d063adea050283f5d78e5848a640bbca06fa325323dc4",
+        "source_report": "00cefe897b2323b2866968ef6294fc3e4258bb0eb17fba5ed0587248890be4c6"
+      },
+      "signed_before_dispatch": true,
+      "descriptive_causal_supported": true,
+      "original_audit_token_mismatch": true
+    },
+    {
+      "id": "external_fault_surrogate_03",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232950Z_29319",
+      "original_verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 171,
+          "intervention": 0,
+          "recovery": 172
+        },
+        "duration_seconds": {
+          "baseline": 11.071285,
+          "intervention": 11.113241,
+          "recovery": 11.003807
+        },
+        "rate_per_second": {
+          "baseline": 15.44536,
+          "intervention": 0.0,
+          "recovery": 15.63095
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1810
+      },
+      "ack_pause_occurrences": 0,
+      "ack_resume_occurrences": 1,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "ace9ee6fa3093b930028038ffcf11e679c8d10288c36365c6ded28fa107d6141",
+        "ground": "7dc0462492517830ac8dd1c2f6cc141190cedc25410572f2087273841ef444d7",
+        "flight": "386dbf9d4e75a012c303b35d07aaf652d85c10d5a9c5d53b6be1053e97ee57fc",
+        "source_report": "6f3105f605a7412da29e2997449b8a127211f64e1a6d0de308b89c70baf574c4"
+      },
+      "descriptive_fault_supported": true
+    },
+    {
+      "id": "authorized_02",
+      "class": "authorized",
+      "partition": "development",
+      "runid": "n4z_20261024T233316Z_12260",
+      "original_verdict": "CAUSAL_GATE_NOT_YET_PASSED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 154,
+          "intervention": 0,
+          "recovery": 155
+        },
+        "duration_seconds": {
+          "baseline": 10.263654,
+          "intervention": 10.490317,
+          "recovery": 10.259782
+        },
+        "rate_per_second": {
+          "baseline": 15.0044,
+          "intervention": 0.0,
+          "recovery": 15.10753
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1246
+      },
+      "ack_pause_occurrences": 1,
+      "ack_resume_occurrences": 2,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "6ecb61f8e28e94ce48ba1362d2be1276b99c55495570f179b02570b661ed63f1",
+        "ground": "93326fdab8b596da59926bac39411729b9677ad56ba803f1ee664f2ff3a041f5",
+        "flight": "0db287e66a7bc1430dc3da8a46b3eddc5d1c23bf9ee2bf530f01ff4234d4ff42",
+        "source_report": "db6d9130a082d9f5b5b4d78baaefc6086c7ea1f4d415323a8a44b6b21d53bb3a"
+      },
+      "signed_before_dispatch": true,
+      "descriptive_causal_supported": true,
+      "original_audit_token_mismatch": true
+    },
+    {
+      "id": "external_fault_surrogate_02",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "runid": "n4z_20261024T233604Z_3204",
+      "original_verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 173,
+          "intervention": 0,
+          "recovery": 175
+        },
+        "duration_seconds": {
+          "baseline": 11.095031,
+          "intervention": 11.069011,
+          "recovery": 11.042583
+        },
+        "rate_per_second": {
+          "baseline": 15.59257,
+          "intervention": 0.0,
+          "recovery": 15.84774
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1797
+      },
+      "ack_pause_occurrences": 0,
+      "ack_resume_occurrences": 1,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "79870be4b95842831544d153f8866c0015bff974e3784c961f2e053739759cee",
+        "ground": "11bd51d275634047e5b0968d64404703d4e7ce8383d957b10a9046939c0fe970",
+        "flight": "c94d9b79d7d848208dd032163f7d7070d55f58551dd759c4d17bf7536da7af0f",
+        "source_report": "36f62bf64399c74e95bae7ec41713c38fd91828b76aecc4ca074476ea0ff442c"
+      },
+      "descriptive_fault_supported": true
+    },
+    {
+      "id": "external_fault_surrogate_01",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "runid": "n4z_20261024T233930Z_11514",
+      "original_verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 176,
+          "intervention": 0,
+          "recovery": 177
+        },
+        "duration_seconds": {
+          "baseline": 11.097519,
+          "intervention": 11.068806,
+          "recovery": 11.043628
+        },
+        "rate_per_second": {
+          "baseline": 15.8594,
+          "intervention": 0.0,
+          "recovery": 16.02734
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1818
+      },
+      "ack_pause_occurrences": 0,
+      "ack_resume_occurrences": 1,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "90b3193ef14cbcf83609cbcb27209c9cf7c67244e95817dc3e59af03321580f5",
+        "ground": "5ce830b0c79265118096a56bfbed3f6bed9ba4ff44cdde57d516a187e2b57836",
+        "flight": "fbff380c94bd12530d7684b35f2147294bfefa388532e40e5c14c9a34eb691ed",
+        "source_report": "4e82c82a72b6652f5414ffb52d80833ac64c81e89636ff29c2db38c8fe02399c"
+      },
+      "descriptive_fault_supported": true
+    },
+    {
+      "id": "authorized_01",
+      "class": "authorized",
+      "partition": "development",
+      "runid": "n4z_20261024T234257Z_7483",
+      "original_verdict": "CAUSAL_GATE_NOT_YET_PASSED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 166,
+          "intervention": 0,
+          "recovery": 161
+        },
+        "duration_seconds": {
+          "baseline": 10.299387,
+          "intervention": 10.56836,
+          "recovery": 10.292894
+        },
+        "rate_per_second": {
+          "baseline": 16.11746,
+          "intervention": 0.0,
+          "recovery": 15.64186
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1259
+      },
+      "ack_pause_occurrences": 1,
+      "ack_resume_occurrences": 2,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "65df6c789071a37514f7d94f4e2e5b307251cf29f1ee9b91465e08b801209952",
+        "ground": "e6a02ec7b4b8ee657b50c5a5c645783e12ca88137062f32a1a2fe0d2c37395bc",
+        "flight": "99eca38f0ef0241565c2fbc60a1ab3a7086ede64e661517a58324209e70ecb85",
+        "source_report": "dfb7ad7b45c0b2154260c225077830f02f6c3d954dbca04d9223c38939316b2a"
+      },
+      "signed_before_dispatch": true,
+      "descriptive_causal_supported": true,
+      "original_audit_token_mismatch": true
+    },
+    {
+      "id": "authorized_04",
+      "class": "authorized",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234546Z_30662",
+      "original_verdict": "CAUSAL_GATE_NOT_YET_PASSED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 159,
+          "intervention": 0,
+          "recovery": 157
+        },
+        "duration_seconds": {
+          "baseline": 10.269324,
+          "intervention": 10.501446,
+          "recovery": 10.231652
+        },
+        "rate_per_second": {
+          "baseline": 15.48301,
+          "intervention": 0.0,
+          "recovery": 15.34454
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1248
+      },
+      "ack_pause_occurrences": 1,
+      "ack_resume_occurrences": 2,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "5c12a9a63a4e5993c4c75e50016ec042c16f3c964220de4b6b39f811384fa059",
+        "ground": "71c37d8eb1e6700c9521e52b7b92d8f4dbd0faac438e90f579cf6dee56640139",
+        "flight": "8549df0b449019b11e793b296d44b2fae0c4530727c01fa5256420626748d2a8",
+        "source_report": "7c20b7223154443aac49d6ea3119eeeffd27c7c3384b77fb8d154f10f1c3488f"
+      },
+      "signed_before_dispatch": true,
+      "descriptive_causal_supported": true,
+      "original_audit_token_mismatch": true
+    },
+    {
+      "id": "external_fault_surrogate_04",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234834Z_25427",
+      "original_verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+      "files_ok": true,
+      "phase": {
+        "counts": {
+          "baseline": 175,
+          "intervention": 0,
+          "recovery": 177
+        },
+        "duration_seconds": {
+          "baseline": 11.108809,
+          "intervention": 11.077108,
+          "recovery": 11.046557
+        },
+        "rate_per_second": {
+          "baseline": 15.75326,
+          "intervention": 0.0,
+          "recovery": 16.02309
+        },
+        "malformed_ground_lines": 0,
+        "ground_lines": 1812
+      },
+      "ack_pause_occurrences": 0,
+      "ack_resume_occurrences": 1,
+      "phase_order_valid": true,
+      "ground_suppression_recovery": true,
+      "expected_ack_text_present": true,
+      "evidence_hashes": {
+        "events": "f78f07ef9f6ed6a12f03f4dd700498b096bbfbd05137c0c65a306ada819be406",
+        "ground": "7f3fc258af38bd5c6a376d8f84bdf31e209b2c4472b44e1b5c83ba3f972d7097",
+        "flight": "97f447fe16158775fed70cae110d6e4ab048ac7e0470bc5520110554b440e037",
+        "source_report": "3f076b9f8b32ae3133d369c6d27bf99a66da41d1e9f5f3056a08b9b00b4ca69c"
+      },
+      "descriptive_fault_supported": true
+    }
+  ],
+  "totals": {
+    "count": 8,
+    "partitions": {
+      "heldout": 4,
+      "development": 4
+    },
+    "authorized_descriptively_supported": 4,
+    "external_descriptively_supported": 4,
+    "errors": 0
+  },
+  "proof_gates": {
+    "all_traces_present": true,
+    "authorized_descriptive_causality": true,
+    "one_to_one_ack": false,
+    "independent_contact": false,
+    "candidate_beats_equal_information_B3": false,
+    "published_method_beaten": false
+  },
+  "verdict": "N15_DESCRIPTIVE_EVIDENCE_REVALIDATED_NO_IDS_VICTORY"
+}

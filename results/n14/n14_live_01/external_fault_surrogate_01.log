@@ -1,0 +1,949 @@
+=== SPACEIDS N4Z ===
+RUNID=n4z_20261024T233930Z_11514
+=== CONFIGURED TIME CONNECTIONS ===
+nos-connection-string=tcp://nos-engine-server:12001
+nos-connection-string-override=tcp://sc01-nos-engine-server:12001
+sim-microseconds-per-tick=10000
+real-microseconds-per-tick=10000
+=== START SPACECRAFT NOS ENGINE ===
+=== START TIME DRIVER ===
+=== VALIDATE TIME DRIVER STARTUP ===
+TIME_DRIVER_PROCESS_ALIVE
+=== TIME DRIVER STARTUP LOG ===
+2026-10-24T23:39:33.771532475Z     <library>libnos_time_driver.so</library>
+2026-10-24T23:39:33.771532965Z     <hardware-model>
+2026-10-24T23:39:33.771533439Z         <type>TimeDriver</type>
+2026-10-24T23:39:33.771533907Z         <connections>
+2026-10-24T23:39:33.771534351Z             <connection>
+2026-10-24T23:39:33.771534918Z                 <type>time</type>
+2026-10-24T23:39:33.771535458Z                 <nos-connection-string-override>tcp://sc01-nos-engine-server:12001</nos-connection-string-override>
+2026-10-24T23:39:33.771535941Z                 <bus-name>command</bus-name>
+2026-10-24T23:39:33.771536399Z                 <node-name>sc1-time-driver</node-name>
+2026-10-24T23:39:33.771536879Z             </connection>
+2026-10-24T23:39:33.771537332Z             <connection>
+2026-10-24T23:39:33.771537782Z                 <type>command</type>
+2026-10-24T23:39:33.771538229Z                 <bus-name>command</bus-name>
+2026-10-24T23:39:33.771538769Z                 <node-name>time-command</node-name>
+2026-10-24T23:39:33.771539216Z             </connection>
+2026-10-24T23:39:33.771539658Z         </connections>
+2026-10-24T23:39:33.771540095Z     </hardware-model>
+2026-10-24T23:39:33.771540557Z </simulator>
+2026-10-24T23:39:33.771541031Z 
+2026-10-24T23:39:33.772195542Z 2026-10-24 23:39:33.772097 [ INFO  ] - SimHardwareModelFactory::Create:  Creating hardware model for key TimeDriver
+2026-10-24T23:39:33.818496781Z 2026-10-24 23:39:33.818202 [ DEBUG ] - SimIHardwareModel::SimIHardwareModel:  Command node time-command now active on command bus command.
+2026-10-24T23:39:33.819349631Z 2026-10-24 23:39:33.819151 [ DEBUG ] - TimeDriver::TimeDriver: Creating time sender
+2026-10-24T23:39:33.819354263Z 
+2026-10-24T23:39:33.862602729Z 2026-10-24 23:39:33.862326 [ DEBUG ] - TimeDriver::TimeDriver: Time sender created!
+2026-10-24T23:39:33.862617092Z 
+=== VERIFY CONFIGURED NETWORK ENDPOINT ===
+172.21.0.2      sc01-nos-engine-server
+TIME_ENDPOINT_TCP_REACHABLE
+=== PREPARE FLIGHT-SOFTWARE DATA DIRECTORIES ===
+FLIGHT_DATA_DIRECTORIES_READY
+=== START cFS ===
+=== START CRYPTOLIB ===
+cryptolib=running
+=== VERIFY NASA 42 ARTIFACTS ===
+PRESENT: /mnt/d/Articles/SpaceIDS/SpaceIDS-Project/simulator/nos3-runtime/42/42
+PRESENT: /mnt/d/Articles/SpaceIDS/SpaceIDS-Project/simulator/nos3/cfg/build/InOut
+42 was not launched in N4N.
+42-dependent sensor measurements remain unvalidated.
+=== NASA 42 DYNAMICS INTEGRATION ===
+=== SET NASA 42 HEADLESS MODE IN RUN COPY ===
+42 graphics disabled in private configuration: /mnt/d/Articles/SpaceIDS/SpaceIDS-Project/results/n4z/n4z_20261024T233930Z_11514/fortytwo/NOS3InOut/Inp_Sim.txt
+42 configuration line: FALSE                            !  Graphics Front End?
+=== DETERMINE HEADLESS DISPLAY SUPPORT ===
+Xvfb wrapper unavailable in pinned image.
+Attempting configured NASA 42 non-GUI mode.
+HEADLESS_MODE=configuration_dependent
+=== START NASA 42 ===
+=== NASA 42 PROCESS STARTED — NO TCP READINESS PROBE ===
+=== START COSMOS UDP TELEMETRY RECORDER ===
+=== VERIFY ACTIVE-GS CFS DEBUG DESTINATION ===
+172.21.0.7      active-gs
+ACTIVE_GS_DNS_OK
+COSMOS_UDP_RECORDER_READY
+=== START NOS3 TRUTH 42 ADAPTER ===
+Truth adapter launched. Inspect its health after starting hardware.
+=== START HARDWARE SIMULATORS ===
+Started: generic-css-sim
+Started: generic-eps-sim
+Started: generic-fss-sim
+Started: gps
+Started: generic-imu-sim
+Started: generic-mag-sim
+Started: generic-reactionwheel-sim0
+Started: generic-reactionwheel-sim1
+Started: generic-reactionwheel-sim2
+Started: generic-radio-sim
+Started: sample-sim
+Started: generic-star-tracker-sim
+Started: generic-thruster-sim
+Started: generic-torquer-sim
+=== RADIO AND CRYPTOLIB NAME RESOLUTION ===
+172.21.0.18     radio-sim
+172.21.0.5      cryptolib
+172.21.0.4      nos-fsw
+=== 42/TRUTH AND CLIENT-SIDE INTEGRATION AUDIT ===
+42_status=running
+truth_status=running
+42_listener_count=17
+2026-10-24T23:39:44.402510025Z Server is listening on port 4278
+2026-10-24T23:39:46.449068078Z Server is listening on port 4277
+2026-10-24T23:39:46.450929688Z Server is listening on port 4378
+2026-10-24T23:39:46.641074620Z Server is listening on port 4377
+2026-10-24T23:39:46.643017280Z Server is listening on port 4478
+2026-10-24T23:39:46.848794903Z Server is listening on port 4477
+2026-10-24T23:39:46.850244139Z Server is listening on port 4279
+2026-10-24T23:39:47.810104040Z Server is listening on port 4280
+2026-10-24T23:39:48.608607295Z Server is listening on port 4245
+2026-10-24T23:39:48.771046041Z Server is listening on port 4227
+2026-10-24T23:39:49.228322129Z Server is listening on port 4234
+2026-10-24T23:39:50.204763115Z Server is listening on port 9999
+2026-10-24T23:39:55.028731282Z Server is listening on port 4284
+2026-10-24T23:39:55.614876776Z Server is listening on port 4281
+2026-10-24T23:39:56.025657593Z Server is listening on port 4282
+2026-10-24T23:39:56.425902324Z Server is listening on port 4283
+2026-10-24T23:39:56.485002636Z Server is listening on port 4286
+--- gps ---
+2026-10-24 23:40:02.858177 [ DEBUG ] - GPSSimDataPoint::do_parsing:  Parsed data point:
+GPS Data Point:  AbsTime: 814254176.655977249145508 Leap Seconds: 37 GPS Time: 2/341/150245/0.839994300011313 ECEF: -696374.599192099994980,-6237972.168545999564230,2558516.071971999946982 ECEF Velocity4852.134023579000313,1633.941882669000051,5304.331088388000353 ECI -5939466.651157000102103,-2010679.179829000029713,2573546.965588000137359 ECI Velocity3694.924254070000188,-4137.056197828000222,5295.189083182999639  Geodetic Lat/Lng/Alt(m above WGS-84): 0.387057870089800,-1.681970792723000,399999.203873099992052
+2026-10-24 23:40:02.868256 [ DEBUG ] - GPSSimDataPoint::do_parsing:  Parsed data point:
+GPS Data Point:  AbsTime: 814254176.655977249145508 Leap Seconds: 37 GPS Time: 2/341/150245/0.839994300011313 ECEF: -696374.599192099994980,-6237972.168545999564230,2558516.071971999946982 ECEF Velocity4852.134023579000313,1633.941882669000051,5304.331088388000353 ECI -5939466.651157000102103,-2010679.179829000029713,2573546.965588000137359 ECI Velocity3694.924254070000188,-4137.056197828000222,5295.189083182999639  Geodetic Lat/Lng/Alt(m above WGS-84): 0.387057870089800,-1.681970792723000,399999.203873099992052
+2026-10-24 23:40:02.878182 [ DEBUG ] - GPSSimDataPoint::do_parsing:  Parsed data point:
+GPS Data Point:  AbsTime: 814254176.655977249145508 Leap Seconds: 37 GPS Time: 2/341/150245/0.839994300011313 ECEF: -696374.599192099994980,-6237972.168545999564230,2558516.071971999946982 ECEF Velocity4852.134023579000313,1633.941882669000051,5304.331088388000353 ECI -5939466.651157000102103,-2010679.179829000029713,2573546.965588000137359 ECI Velocity3694.924254070000188,-4137.056197828000222,5295.189083182999639  Geodetic Lat/Lng/Alt(m above WGS-84): 0.387057870089800,-1.681970792723000,399999.203873099992052
+2026-10-24 23:40:02.888133 [ DEBUG ] - GPSSimDataPoint::do_parsing:  Parsed data point:
+GPS Data Point:  AbsTime: 814254176.655977249145508 Leap Seconds: 37 GPS Time: 2/341/150245/0.839994300011313 ECEF: -696374.599192099994980,-6237972.168545999564230,2558516.071971999946982 ECEF Velocity4852.134023579000313,1633.941882669000051,5304.331088388000353 ECI -5939466.651157000102103,-2010679.179829000029713,2573546.965588000137359 ECI Velocity3694.924254070000188,-4137.056197828000222,5295.189083182999639  Geodetic Lat/Lng/Alt(m above WGS-84): 0.387057870089800,-1.681970792723000,399999.203873099992052
+--- generic-imu-sim ---
+2026-10-24 23:39:56.833763 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.834146 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.834497 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.835141 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.837444 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.838242 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.838948 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.839833 [ ERROR ] - Generic_imuDataPoint::Generic_imuDataPoint:  Parsing exception stof
+--- generic-css-sim ---
+2026-10-24 23:39:49.275533 [ INFO  ] - Generic_cssHardwareModel::Generic_cssHardwareModel:  Now on i2c bus name i2c_2, address 64.
+2026-10-24 23:39:49.319172 [ INFO  ] - Generic_cssHardwareModel::Generic_cssHardwareModel:  Now on time bus named command.
+2026-10-24 23:39:49.319673 [ INFO  ] - Generic_cssHardwareModel::Generic_cssHardwareModel:  Construction complete.
+2026-10-24 23:39:52.661190 [ ERROR ] - Generic_cssDataPoint::Generic_cssDataPoint:  Parsing exception stof
+2026-10-24 23:39:53.660296 [ ERROR ] - Generic_cssDataPoint::Generic_cssDataPoint:  Parsing exception stof
+2026-10-24 23:39:54.660460 [ ERROR ] - Generic_cssDataPoint::Generic_cssDataPoint:  Parsing exception stof
+2026-10-24 23:39:55.728623 [ ERROR ] - Generic_cssDataPoint::Generic_cssDataPoint:  Parsing exception stof
+2026-10-24 23:39:56.828180 [ ERROR ] - Generic_cssDataPoint::Generic_cssDataPoint:  Parsing exception stof
+--- generic-fss-sim ---
+2026-10-24 23:39:52.609677 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4284: Connection refused
+2026-10-24 23:39:53.611483 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4284: Connection refused
+2026-10-24 23:39:54.612822 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4284: Connection refused
+2026-10-24 23:39:55.614296 [ DEBUG ] - SimData42SocketProvider::connect_reader_thread_as_42_socket_client:  Successfully connected TELEMETRY host fortytwo, port 4284 to 42 and started listener thread!
+2026-10-24 23:39:55.614840 [ INFO  ] - Generic_fssHardwareModel::Generic_fssHardwareModel:  Data provider GENERIC_FSS_42_PROVIDER created.
+2026-10-24 23:39:55.659525 [ INFO  ] - Generic_fssHardwareModel::Generic_fssHardwareModel:  Now on time bus named command.
+2026-10-24 23:39:55.703576 [ INFO  ] - Generic_fssHardwareModel::Generic_fssHardwareModel:  Now on SPI bus name spi_1, chip select 1.
+2026-10-24 23:39:55.704392 [ INFO  ] - Generic_fssHardwareModel::Generic_fssHardwareModel:  Construction complete.
+--- generic-mag-sim ---
+2026-10-24 23:39:47.198965 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4234: Connection refused
+2026-10-24 23:39:48.200623 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4234: Connection refused
+2026-10-24 23:39:49.202475 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4234: Connection refused
+2026-10-24 23:39:50.204186 [ DEBUG ] - SimData42SocketProvider::connect_reader_thread_as_42_socket_client:  Successfully connected TELEMETRY host fortytwo, port 4234 to 42 and started listener thread!
+2026-10-24 23:39:50.204772 [ INFO  ] - Generic_magHardwareModel::Generic_magHardwareModel:  Data provider GENERIC_MAG_42_PROVIDER created.
+2026-10-24 23:39:50.251435 [ INFO  ] - Generic_magHardwareModel::Generic_magHardwareModel:  Now on SPI bus name spi_2, chip select 2.
+2026-10-24 23:39:50.295264 [ INFO  ] - Generic_magHardwareModel::Generic_magHardwareModel:  Now on time bus named command.
+2026-10-24 23:39:50.295732 [ INFO  ] - Generic_magHardwareModel::Generic_magHardwareModel:  Construction complete.
+--- generic-star-tracker-sim ---
+2026-10-24 23:39:53.421266 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4282: Connection refused
+2026-10-24 23:39:54.422761 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4282: Connection refused
+2026-10-24 23:39:55.424001 [WARNING] - SimData42SocketProvider::connect_as_42_socket_client:  Continuing, but could not connect socket for host fortytwo, port 4282: Connection refused
+2026-10-24 23:39:56.425566 [ DEBUG ] - SimData42SocketProvider::connect_reader_thread_as_42_socket_client:  Successfully connected TELEMETRY host fortytwo, port 4282 to 42 and started listener thread!
+2026-10-24 23:39:56.425997 [ INFO  ] - Generic_star_trackerHardwareModel::Generic_star_trackerHardwareModel:  Data provider GENERIC_STAR_TRACKER_42_PROVIDER created.
+2026-10-24 23:39:56.475668 [ INFO  ] - Generic_star_trackerHardwareModel::Generic_star_trackerHardwareModel:  Now on UART bus name usart_10, port 10.
+2026-10-24 23:39:56.523221 [ INFO  ] - Generic_star_trackerHardwareModel::Generic_star_trackerHardwareModel:  Now on time bus named command.
+2026-10-24 23:39:56.524365 [ INFO  ] - Generic_star_trackerHardwareModel::Generic_star_trackerHardwareModel:  Construction complete.
+truth_data_point_lines=75
+TRUTH_DATA_POINT_LOG_OBSERVED
+=== HARDWARE INITIALIZATION OBSERVATION ===
+generic-css-sim	running	0
+generic-eps-sim	running	0
+generic-fss-sim	running	0
+gps	running	0
+generic-imu-sim	running	0
+generic-mag-sim	running	0
+generic-reactionwheel-sim0	running	0
+generic-reactionwheel-sim1	running	0
+generic-reactionwheel-sim2	running	0
+generic-radio-sim	running	0
+sample-sim	running	0
+generic-star-tracker-sim	running	0
+generic-thruster-sim	running	0
+generic-torquer-sim	running	0
+=== OBSERVE STARTUP ===
+t=5s cfs=running lines=207
+=== N5N EXTERNAL RADIO PROCESS HALT SURROGATE EXPERIMENT ===
+N5D_CAPTURE_INITIALIZED
+N5D_DISPATCH enable 26 port_parameter 37651
+N5D_DISPATCH resume 8 port_parameter none
+N5D_COMMANDS_DISPATCHED_CHECK_CFS_ACK
+N5L_PHASE baseline_start
+N5L_PHASE suspend
+N5L_PHASE resume
+N5L_PHASE recovery_end
+N5D_R3_REPORT {"stage": "N5D_R3_PORT_ENDIAN_INTERVENTION", "status": "COMMAND_NOT_ACKNOWLEDGED", "capture_initialized": true, "capture_complete": true, "command_enable_ack": true, "command_resume_ack": false, "total_frames": 103967, "flight_ip": "172.21.0.4", "radio_ip": "172.21.0.18", "udp_flight_to_radio_5011_payloads": 11311, "udp_flight_to_radio_37651_payloads": 0, "other_flight_to_radio_udp_ports": [{"dest_port": 52050, "count": 9904}, {"dest_port": 616, "count": 338}, {"dest_port": 10795, "count": 151}, {"dest_port": 15066, "count": 99}, {"dest_port": 41991, "count": 99}, {"dest_port": 57505, "count": 99}, {"dest_port": 63984, "count": 75}, {"dest_port": 20615, "count": 57}, {"dest_port": 27525, "count": 53}, {"dest_port": 33004, "count": 37}], "first_5011_time_utc": "2026-10-24T23:40:33.282054+00:00", "notes": "5011 ingress shows network delivery to radio container; radio simulator socket acceptance, TCP egress, CryptoLib/ground decode and causal cut remain separate gates."}
+{
+  "stage": "N5I_GROUND_OUTPUT_OBSERVATION",
+  "enable_ack": true,
+  "resume_ack": true,
+  "ground_udp_6011_payloads": 1726,
+  "ground_packet_sizes": {
+    "21": 248,
+    "102": 395,
+    "31": 110,
+    "200": 110,
+    "28": 110,
+    "40": 110,
+    "51": 110,
+    "18": 110,
+    "26": 28,
+    "92": 28,
+    "84": 22,
+    "20": 28,
+    "112": 28,
+    "33": 44,
+    "37": 11,
+    "172": 28,
+    "25": 22,
+    "32": 27,
+    "68": 27,
+    "44": 27,
+    "48": 27,
+    "300": 27,
+    "164": 27,
+    "29": 22
+  },
+  "ground_sources": {
+    "172.21.0.5": 1726
+  },
+  "crypto_log_bytes": 0,
+  "crypto_log_head_has_tcp": false,
+  "ground_network_delivery_observed": true,
+  "ground_application_ccsds_decode_verified": false,
+  "crypto_security_success_per_frame_verified": false,
+  "causal_disable_resume_verified": false,
+  "status": "GROUND_6011_NETWORK_DELIVERY_OBSERVED",
+  "notes": "Only a valid payload observed at UDP/6011 is counted. No inferred decryption from UDP alone. Command log matching corrected."
+}
+{
+  "stage": "N5N_RADIO_PROCESS_HALT_SURROGATE",
+  "phase_seconds": {
+    "baseline": 15.097519,
+    "intervention": 15.068806,
+    "recovery": 15.043628
+  },
+  "payload_counts": {
+    "ground": {
+      "baseline": 236,
+      "intervention": 2,
+      "recovery": 234
+    },
+    "flight_to_radio": {
+      "baseline": 1491,
+      "intervention": 1486,
+      "recovery": 1490
+    },
+    "radio_to_crypto": {
+      "baseline": 1488,
+      "intervention": 29,
+      "recovery": 1489
+    }
+  },
+  "payload_rates_per_second": {
+    "ground": {
+      "baseline": 15.6317,
+      "intervention": 0.1327,
+      "recovery": 15.5548
+    },
+    "flight_to_radio": {
+      "baseline": 98.7579,
+      "intervention": 98.6143,
+      "recovery": 99.0453
+    },
+    "radio_to_crypto": {
+      "baseline": 98.5592,
+      "intervention": 1.9245,
+      "recovery": 98.9788
+    }
+  },
+  "command_enable_ack": true,
+  "command_initial_resume_ack": true,
+  "no_authorized_TO_pause": true,
+  "flight_running_during_radio_pause": true,
+  "radio_capture_complete": true,
+  "ground_suppression_recovery": true,
+  "flight_to_radio_continues_during_pause": true,
+  "malformed_records": {},
+  "verdict": "NETWORK_FAULT_SURROGATE_OBSERVED",
+  "labels": {
+    "baseline": "benign_normal",
+    "intervention": "externally_injected_process_halt_SURROGATE_NOT_REAL_ATTACK",
+    "recovery": "benign_normal"
+  },
+  "scope": "Docker pause radio-simulator process. Not RF jamming; not proof of unauthorized malicious adversary or real space RF conditions. No IDS evaluated."
+}
+=== SAVE SERVICE AND NETWORK EVIDENCE ===
+=== GENERATE SUMMARY ===
+{
+  "stage": "SPACEIDS_N5D_R1_FROM_N4Z",
+  "time_endpoint_tcp_reachable": true,
+  "core_ready": true,
+  "operational": true,
+  "cfs_log_lines": 207,
+  "driver_log_lines": 563,
+  "clock_ticks_independently_verified": false,
+  "telemetry_packets_verified": false,
+  "verdict": "CFS_OPERATIONAL_MARKER_OBSERVED"
+}
+=== APPLICATION HEALTH AUDIT ===
+{
+  "core_ready": true,
+  "operational": true,
+  "startup_initialization_warning": true,
+  "startup_running_warning": true,
+  "evs_file_create_error": false,
+  "mission_manager_restore_error": false,
+  "mission_manager_safe_mode": false,
+  "verdict": "OPERATIONAL_WITH_WARNINGS"
+}
+=== RELEVANT FLIGHT-SOFTWARE MESSAGES ===
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Starting Object Creation calls.
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Calling CFE_Config_Init
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Calling CFE_ES_CDSEarlyInit
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Calling CFE_EVS_EarlyInit
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Calling CFE_SB_EarlyInit
+2000-001-00:00:06.21000 CFE_ES_CreateObjects: Calling CFE_TIME_EarlyInit
+2000-001-00:00:00.00000 CFE_ES_CreateObjects: Calling CFE_TBL_EarlyInit
+2000-001-00:00:00.00000 CFE_ES_CreateObjects: Calling CFE_FS_EarlyInit
+2000-001-00:00:00.44999 CFE_ES_CreateObjects: Finished ES CreateObject table entries.
+2000-001-00:00:00.44999 CFE_ES_Main: CFE_ES_Main entering CORE_READY state
+2000-001-00:00:01.14000 CFE_ES_Main: Startup Sync failed - Applications may not have all initialized
+2000-001-00:00:01.14000 CFE_ES_Main: CFE_ES_Main entering APPS_INIT state
+2000-001-00:00:02.15000 CFE_ES_Main: Startup Sync failed - Applications may not have all started
+2000-001-00:00:02.15000 CFE_ES_Main: CFE_ES_Main entering OPERATIONAL state
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+EVS Port1 EVS Port1 42/1/FSS 31: GENERIC_FSS: Request device data reported error -1
+EVS Port1 EVS Port1 42/1/EPS 31: GENERIC_EPS: Request device HK reported error -1
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+EVS Port1 EVS Port1 42/1/RADIO 31: GENERIC_RADIO: Request device HK reported error -1
+EVS Port1 EVS Port1 42/1/IMU 32: GENERIC_IMU: Request device data reported error -1
+=== TIME DRIVER FINAL MESSAGES ===
+    <hardware-model>
+        <type>TimeDriver</type>
+        <connections>
+            <connection>
+                <type>time</type>
+                <nos-connection-string-override>tcp://sc01-nos-engine-server:12001</nos-connection-string-override>
+                <bus-name>command</bus-name>
+                <node-name>sc1-time-driver</node-name>
+            </connection>
+            <connection>
+                <type>command</type>
+                <bus-name>command</bus-name>
+                <node-name>time-command</node-name>
+            </connection>
+        </connections>
+    </hardware-model>
+</simulator>
+
+2026-10-24 23:39:33.772097 [ INFO  ] - SimHardwareModelFactory::Create:  Creating hardware model for key TimeDriver
+2026-10-24 23:39:33.818202 [ DEBUG ] - SimIHardwareModel::SimIHardwareModel:  Command node time-command now active on command bus command.
+2026-10-24 23:39:33.819151 [ DEBUG ] - TimeDriver::TimeDriver: Creating time sender
+
+2026-10-24 23:39:33.862326 [ DEBUG ] - TimeDriver::TimeDriver: Time sender created!
+
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?1h=[H[2JTimeDriver::send_tick_to_nos_engine:[2;3Htick = 0, absolute time = 814254200.000000 = 2025/10/20T17:43:20.00[3;3Hreal microseconds per tick = 10000, attempted speed-up =  1.00[4;3Hactual speed-up =  1.00, state = playing
+[6dPress: 'p' to pause/play,[7;8H'+' to decrease delay by 2x,[8;8H'-' to increase delay by 2x[9;8H'r <number>' to run <number> more seconds,[10;8H'u <number>' to run until <number> absolute time
+[11d[2;10H10, absolute time = 814254200.100000 = 2025/10/20T17:43:20.10
+[11d[2;10H2[2;40H2[2;69H2
+[11d[2;10H3[2;40H3[2;69H3
+[11d[2;10H4[2;40H4[2;69H4
+[11d[2;10H5[2;40H5[2;69H5
+[11d[2;10H6[2;40H6[2;69H6
+[11d[2;10H7[2;40H7[2;69H7
+[11d[2;10H8[2;40H8[2;69H8
+[11d[2;10H9[2;40H9[2;69H9
+[11d[2;10H100, absolute time = 814254201.000000 = 2025/10/20T17:43:21.00
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H20[2;39H2.0[2;68H2.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H30[2;39H3.0[2;68H3.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H40[2;39H4.0[2;68H4.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H50[2;39H5.0[2;68H5.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H60[2;39H6.0[2;68H6.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4[4;22H0.98
+[11d[2;11H5[2;41H5[2;70H5[4;22H1.00
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H70[2;39H7.0[2;68H7.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H80[2;39H8.0[2;68H8.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H90[2;39H9.0[2;68H9.0
+[11d[2;11H1[2;41H1[2;70H1
+[11d[2;11H2[2;41H2[2;70H2
+[11d[2;11H3[2;41H3[2;70H3
+[11d[2;11H4[2;41H4[2;70H4
+[11d[2;11H5[2;41H5[2;70H5
+[11d[2;11H6[2;41H6[2;70H6
+[11d[2;11H7[2;41H7[2;70H7
+[11d[2;11H8[2;41H8[2;70H8
+[11d[2;11H9[2;41H9[2;70H9
+[11d[2;10H1000, absolute time = 814254210.000000 = 2025/10/20T17:43:30.00
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H10[2;40H1.0[2;69H1.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3[4;22H0.25
+[11d[2;12H4[2;42H4[2;71H4[4;22H1.00
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H20[2;40H2.0[2;69H2.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3[4;22H0.27
+[11d[2;12H4[2;42H4[2;71H4[4;22H1.00
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7[4;22H0.24
+[11d[2;12H8[2;42H8[2;71H8[4;22H1.00
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H30[2;40H3.0[2;69H3.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H40[2;40H4.0[2;69H4.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H50[2;40H5.0[2;69H5.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7[4;22H0.28
+[11d[2;12H8[2;42H8[2;71H8[4;22H1.00
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H60[2;40H6.0[2;69H6.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H70[2;40H7.0[2;69H7.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H80[2;40H8.0[2;69H8.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H90[2;40H9.0[2;69H9.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8[4;22H0.99
+[11d[2;12H9[2;42H9[2;71H9[4;22H1.00
+[11d[2;10H200[2;39H20.0[2;68H40.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H10[2;40H1.0[2;69H1.0[4;22H0.22
+[11d[2;12H1[2;42H1[2;71H1[4;22H1.00
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8[4;22H0.21
+[11d[2;12H9[2;42H9[2;71H9[4;22H1.00
+[11d[2;11H20[2;40H2.0[2;69H2.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H30[2;40H3.0[2;69H3.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H40[2;40H4.0[2;69H4.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H50[2;40H5.0[2;69H5.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H60[2;40H6.0[2;69H6.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H70[2;40H7.0[2;69H7.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H80[2;40H8.0[2;69H8.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H90[2;40H9.0[2;69H9.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;10H300[2;39H30.0[2;68H50.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H10[2;40H1.0[2;69H1.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H20[2;40H2.0[2;69H2.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H30[2;40H3.0[2;69H3.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H40[2;40H4.0[2;69H4.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H50[2;40H5.0[2;69H5.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H60[2;40H6.0[2;69H6.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H70[2;40H7.0[2;69H7.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H80[2;40H8.0[2;69H8.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H90[2;40H9.0[2;69H9.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;10H400[2;39H40.0[2;66H4:00.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H10[2;40H1.0[2;69H1.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H20[2;40H2.0[2;69H2.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H30[2;40H3.0[2;69H3.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H40[2;40H4.0[2;69H4.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H50[2;40H5.0[2;69H5.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H60[2;40H6.0[2;69H6.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H70[2;40H7.0[2;69H7.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H80[2;40H8.0[2;69H8.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H90[2;40H9.0[2;69H9.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;10H500[2;39H50.0[2;68H10.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[2;12H2[2;42H2[2;71H2
+[11d[2;12H3[2;42H3[2;71H3
+[11d[2;12H4[2;42H4[2;71H4
+[11d[2;12H5[2;42H5[2;71H5
+[11d[2;12H6[2;42H6[2;71H6
+[11d[2;12H7[2;42H7[2;71H7
+[11d[2;12H8[2;42H8[2;71H8
+[11d[2;12H9[2;42H9[2;71H9
+[11d[2;11H10[2;40H1.0[2;69H1.0
+[11d[2;12H1[2;42H1[2;71H1
+[11d[=== HARDWARE AND TIMING INTEGRATION AUDIT ===
+{
+  "stage": "SPACEIDS_N4T_HARDWARE_INTEGRATION",
+  "cfs_core_ready": true,
+  "cfs_operational": true,
+  "startup_sync_warnings": 2,
+  "nos_bus_set_time_error": true,
+  "hardware_simulators_requested": 14,
+  "hardware_containers_running": 14,
+  "dynamics_42_integrated": false,
+  "telemetry_packets_verified": false,
+  "note": "Running hardware containers do not establish correct bus exchanges or valid physical telemetry.",
+  "verdict": "HARDWARE_PROCESS_INTEGRATION_PASS"
+}
+=== UDP TELEMETRY CAPTURE AUDIT ===
+{
+  "stage": "SPACEIDS_N4T",
+  "udp_packets_recorded": 1536,
+  "distinct_payloads": 1519,
+  "truth_udp_packets_verified": true,
+  "packet_semantics_verified": false,
+  "flight_software_telemetry_verified": false
+}
+=== N4Z cFS DEBUG TELEMETRY AUDIT ===
+{
+  "stage": "SPACEIDS_N4Z_CFS_DEBUG_CAPTURE",
+  "source": "udp/5013:active-gs; separate from truth42sim udp/5111",
+  "cfs_udp_datagrams_recorded": 3337,
+  "length_mismatches": 0,
+  "sha256_mismatches": 0,
+  "ccsds_primary_header_candidates": 3337,
+  "ccsds_total_length_matches": 3337,
+  "candidate_apid_histogram": {
+    "8": 92,
+    "4": 41,
+    "0": 41,
+    "234": 161,
+    "314": 161,
+    "176": 161,
+    "112": 161,
+    "403": 161,
+    "320": 161,
+    "321": 161,
+    "322": 161,
+    "323": 161,
+    "324": 161,
+    "325": 161,
+    "282": 32,
+    "304": 32,
+    "138": 40,
+    "250": 32,
+    "309": 32,
+    "170": 40,
+    "272": 40,
+    "184": 40,
+    "167": 40,
+    "288": 1,
+    "293": 32,
+    "151": 40,
+    "1": 40,
+    "3": 40,
+    "5": 40,
+    "298": 1,
+    "273": 157,
+    "248": 16,
+    "294": 153,
+    "113": 544
+  },
+  "flight_software_debug_packets_verified": true,
+  "downlink_enable_command_sent_by_n4z": false,
+  "radio_telemetry_verified": false,
+  "note": "Existing SC startup sequence enables TO_LAB for active-gs. Zero packets would require investigating the enable timing, UDP routing, and TO_LAB errors. CCSDS header matches alone are not full provenance proof."
+}
+=== RESULTS ===
+/mnt/d/Articles/SpaceIDS/SpaceIDS-Project/results/n4z/n4z_20261024T233930Z_11514

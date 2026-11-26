@@ -1,0 +1,17 @@
+{
+  "status": "STAGED_NOT_LAUNCHED",
+  "original_source_sha256": "f02cd1af0aadc3316c06aa830c08d42009873d5b9131d17109dbcb6fd3268988",
+  "preview_sha256": "af723b1e33447a65ce30ad29132a09260b4143fe4a2d7462b5992d6ba734c8f9",
+  "launcher_sha256": "02b9afcd1b4b078e5ac0d3e226b8f3704ffd9ca8a3ede717e87a5cb0065abf14",
+  "previous_build_artifact_sha256": "88b8c2976120fac704c66835a3e91922b7040b7aad59865c9bef65f6f12cc4ee",
+  "build_rc": 0,
+  "stage_hashes": {
+    "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+    "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+    "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+    "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+  },
+  "source_restored": true,
+  "baseline_unchanged": true,
+  "v8_unchanged": true
+}

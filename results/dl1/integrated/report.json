@@ -1,0 +1,326 @@
+{
+  "stage": "SPACEIDS_DL1_INTEGRATED_REALTACE_ML_DL_PILOT",
+  "status": "DESCRIPTIVE_EIGHT_RUN_FEASIBILITY_NOT_OPERATIONAL_Q1_PROOF",
+  "source": {
+    "path": "/mnt/d/Articles/SpaceIDS/SpaceIDS-Project/results/n14/n14_live_01/n18_sidechannel.json",
+    "sha256": "4e52922a34ff720ea3544da37a6fd9c66018f70e1fb60b94886bfe1b4a2cbd91"
+  },
+  "scope": {
+    "independent_runs": 8,
+    "train_run_ids": [
+      "authorized_02",
+      "external_fault_surrogate_02",
+      "external_fault_surrogate_01",
+      "authorized_01"
+    ],
+    "heldout_run_ids": [
+      "authorized_03",
+      "external_fault_surrogate_03",
+      "authorized_04",
+      "external_fault_surrogate_04"
+    ],
+    "features": "N18 post-hoc experiment-phase aggregate (baseline/intervention/recovery), three privileged packet rates per phase",
+    "not_online": true,
+    "not_attack_attribution": "external_fault_surrogate is a simulated process/network fault, not proven cyberattack",
+    "phase_boundary_leakage": "Phase boundaries are intervention-derived; all model metrics are diagnostic ONLY",
+    "uncertainty": "Only four heldout runs, no population-level significance claim"
+  },
+  "models": {
+    "logistic": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.132502,
+          0.919307,
+          0.870307,
+          0.078233
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.002412,
+          0.745846,
+          0.136504,
+          0.637618
+        ]
+      }
+    },
+    "random_forest": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.18,
+          0.86,
+          0.84,
+          0.13
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.25,
+          0.67,
+          0.2,
+          0.58
+        ]
+      }
+    },
+    "retrospective_authorization_ceiling": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "qualification": "Label-derived ceiling; NOT trained, NOT deployable, NOT a competitive result"
+    },
+    "gru": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.004679,
+          0.995848,
+          0.995847,
+          0.004675
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.004682,
+          0.995848,
+          0.004676,
+          0.995845
+        ]
+      }
+    },
+    "tcn": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.000155,
+          0.999828,
+          0.999829,
+          0.000154
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.00016,
+          0.99983,
+          0.000154,
+          0.999824
+        ]
+      }
+    },
+    "tiny_transformer": {
+      "development": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.001856,
+          0.998062,
+          0.998062,
+          0.001856
+        ]
+      },
+      "heldout": {
+        "n": 4,
+        "accuracy": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "probabilities": [
+          0.001856,
+          0.998062,
+          0.001856,
+          0.998062
+        ]
+      }
+    }
+  },
+  "model_sizes": {
+    "gru": {
+      "parameters": 625,
+      "final_train_loss": 0.004505
+    },
+    "tcn": {
+      "parameters": 397,
+      "final_train_loss": 0.000164
+    },
+    "tiny_transformer": {
+      "parameters": 1381,
+      "final_train_loss": 0.001931
+    }
+  },
+  "heldout_corruption_stress": {
+    "drop_intervention": {
+      "logistic": {
+        "n": 4,
+        "accuracy": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.006476,
+          0.387766,
+          0.299267,
+          0.27556
+        ]
+      },
+      "random_forest": {
+        "n": 4,
+        "accuracy": 0.75,
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 1,
+        "probabilities": [
+          0.48,
+          0.57,
+          0.42,
+          0.48
+        ]
+      }
+    },
+    "drop_all_radio": {
+      "logistic": {
+        "n": 4,
+        "accuracy": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "random_forest": {
+        "n": 4,
+        "accuracy": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.4,
+          0.4,
+          0.4,
+          0.4
+        ]
+      }
+    },
+    "delay_shift": {
+      "logistic": {
+        "n": 4,
+        "accuracy": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "random_forest": {
+        "n": 4,
+        "accuracy": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "tn": 1,
+        "fn": 1,
+        "probabilities": [
+          0.62,
+          0.61,
+          0.4,
+          0.45
+        ]
+      }
+    }
+  },
+  "feature_normalization_train_only": true,
+  "limitations": [
+    "Independent spacecraft trust domains not authenticated",
+    "Equal-information B4 from N20 already achieves 21 TP 0 FP heldout on its own retrospective problem",
+    "No threshold tuning on heldout; fixed 0.5",
+    "No neural calibration possible with four development runs",
+    "Feature corruption stress does not model a security-proven adversary",
+    "Future real time-series campaign requires raw timestamped streams and expanded independently launched heldout runs"
+  ]
+}

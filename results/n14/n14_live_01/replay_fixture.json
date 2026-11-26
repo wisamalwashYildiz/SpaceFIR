@@ -1,0 +1,2596 @@
+{
+  "description": "Derived chronological replay observations",
+  "guard_seconds": 2.0,
+  "source": "Original eight-run NOS3 campaign",
+  "limitations": [
+    "Controller intent was retrospectively verified in the original environment.",
+    "The fixture does not permit independent reauthentication of the original journals.",
+    "No private authentication keys are included."
+  ],
+  "trials": [
+    {
+      "trial": "authorized_03",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232701Z_24385",
+      "observations": [
+        {
+          "sec": 1792884492,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884493,
+          "ingress": 95,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884494,
+          "ingress": 102,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884495,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884496,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884497,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884498,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884499,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884500,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884501,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884502,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884503,
+          "ingress": 87,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884504,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884505,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884506,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884507,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884508,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884509,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884510,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884511,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884512,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884513,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884514,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884515,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884516,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884517,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884518,
+          "ingress": 60,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884519,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884520,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884521,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884522,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884523,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884524,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884525,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884526,
+          "ingress": 98,
+          "ground": 19,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884527,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884528,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884529,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "two_valid_host_intents",
+      "ingress_packets": 2319
+    },
+    {
+      "trial": "external_fault_surrogate_03",
+      "partition": "heldout",
+      "runid": "n4z_20261024T232950Z_29319",
+      "observations": [
+        {
+          "sec": 1792884660,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884661,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884662,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884663,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884664,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884665,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884666,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884667,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884668,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884669,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884670,
+          "ingress": 100,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884671,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884672,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884673,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884674,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884675,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884676,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884677,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884678,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884679,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884680,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884681,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884682,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884683,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884684,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884685,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792884686,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884687,
+          "ingress": 94,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884688,
+          "ingress": 103,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884689,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884690,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884691,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884692,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884693,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884694,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884695,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884696,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884697,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884698,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884699,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884700,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "no_journal",
+      "ingress_packets": 4052
+    },
+    {
+      "trial": "authorized_02",
+      "partition": "development",
+      "runid": "n4z_20261024T233316Z_12260",
+      "observations": [
+        {
+          "sec": 1792884866,
+          "ingress": 98,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884867,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884868,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884869,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884870,
+          "ingress": 98,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884871,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884872,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884873,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884874,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792884875,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884876,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884877,
+          "ingress": 75,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884878,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884879,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884880,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884881,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884882,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884883,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884884,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884885,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884886,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884887,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884888,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884889,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792884890,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884891,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884892,
+          "ingress": 73,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884893,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884894,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792884895,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884896,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884897,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884898,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884899,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884900,
+          "ingress": 99,
+          "ground": 20,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884901,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884902,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792884903,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "two_valid_host_intents",
+      "ingress_packets": 2321
+    },
+    {
+      "trial": "external_fault_surrogate_02",
+      "partition": "development",
+      "runid": "n4z_20261024T233604Z_3204",
+      "observations": [
+        {
+          "sec": 1792885034,
+          "ingress": 99,
+          "ground": 20,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885035,
+          "ingress": 98,
+          "ground": 11,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885036,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885037,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885038,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885039,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885040,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885041,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885042,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885043,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885044,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885045,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885046,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885047,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885048,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885049,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885050,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885051,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885052,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885053,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885054,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885055,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885056,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885057,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885058,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885059,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885060,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885061,
+          "ingress": 95,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885062,
+          "ingress": 102,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885063,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885064,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885065,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885066,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885067,
+          "ingress": 98,
+          "ground": 14,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885068,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885069,
+          "ingress": 99,
+          "ground": 20,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885070,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885071,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885072,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885073,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885074,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "no_journal",
+      "ingress_packets": 4050
+    },
+    {
+      "trial": "external_fault_surrogate_01",
+      "partition": "development",
+      "runid": "n4z_20261024T233930Z_11514",
+      "observations": [
+        {
+          "sec": 1792885240,
+          "ingress": 99,
+          "ground": 19,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885241,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885242,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885243,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885244,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885245,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885246,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885247,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885248,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885249,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885250,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885251,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885252,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885253,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885254,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885255,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885256,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885257,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885258,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885259,
+          "ingress": 100,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885260,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885261,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885262,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885263,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885264,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885265,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885266,
+          "ingress": 100,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885267,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885268,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885269,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885270,
+          "ingress": 99,
+          "ground": 20,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885271,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885272,
+          "ingress": 99,
+          "ground": 9,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885273,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885274,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885275,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885276,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885277,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885278,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885279,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "no_journal",
+      "ingress_packets": 3953
+    },
+    {
+      "trial": "authorized_01",
+      "partition": "development",
+      "runid": "n4z_20261024T234257Z_7483",
+      "observations": [
+        {
+          "sec": 1792885448,
+          "ingress": 98,
+          "ground": 11,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885449,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885450,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885451,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885452,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885453,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885454,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885455,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885456,
+          "ingress": 98,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885457,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885458,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885459,
+          "ingress": 58,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885460,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885461,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885462,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885463,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885464,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885465,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885466,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885467,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885468,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885469,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885470,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885471,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885472,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885473,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885474,
+          "ingress": 90,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885475,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885476,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885477,
+          "ingress": 99,
+          "ground": 19,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885478,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885479,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885480,
+          "ingress": 98,
+          "ground": 12,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885481,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885482,
+          "ingress": 99,
+          "ground": 19,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885483,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885484,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885485,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "two_valid_host_intents",
+      "ingress_packets": 2318
+    },
+    {
+      "trial": "authorized_04",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234546Z_30662",
+      "observations": [
+        {
+          "sec": 1792885616,
+          "ingress": 99,
+          "ground": 22,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885617,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885618,
+          "ingress": 98,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885619,
+          "ingress": 99,
+          "ground": 15,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885620,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885621,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885622,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885623,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885624,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885625,
+          "ingress": 98,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885626,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885627,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885628,
+          "ingress": 13,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885629,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885630,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885631,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885632,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885633,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885634,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885635,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885636,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885637,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885638,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885639,
+          "ingress": 0,
+          "ground": 0,
+          "intent": true,
+          "phase": "intervention",
+          "target": 0
+        },
+        {
+          "sec": 1792885640,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885641,
+          "ingress": 0,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885642,
+          "ingress": 36,
+          "ground": null,
+          "intent": true,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885643,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885644,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885645,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885646,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885647,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885648,
+          "ingress": 99,
+          "ground": 19,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885649,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885650,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885651,
+          "ingress": 99,
+          "ground": 21,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885652,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885653,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "two_valid_host_intents",
+      "ingress_packets": 2320
+    },
+    {
+      "trial": "external_fault_surrogate_04",
+      "partition": "heldout",
+      "runid": "n4z_20261024T234834Z_25427",
+      "observations": [
+        {
+          "sec": 1792885785,
+          "ingress": 98,
+          "ground": 13,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885786,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885787,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885788,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885789,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885790,
+          "ingress": 99,
+          "ground": 11,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885791,
+          "ingress": 98,
+          "ground": 18,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885792,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885793,
+          "ingress": 99,
+          "ground": 12,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885794,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "baseline",
+          "target": 0
+        },
+        {
+          "sec": 1792885795,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885796,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885797,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885798,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885799,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885800,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885801,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885802,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885803,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885804,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885805,
+          "ingress": 98,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885806,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885807,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885808,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885809,
+          "ingress": 99,
+          "ground": 0,
+          "intent": false,
+          "phase": "intervention",
+          "target": 1
+        },
+        {
+          "sec": 1792885810,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885811,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885812,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885813,
+          "ingress": 99,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885814,
+          "ingress": 98,
+          "ground": null,
+          "intent": false,
+          "phase": null,
+          "target": null
+        },
+        {
+          "sec": 1792885815,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885816,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885817,
+          "ingress": 99,
+          "ground": 13,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885818,
+          "ingress": 98,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885819,
+          "ingress": 99,
+          "ground": 18,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885820,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885821,
+          "ingress": 99,
+          "ground": 14,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885822,
+          "ingress": 99,
+          "ground": 17,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885823,
+          "ingress": 99,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        },
+        {
+          "sec": 1792885824,
+          "ingress": 98,
+          "ground": 16,
+          "intent": false,
+          "phase": "recovery",
+          "target": 0
+        }
+      ],
+      "intent_reason": "no_journal",
+      "ingress_packets": 3949
+    }
+  ]
+}

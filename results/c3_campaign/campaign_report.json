@@ -1,0 +1,395 @@
+{
+  "runs": [
+    {
+      "run": "n4z_c3_20261126T113047Z_01",
+      "status": "PASS",
+      "launcher_sha256": "47e92aeef8d452dadbd271d9a8d9df6f58fc30fa326bd5ac1dc6d9713fd5f6f7",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 927,
+        "malformed": 0,
+        "full_sends": 927,
+        "negative_rc": 0,
+        "header_valid": 927,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 927,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 925
+          },
+          "base_timestamp": {
+            "eligible": 927,
+            "distinct": 873,
+            "singleton_records": 852,
+            "repeated_records": 75
+          },
+          "base_sequence": {
+            "eligible": 927,
+            "distinct": 927,
+            "singleton_records": 927,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 927,
+            "distinct": 927,
+            "singleton_records": 927,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 927,
+            "distinct": 927,
+            "singleton_records": 927,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 927,
+            "distinct": 927,
+            "singleton_records": 927,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 1034,
+        "debug_rejected": 0,
+        "debug_valid": 1034,
+        "full_send_header_candidates": 927,
+        "mutually_unique_header_pairs": 927,
+        "cfs_sha256": "75dee7b56fdad86a1c7f35b0b693582fc40ffc36296139a431d29421bfc9d53e",
+        "debug_sha256": "be085b508408dfc72ce1c3a3f6c385e25b5903b9e25ec8ec0038b89a22881b76"
+      }
+    },
+    {
+      "run": "n4z_c3_20261126T113536Z_02",
+      "status": "PASS",
+      "launcher_sha256": "46592e8a41684cb00e84c2c33c630eb2d6a27f8e70a3db2d8c0a2296fdfcf722",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 1458,
+        "malformed": 0,
+        "full_sends": 1458,
+        "negative_rc": 0,
+        "header_valid": 1458,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 1458,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 1456
+          },
+          "base_timestamp": {
+            "eligible": 1458,
+            "distinct": 1365,
+            "singleton_records": 1326,
+            "repeated_records": 132
+          },
+          "base_sequence": {
+            "eligible": 1458,
+            "distinct": 1458,
+            "singleton_records": 1458,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 1458,
+            "distinct": 1458,
+            "singleton_records": 1458,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 1458,
+            "distinct": 1458,
+            "singleton_records": 1458,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 1458,
+            "distinct": 1458,
+            "singleton_records": 1458,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 1537,
+        "debug_rejected": 0,
+        "debug_valid": 1537,
+        "full_send_header_candidates": 1458,
+        "mutually_unique_header_pairs": 1458,
+        "cfs_sha256": "5e086bc7d182642649871481f3b937abed68bfbbf6d658f7ae850415aa9814ea",
+        "debug_sha256": "c578f7280ea202e4af7e5cab277fdd1143ca2001156f7fb4f5a63d3f8585eef2"
+      }
+    },
+    {
+      "run": "n4z_c3_20261126T113752Z_03",
+      "status": "PASS",
+      "launcher_sha256": "893f25e98a3fafdce2f2c5916ad1f23532db1ad7b773f921db4a9f4c409baf8a",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 908,
+        "malformed": 0,
+        "full_sends": 908,
+        "negative_rc": 0,
+        "header_valid": 908,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 908,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 906
+          },
+          "base_timestamp": {
+            "eligible": 908,
+            "distinct": 844,
+            "singleton_records": 823,
+            "repeated_records": 85
+          },
+          "base_sequence": {
+            "eligible": 908,
+            "distinct": 908,
+            "singleton_records": 908,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 908,
+            "distinct": 908,
+            "singleton_records": 908,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 908,
+            "distinct": 908,
+            "singleton_records": 908,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 908,
+            "distinct": 908,
+            "singleton_records": 908,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 1015,
+        "debug_rejected": 0,
+        "debug_valid": 1015,
+        "full_send_header_candidates": 908,
+        "mutually_unique_header_pairs": 908,
+        "cfs_sha256": "4b8ad602efa668d85014c7131753a5fe2b16d716d7d7bdf1a2858d7b53f46452",
+        "debug_sha256": "e8471a8c95e4a9a7fce42f0ed0543ab786d9ff4f9ace3ca42b6cc46ce354f749"
+      }
+    },
+    {
+      "run": "n4z_c3_20261126T113942Z_04",
+      "status": "PASS",
+      "launcher_sha256": "3a0ef3bf7f028e8edb7c185f93a8e511d9442b365398badfb9e7755a547c8d07",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 870,
+        "malformed": 0,
+        "full_sends": 870,
+        "negative_rc": 0,
+        "header_valid": 870,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 870,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 868
+          },
+          "base_timestamp": {
+            "eligible": 870,
+            "distinct": 855,
+            "singleton_records": 842,
+            "repeated_records": 28
+          },
+          "base_sequence": {
+            "eligible": 870,
+            "distinct": 870,
+            "singleton_records": 870,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 870,
+            "distinct": 870,
+            "singleton_records": 870,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 870,
+            "distinct": 870,
+            "singleton_records": 870,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 870,
+            "distinct": 870,
+            "singleton_records": 870,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 970,
+        "debug_rejected": 0,
+        "debug_valid": 970,
+        "full_send_header_candidates": 870,
+        "mutually_unique_header_pairs": 870,
+        "cfs_sha256": "e59ecbeb3643e7b8a4d0b6ec55ddb39f8939adfa969959bd56e2b03cbcedae58",
+        "debug_sha256": "22440d0e6d763705a640e69d5acaec43e9f2a64aa401ddb0d722700d03bd21be"
+      }
+    },
+    {
+      "run": "n4z_c3_20261126T114128Z_05",
+      "status": "PASS",
+      "launcher_sha256": "ceb1a391282e0a84db31fb3c4462c3bbb8d0bbd683849e98fdbaf755c86ea6cc",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 921,
+        "malformed": 0,
+        "full_sends": 921,
+        "negative_rc": 0,
+        "header_valid": 921,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 921,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 919
+          },
+          "base_timestamp": {
+            "eligible": 921,
+            "distinct": 860,
+            "singleton_records": 838,
+            "repeated_records": 83
+          },
+          "base_sequence": {
+            "eligible": 921,
+            "distinct": 921,
+            "singleton_records": 921,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 921,
+            "distinct": 921,
+            "singleton_records": 921,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 921,
+            "distinct": 921,
+            "singleton_records": 921,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 921,
+            "distinct": 921,
+            "singleton_records": 921,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 1017,
+        "debug_rejected": 0,
+        "debug_valid": 1017,
+        "full_send_header_candidates": 921,
+        "mutually_unique_header_pairs": 921,
+        "cfs_sha256": "8d102663cef416f3ab91b3a751a8ef7098726d0ce35e1b190a839ff8e009e28e",
+        "debug_sha256": "9002bebc4b3a47acf4f61ca63f282cf86310358825ac7d9eb5044a1acb5944b1"
+      }
+    },
+    {
+      "run": "n4z_c3_20261126T114316Z_06",
+      "status": "PASS",
+      "launcher_sha256": "a866ae0e14ba631d0c635ebbda7e4d5c57411b8f94b70b190fdc183d1dd5ce3f",
+      "stage_hashes": {
+        "cf/ci.so": "4c78a15fe5cf46555dd2ae0e36037722017fcd9bcc4469c68f5c0f544733abcf",
+        "cf/to.so": "3ef29fbfe834ff2432ae75a791ae33d957ec6765e2873ad8122c85f0324c537f",
+        "core-cpu1": "f4ad2efed4ce9f13f54ac67f9aa3d3bae8dca4fbf592ff33c44a3f0cb0955c97",
+        "cf/to_lab.so": "81d8241ece9211d83422c9ed7aa0e65463c79fda403dbb5623d97b9052e7c37e"
+      },
+      "exit_code": 0,
+      "audit": {
+        "attempts": 887,
+        "malformed": 0,
+        "full_sends": 887,
+        "negative_rc": 0,
+        "header_valid": 887,
+        "counter_contiguous": true,
+        "signatures": {
+          "base": {
+            "eligible": 887,
+            "distinct": 34,
+            "singleton_records": 2,
+            "repeated_records": 885
+          },
+          "base_timestamp": {
+            "eligible": 887,
+            "distinct": 831,
+            "singleton_records": 812,
+            "repeated_records": 75
+          },
+          "base_sequence": {
+            "eligible": 887,
+            "distinct": 887,
+            "singleton_records": 887,
+            "repeated_records": 0
+          },
+          "base_header": {
+            "eligible": 887,
+            "distinct": 887,
+            "singleton_records": 887,
+            "repeated_records": 0
+          },
+          "base_header_timestamp": {
+            "eligible": 887,
+            "distinct": 887,
+            "singleton_records": 887,
+            "repeated_records": 0
+          },
+          "event_counter": {
+            "eligible": 887,
+            "distinct": 887,
+            "singleton_records": 887,
+            "repeated_records": 0
+          }
+        },
+        "debug_records": 985,
+        "debug_rejected": 0,
+        "debug_valid": 985,
+        "full_send_header_candidates": 887,
+        "mutually_unique_header_pairs": 887,
+        "cfs_sha256": "b10a542f5691f20ccd3f7c66b088f9ea2d14264255b6bc2c1757346346660390",
+        "debug_sha256": "cb417630bf28c21c36f0e271454c602a47b1ddaa85af2e8a74dfe9e730941dc2"
+      }
+    }
+  ],
+  "build_report_sha256": "d262f8e819386d4066accb629c00865ec7a88842e0d1438da7f0b4ebd8c5c432"
+}

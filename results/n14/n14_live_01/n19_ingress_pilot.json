@@ -1,0 +1,185 @@
+{
+  "stage": "N19_CAPTURE_INGRESS_SEPARABILITY_PILOT",
+  "provenance": "N14 real NOS3 radio-container packet captures via N18 post-hoc phase aggregation",
+  "threshold_trained_on": "four frozen development runs ONLY",
+  "threshold": 0.500260824336505,
+  "development": {
+    "n": 4,
+    "correct": 4,
+    "errors": 0,
+    "unknown": 0,
+    "per_run": [
+      {
+        "trial": "authorized_02",
+        "actual": "authorized",
+        "predicted": "authorized",
+        "retention": 0.0
+      },
+      {
+        "trial": "external_fault_surrogate_02",
+        "actual": "external_fault_surrogate",
+        "predicted": "external_fault_surrogate",
+        "retention": 1.00052164867301
+      },
+      {
+        "trial": "external_fault_surrogate_01",
+        "actual": "external_fault_surrogate",
+        "predicted": "external_fault_surrogate",
+        "retention": 1.0007662043003747
+      },
+      {
+        "trial": "authorized_01",
+        "actual": "authorized",
+        "predicted": "authorized",
+        "retention": 0.0
+      }
+    ]
+  },
+  "heldout": {
+    "n": 4,
+    "correct": 4,
+    "errors": 0,
+    "unknown": 0,
+    "per_run": [
+      {
+        "trial": "authorized_03",
+        "actual": "authorized",
+        "predicted": "authorized",
+        "retention": 0.0
+      },
+      {
+        "trial": "external_fault_surrogate_03",
+        "actual": "external_fault_surrogate",
+        "predicted": "external_fault_surrogate",
+        "retention": 1.0007778235876674
+      },
+      {
+        "trial": "authorized_04",
+        "actual": "authorized",
+        "predicted": "authorized",
+        "retention": 0.0
+      },
+      {
+        "trial": "external_fault_surrogate_04",
+        "actual": "external_fault_surrogate",
+        "predicted": "external_fault_surrogate",
+        "retention": 1.0010318218730831
+      }
+    ]
+  },
+  "heldout_exploratory_permutation": {
+    "observed_absolute_mean_gap": 1.0009048227303752,
+    "exact_two_sided_label_permutation_p": 0.3333333333333333,
+    "permutations": 6,
+    "exploratory_only": true
+  },
+  "all_trial_rates": [
+    {
+      "trial": "authorized_03",
+      "class": "authorized",
+      "partition": "heldout",
+      "baseline": 98.64743,
+      "intervention": 0.0,
+      "recovery": 98.75723,
+      "retention": 0.0,
+      "recovery_ratio": 1.0011130548459297,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "external_fault_surrogate_03",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "baseline": 98.81418,
+      "intervention": 98.89104,
+      "recovery": 98.78399,
+      "retention": 1.0007778235876674,
+      "recovery_ratio": 0.9996944770477274,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "authorized_02",
+      "class": "authorized",
+      "partition": "development",
+      "baseline": 98.89266,
+      "intervention": 0.0,
+      "recovery": 98.73504,
+      "retention": 0.0,
+      "recovery_ratio": 0.998406150668816,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "external_fault_surrogate_02",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "baseline": 98.78296,
+      "intervention": 98.83449,
+      "recovery": 98.88991,
+      "retention": 1.00052164867301,
+      "recovery_ratio": 1.0010826766073824,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "external_fault_surrogate_01",
+      "class": "external_fault_surrogate",
+      "partition": "development",
+      "baseline": 98.85092,
+      "intervention": 98.92666,
+      "recovery": 98.69945,
+      "retention": 1.0007662043003747,
+      "recovery_ratio": 0.9984676925616878,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "authorized_01",
+      "class": "authorized",
+      "partition": "development",
+      "baseline": 98.64665,
+      "intervention": 0.0,
+      "recovery": 98.70888,
+      "retention": 0.0,
+      "recovery_ratio": 1.0006308374384736,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "authorized_04",
+      "class": "authorized",
+      "partition": "heldout",
+      "baseline": 98.74068,
+      "intervention": 0.0,
+      "recovery": 98.71329,
+      "retention": 0.0,
+      "recovery_ratio": 0.9997226067310859,
+      "n_capture_malformed": 0
+    },
+    {
+      "trial": "external_fault_surrogate_04",
+      "class": "external_fault_surrogate",
+      "partition": "heldout",
+      "baseline": 98.66044,
+      "intervention": 98.76224,
+      "recovery": 98.67328,
+      "retention": 1.0010318218730831,
+      "recovery_ratio": 1.0001301433482357,
+      "n_capture_malformed": 0
+    }
+  ],
+  "evidence_hashes": {
+    "n18_sha256": "4e52922a34ff720ea3544da37a6fd9c66018f70e1fb60b94886bfe1b4a2cbd91",
+    "manifest_sha256": "89b4540a1ea3d87ae67af88d99ae5ce93240fe64755f52325044e2e7e2a623eb"
+  },
+  "proof_gates": {
+    "flight_radio_ingress_observable": true,
+    "heldout_perfect_simple_classifier": true,
+    "actual_online_detector_benchmarked": false,
+    "operational_ground_observation_available": false,
+    "published_method_beaten": false,
+    "candidate_strictly_beats_equal_information_baseline": false
+  },
+  "limitations": [
+    "Post-hoc phase boundaries use experiment interventions: detector must NOT receive these in an operational deployment.",
+    "Labels are the authorized/fault experiment interventions, not proof of actual malicious RF jamming.",
+    "Radio-namespace packet capture is privileged; does not establish an independently secure operational source.",
+    "Only two held-out trials per class; exploratory permutation is not a publication-grade significance claim.",
+    "Strongest comparator is the threshold selected on same development data; this is a signal sufficiency test not a candidate IDS victory."
+  ]
+}

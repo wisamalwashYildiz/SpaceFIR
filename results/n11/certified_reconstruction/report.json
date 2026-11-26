@@ -1,0 +1,645 @@
+{
+  "stage": "SPACEIDS_N11_COMPROMISE_BOUNDED_RECONSTRUCTION",
+  "status": "SYNTHETIC_MODEL_VERIFIED_NOT_LIVE_ATTACK_PROOF",
+  "source_n10_sha256": "3a6c3c7580556ab047b9a3c24a78e5f0df22506fae9a4a4ec1c49dbad1f4cf25",
+  "source_real_send_attempts": 837,
+  "source_real_ambiguous_events": 835,
+  "model": {
+    "truth_states": [
+      0,
+      1
+    ],
+    "observation_states": [
+      0,
+      1,
+      null
+    ],
+    "compromise": "At most b genuinely independent domains may report arbitrary 0/1; missing observations carry no polarity",
+    "certificate": "For each candidate truth, explicit minimal disagreement-domain set. An empty feasible set indicates model inconsistency, not a proved event.",
+    "limitation": "Domain independence, authentication, ground-truth event identity and honest-domain guarantees are assumptions NOT established in current NOS3 capture."
+  },
+  "experiment": {
+    "cases": 1200,
+    "seed": 42017,
+    "budget": 1,
+    "independent_domains_assumed": 5,
+    "candidate": {
+      "decided": 1000,
+      "abstained": 200,
+      "coverage": 0.833333,
+      "wrong": 200,
+      "precision_on_decisions": 0.8,
+      "wrong_under_budget": 0,
+      "wrong_over_budget": 200
+    },
+    "majority": {
+      "decided": 1200,
+      "abstained": 0,
+      "coverage": 1.0,
+      "wrong": 200,
+      "precision_on_decisions": 0.833333,
+      "wrong_under_budget": 0,
+      "wrong_over_budget": 200
+    },
+    "unanimity": {
+      "decided": 600,
+      "abstained": 600,
+      "coverage": 0.5,
+      "wrong": 0,
+      "precision_on_decisions": 1.0,
+      "wrong_under_budget": 0,
+      "wrong_over_budget": 0
+    },
+    "scenario_results": {
+      "clean": {
+        "cases": 200,
+        "ambiguous": 0,
+        "infeasible": 0,
+        "candidate_decided": 200
+      },
+      "one_domain_flip": {
+        "cases": 200,
+        "ambiguous": 0,
+        "infeasible": 0,
+        "candidate_decided": 200
+      },
+      "one_domain_suppression": {
+        "cases": 200,
+        "ambiguous": 0,
+        "infeasible": 0,
+        "candidate_decided": 200
+      },
+      "one_domain_forgery": {
+        "cases": 200,
+        "ambiguous": 0,
+        "infeasible": 0,
+        "candidate_decided": 200
+      },
+      "coordinated_over_budget": {
+        "cases": 200,
+        "ambiguous": 0,
+        "infeasible": 0,
+        "candidate_decided": 200
+      },
+      "high_loss": {
+        "cases": 200,
+        "ambiguous": 200,
+        "infeasible": 0,
+        "candidate_decided": 0
+      }
+    },
+    "oracle_mismatches": 0,
+    "sample_records": [
+      {
+        "id": 0,
+        "signature": [
+          2370,
+          1740,
+          1740
+        ],
+        "scenario": "clean",
+        "truth": 1,
+        "observations": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "feasible_truths": [
+          1
+        ],
+        "candidate": 1,
+        "majority": 1,
+        "unanimity": 1,
+        "certificate": [
+          {
+            "truth": 1,
+            "minimum_compromised_domains": []
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 1,
+        "signature": [
+          2321,
+          28,
+          28
+        ],
+        "scenario": "one_domain_flip",
+        "truth": 0,
+        "observations": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              4
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 2,
+        "signature": [
+          2368,
+          18,
+          18
+        ],
+        "scenario": "one_domain_suppression",
+        "truth": 0,
+        "observations": [
+          0,
+          0,
+          null,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": 0,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": []
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 3,
+        "signature": [
+          2373,
+          168,
+          168
+        ],
+        "scenario": "one_domain_forgery",
+        "truth": 0,
+        "observations": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              0
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 4,
+        "signature": [
+          2362,
+          31,
+          31
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              1
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 5,
+        "signature": [
+          2056,
+          172,
+          172
+        ],
+        "scenario": "high_loss",
+        "truth": 0,
+        "observations": [
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        "feasible_truths": [
+          0,
+          1
+        ],
+        "candidate": null,
+        "majority": 0,
+        "unanimity": 0,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": []
+          },
+          {
+            "truth": 1,
+            "minimum_compromised_domains": [
+              4
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 6,
+        "signature": [
+          2362,
+          31,
+          31
+        ],
+        "scenario": "clean",
+        "truth": 0,
+        "observations": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": 0,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": []
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 7,
+        "signature": [
+          2369,
+          770,
+          770
+        ],
+        "scenario": "one_domain_flip",
+        "truth": 0,
+        "observations": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              0
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 8,
+        "signature": [
+          2161,
+          102,
+          102
+        ],
+        "scenario": "one_domain_suppression",
+        "truth": 0,
+        "observations": [
+          0,
+          0,
+          0,
+          null,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": 0,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": []
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 9,
+        "signature": [
+          2342,
+          40,
+          40
+        ],
+        "scenario": "one_domain_forgery",
+        "truth": 1,
+        "observations": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "feasible_truths": [
+          1
+        ],
+        "candidate": 1,
+        "majority": 1,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 1,
+            "minimum_compromised_domains": [
+              3
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 10,
+        "signature": [
+          2048,
+          164,
+          164
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              3
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 11,
+        "signature": [
+          2048,
+          164,
+          164
+        ],
+        "scenario": "high_loss",
+        "truth": 1,
+        "observations": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ],
+        "feasible_truths": [
+          0,
+          1
+        ],
+        "candidate": null,
+        "majority": 1,
+        "unanimity": 1,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              2
+            ]
+          },
+          {
+            "truth": 1,
+            "minimum_compromised_domains": []
+          }
+        ],
+        "oracle_agrees": true
+      }
+    ],
+    "failure_examples": [
+      {
+        "id": 4,
+        "signature": [
+          2362,
+          31,
+          31
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              1
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 10,
+        "signature": [
+          2048,
+          164,
+          164
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              3
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 16,
+        "signature": [
+          2372,
+          513,
+          513
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              3
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 22,
+        "signature": [
+          2451,
+          51,
+          51
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 1,
+        "observations": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "feasible_truths": [
+          0
+        ],
+        "candidate": 0,
+        "majority": 0,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 0,
+            "minimum_compromised_domains": [
+              1
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      },
+      {
+        "id": 28,
+        "signature": [
+          2282,
+          21,
+          21
+        ],
+        "scenario": "coordinated_over_budget",
+        "truth": 0,
+        "observations": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "feasible_truths": [
+          1
+        ],
+        "candidate": 1,
+        "majority": 1,
+        "unanimity": null,
+        "certificate": [
+          {
+            "truth": 1,
+            "minimum_compromised_domains": [
+              0
+            ]
+          }
+        ],
+        "oracle_agrees": true
+      }
+    ]
+  },
+  "novelty_assessment": "No Q1 novelty claim: exact binary voting under bounded corruptions is elementary; N11 is a correctness and negative-control gate.",
+  "next_hard_gate": "Cross-event temporal constraints and real authenticated per-packet identity with independent receiver and genuine compromise-domain evidence."
+}

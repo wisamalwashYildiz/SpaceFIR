@@ -1,0 +1,318 @@
+{
+  "stage": "SPACEIDS_N13_WITNESS_PLACEMENT",
+  "status": "SYNTHETIC_PLACEMENT_OPTIMALITY_VERIFIED_NOT_Q1_NOVELTY",
+  "observed_n10_profile": {
+    "send_attempts": 837,
+    "ambiguous_events": 835,
+    "source_sha256": "3a6c3c7580556ab047b9a3c24a78e5f0df22506fae9a4a4ec1c49dbad1f4cf25"
+  },
+  "model": {
+    "history_space": [
+      "000",
+      "100",
+      "110",
+      "111"
+    ],
+    "independent_domain_assumption": true,
+    "fault_budget": 1,
+    "criterion": "pairwise separation >= 2b+1 domain-level observations for arbitrary Byzantine reports; missing observations not modeled",
+    "note": "Static observability masks and deployment costs are synthetic, not observed spacecraft properties. Optimality is exhaustive over all subsets."
+  },
+  "summary": {
+    "cases": 100,
+    "exact_cost_mean": 13.38,
+    "greedy_cost_mean": 13.79,
+    "greedy_strictly_worse_cases": 23,
+    "greedy_equal_cases": 77,
+    "max_absolute_cost_gap": 6,
+    "total_exhaustive_candidates": 204800
+  },
+  "sample_cases": [
+    {
+      "case": 0,
+      "sensors": [
+        {
+          "mask": 6,
+          "cost": 1,
+          "id": "domain_00"
+        },
+        {
+          "mask": 7,
+          "cost": 8,
+          "id": "domain_01"
+        },
+        {
+          "mask": 1,
+          "cost": 5,
+          "id": "domain_02"
+        },
+        {
+          "mask": 7,
+          "cost": 1,
+          "id": "domain_03"
+        },
+        {
+          "mask": 7,
+          "cost": 6,
+          "id": "domain_04"
+        },
+        {
+          "mask": 1,
+          "cost": 9,
+          "id": "domain_05"
+        },
+        {
+          "mask": 7,
+          "cost": 9,
+          "id": "domain_06"
+        },
+        {
+          "mask": 5,
+          "cost": 5,
+          "id": "domain_07"
+        },
+        {
+          "mask": 1,
+          "cost": 9,
+          "id": "domain_08"
+        },
+        {
+          "mask": 7,
+          "cost": 7,
+          "id": "domain_09"
+        },
+        {
+          "mask": 7,
+          "cost": 6,
+          "id": "domain_10"
+        }
+      ],
+      "optimal": {
+        "selected": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "cost": 13,
+        "counts": [
+          3,
+          4,
+          4,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "selected": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "cost": 13,
+        "counts": [
+          3,
+          4,
+          4,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_nodes": 2048
+    },
+    {
+      "case": 1,
+      "sensors": [
+        {
+          "mask": 3,
+          "cost": 1,
+          "id": "domain_00"
+        },
+        {
+          "mask": 1,
+          "cost": 4,
+          "id": "domain_01"
+        },
+        {
+          "mask": 4,
+          "cost": 6,
+          "id": "domain_02"
+        },
+        {
+          "mask": 1,
+          "cost": 8,
+          "id": "domain_03"
+        },
+        {
+          "mask": 7,
+          "cost": 4,
+          "id": "domain_04"
+        },
+        {
+          "mask": 6,
+          "cost": 7,
+          "id": "domain_05"
+        },
+        {
+          "mask": 7,
+          "cost": 8,
+          "id": "domain_06"
+        },
+        {
+          "mask": 7,
+          "cost": 7,
+          "id": "domain_07"
+        },
+        {
+          "mask": 4,
+          "cost": 4,
+          "id": "domain_08"
+        },
+        {
+          "mask": 4,
+          "cost": 1,
+          "id": "domain_09"
+        },
+        {
+          "mask": 3,
+          "cost": 4,
+          "id": "domain_10"
+        }
+      ],
+      "optimal": {
+        "selected": [
+          0,
+          4,
+          7,
+          9
+        ],
+        "cost": 13,
+        "counts": [
+          3,
+          3,
+          4,
+          3,
+          4,
+          3
+        ]
+      },
+      "greedy": {
+        "selected": [
+          0,
+          4,
+          8,
+          9,
+          10
+        ],
+        "cost": 14,
+        "counts": [
+          3,
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      "search_nodes": 2048
+    },
+    {
+      "case": 2,
+      "sensors": [
+        {
+          "mask": 7,
+          "cost": 9,
+          "id": "domain_00"
+        },
+        {
+          "mask": 7,
+          "cost": 5,
+          "id": "domain_01"
+        },
+        {
+          "mask": 4,
+          "cost": 5,
+          "id": "domain_02"
+        },
+        {
+          "mask": 5,
+          "cost": 1,
+          "id": "domain_03"
+        },
+        {
+          "mask": 7,
+          "cost": 3,
+          "id": "domain_04"
+        },
+        {
+          "mask": 3,
+          "cost": 9,
+          "id": "domain_05"
+        },
+        {
+          "mask": 1,
+          "cost": 5,
+          "id": "domain_06"
+        },
+        {
+          "mask": 7,
+          "cost": 1,
+          "id": "domain_07"
+        },
+        {
+          "mask": 5,
+          "cost": 9,
+          "id": "domain_08"
+        },
+        {
+          "mask": 5,
+          "cost": 6,
+          "id": "domain_09"
+        },
+        {
+          "mask": 7,
+          "cost": 7,
+          "id": "domain_10"
+        }
+      ],
+      "optimal": {
+        "selected": [
+          1,
+          4,
+          7
+        ],
+        "cost": 9,
+        "counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "selected": [
+          1,
+          4,
+          7
+        ],
+        "cost": 9,
+        "counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_nodes": 2048
+    }
+  ],
+  "tests_run": 4,
+  "seed": 42017
+}
